@@ -1,0 +1,95 @@
+name: R2 Finn Fauna pilot
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/r2-fauna-pilot.yml']
+  workflow_dispatch:
+    inputs:
+      upload:
+        description: 'Upload verified originals to the private R2 bucket'
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: r2-fauna-pilot
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify all approved local images
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import hashlib, json, pathlib, re
+          m = json.loads(pathlib.Path("manifests/fauna.json").read_text())
+          assert m["count"] == len(m["files"]) == 66
+          assert m["total_bytes"] == 29605020
+          names = set()
+          total = 0
+          for row in m["files"]:
+              path = row["path"]
+              assert re.fullmatch(r"bilder/natur/fauna/godkjent/[a-zA-Z0-9_]+\.webp", path)
+              assert path not in names
+              names.add(path)
+              p = pathlib.Path(path)
+              assert not p.is_symlink() and not any(q.is_symlink() for q in p.parents)
+              b = p.read_bytes()
+              assert len(b) == row["bytes"]
+              assert b[:4] == b"RIFF" and b[8:12] == b"WEBP"
+              assert hashlib.sha256(b).hexdigest() == row["sha256"]
+              assert hashlib.sha1(b"blob " + str(len(b)).encode() + b"\0" + b).hexdigest() == row["git_blob_sha"]
+              total += len(b)
+          assert total == m["total_bytes"]
+          assert names == {p.as_posix() for p in pathlib.Path("bilder/natur/fauna/godkjent").iterdir()}
+          print(f"Verified {len(names)} files and {total} bytes")
+          PY
+      - name: Upload only on explicit manual request and verify remote bytes
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.upload }}
+        shell: bash
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+          AWS_DEFAULT_REGION: auto
+          AWS_REQUEST_CHECKSUM_CALCULATION: when_required
+          AWS_RESPONSE_CHECKSUM_VALIDATION: when_required
+          AWS_PAGER: ''
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import hashlib, json, os, pathlib, re, subprocess, tempfile
+          endpoint = os.environ["R2_ENDPOINT"]
+          assert re.fullmatch(r"https://[a-f0-9]{32}(?:\.(?:eu|fedramp))?\.r2\.cloudflarestorage\.com/?", endpoint), "Invalid or missing R2 endpoint"
+          assert os.environ["AWS_ACCESS_KEY_ID"] and os.environ["AWS_SECRET_ACCESS_KEY"], "Missing R2 credentials"
+          bucket = "history-go-media"
+          def aws(*args):
+              return subprocess.run(["aws", "--endpoint-url", endpoint, "s3api", *args], capture_output=True, text=True, check=False)
+          def ok(r, operation):
+              if r.returncode:
+                  raise RuntimeError(f"{operation} failed; verify credentials and bucket access")
+          m = json.loads(pathlib.Path("manifests/fauna.json").read_text())
+          listing = aws("list-objects-v2", "--bucket", bucket, "--prefix", "bilder/natur/fauna/godkjent/", "--output", "json")
+          ok(listing, "List objects")
+          existing = {obj["Key"] for obj in json.loads(listing.stdout).get("Contents", [])}
+          with tempfile.TemporaryDirectory() as d:
+              remote = pathlib.Path(d) / "remote.webp"
+              for row in m["files"]:
+                  key = row["path"]
+                  if key not in existing:
+                      put = aws("put-object", "--bucket", bucket, "--key", key, "--body", key, "--content-type", "image/webp", "--if-none-match", "*")
+                      ok(put, "Conditional upload")
+                  get = aws("get-object", "--bucket", bucket, "--key", key, str(remote))
+                  ok(get, "Read back")
+                  b = remote.read_bytes()
+                  assert len(b) == row["bytes"] and hashlib.sha256(b).hexdigest() == row["sha256"], f"Remote content mismatch: {key}"
+                  remote.unlink()
+                  print(f"Verified {key}")
+          print("All 66 remote images match the archive. No deletion or overwrite performed.")
+          PY
