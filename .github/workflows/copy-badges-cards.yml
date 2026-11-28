@@ -1,0 +1,80 @@
+name: Copy badge and card archives
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/copy-badges-cards.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: copy-badges-cards
+  cancel-in-progress: false
+jobs:
+  copy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+      - name: Copy three pinned directories without modifying source
+        shell: bash
+        env:
+          SOURCE_COMMIT: 308fc4392803ada41d87e890ef18dafd81df6c34
+        run: |
+          set -euo pipefail
+          source_dir="$(mktemp -d)"
+          git -C "$source_dir" init -q
+          git -C "$source_dir" fetch --depth=1 --filter=blob:none https://github.com/Paradispartiet/History-Go.git "$SOURCE_COMMIT"
+          test "$(git -C "$source_dir" rev-parse FETCH_HEAD)" = "$SOURCE_COMMIT"
+          test "$(git -C "$source_dir" rev-parse FETCH_HEAD:bilder/merker)" = be156f402fbb97ae342047f33d7cfda905f3c955
+          test "$(git -C "$source_dir" rev-parse FETCH_HEAD:bilder/kort)" = 85ae3b127cbb7e6c554fef860c7a6098bf227027
+          test "$(git -C "$source_dir" rev-parse FETCH_HEAD:bilder/QuizCards)" = e4ba38a201fcf870a254dac02d7c12dc13171da4
+          git -C "$source_dir" archive FETCH_HEAD bilder/merker bilder/kort bilder/QuizCards | tar -x -C "$source_dir"
+          mkdir -p manifests
+          python3 - "$source_dir" <<'PY'
+          import hashlib, json, os, pathlib, shutil, subprocess, sys
+          src = pathlib.Path(sys.argv[1])
+          groups = [
+              ("bilder/merker", "be156f402fbb97ae342047f33d7cfda905f3c955", 524, 365036250, "badges"),
+              ("bilder/kort", "85ae3b127cbb7e6c554fef860c7a6098bf227027", 763, 325911176, "cards"),
+              ("bilder/QuizCards", "e4ba38a201fcf870a254dac02d7c12dc13171da4", 30, 27038791, "quizcards"),
+          ]
+          for folder, expected_tree, count, total, label in groups:
+              root = pathlib.Path(folder)
+              records = []
+              items = subprocess.check_output(["git", "-C", str(src), "ls-tree", "-rz", "FETCH_HEAD:" + folder]).split(b"\0")
+              for item in filter(None, items):
+                  meta, raw_name = item.split(b"\t", 1)
+                  mode, kind, sha = meta.decode().split()
+                  rel = pathlib.PurePosixPath(raw_name.decode("utf-8"))
+                  assert mode == "100644" and kind == "blob" and not rel.is_absolute() and ".." not in rel.parts
+                  assert rel.suffix.lower() in {".png", ".webp", ".svg", ".jpg", ".jpeg", ".gif", ".avif", ".md", ".json"}
+                  source, target = src / root / rel, root / rel
+                  assert not target.is_symlink() and not any(p.is_symlink() for p in target.parents)
+                  b = source.read_bytes()
+                  assert hashlib.sha1(b"blob " + str(len(b)).encode() + b"\0" + b).hexdigest() == sha
+                  target.parent.mkdir(parents=True, exist_ok=True)
+                  if target.exists():
+                      assert target.read_bytes() == b, f"Existing file differs: {target}"
+                  else:
+                      shutil.copyfile(source, target)
+                  assert hashlib.sha256(target.read_bytes()).digest() == hashlib.sha256(b).digest()
+                  classification = "metadata" if rel.suffix.lower() in {".md", ".json"} else ("placeholder_not_image" if len(b) <= 1 else "image")
+                  records.append(dict(path=target.as_posix(), bytes=len(b), git_blob_sha=sha, sha256=hashlib.sha256(b).hexdigest(), classification=classification))
+              assert len(records) == count and sum(r["bytes"] for r in records) == total
+              assert {x.as_posix() for x in root.rglob("*") if x.is_file()} == {r["path"] for r in records}
+              manifest = dict(source_repository="Paradispartiet/History-Go", source_commit=os.environ["SOURCE_COMMIT"], source_tree=expected_tree, count=count, total_bytes=total, image_count=sum(r["classification"] == "image" for r in records), status="archive_copy_only", note="Existing artwork, metadata and placeholders preserved exactly. No activation or review status changes.", files=records)
+              pathlib.Path("manifests/" + label + ".json").write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+          PY
+          git add -- bilder/merker bilder/kort bilder/QuizCards manifests/badges.json manifests/cards.json manifests/quizcards.json
+          tree="$(git write-tree)"
+          test "$(git rev-parse "$tree:bilder/merker")" = be156f402fbb97ae342047f33d7cfda905f3c955
+          test "$(git rev-parse "$tree:bilder/kort")" = 85ae3b127cbb7e6c554fef860c7a6098bf227027
+          test "$(git rev-parse "$tree:bilder/QuizCards")" = e4ba38a201fcf870a254dac02d7c12dc13171da4
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m "Archive and verify badge, card and QuizCard source trees"
+            git push origin HEAD:main
+          fi
