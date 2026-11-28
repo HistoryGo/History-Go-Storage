@@ -1,0 +1,42 @@
+{
+  "source_repository": "Paradispartiet/History-Go",
+  "source_ref": "main",
+  "source_directory_git_tree_sha": "309f40d18e3a12fcedb4eecd07cffd66e2369b96",
+  "destination_repository": "HistoryGo/History-Go-Storage",
+  "status": "pilot",
+  "source_count": 66,
+  "source_bytes": 29605020,
+  "verification": "Source and destination Git blob SHAs matched at upload; SHA-256 and production distribution not yet validated.",
+  "files": [
+    {
+      "path": "bilder/natur/fauna/godkjent/03_skjaere_v1.webp",
+      "bytes": 201424,
+      "git_blob_sha": "e3da752bce1c4f637b80198559b805c98c1d82c7"
+    },
+    {
+      "path": "bilder/natur/fauna/godkjent/12_graagaas_v1.webp",
+      "bytes": 400106,
+      "git_blob_sha": "63289e4f9134a0b0e959b52c59a543e85476f556"
+    },
+    {
+      "path": "bilder/natur/fauna/godkjent/31_bokfink_v1.webp",
+      "bytes": 139174,
+      "git_blob_sha": "f48fafe915612bc0b520af1388e62230901d3060"
+    },
+    {
+      "path": "bilder/natur/fauna/godkjent/34_tjeld_v1.webp",
+      "bytes": 153972,
+      "git_blob_sha": "c5bc1284a129192d52ed8e756834bac3dbbba9b6"
+    },
+    {
+      "path": "bilder/natur/fauna/godkjent/56_enghumle_v1.webp",
+      "bytes": 624042,
+      "git_blob_sha": "abeb7ac603325a3b41b18df8416ae62c39c49981"
+    },
+    {
+      "path": "bilder/natur/fauna/godkjent/66_graveveps_v1.webp",
+      "bytes": 438636,
+      "git_blob_sha": "1cb335e6ea12d03146a9f764ff9d5787a2b65d7a"
+    }
+  ]
+}
