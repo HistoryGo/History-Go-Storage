@@ -1,0 +1,74 @@
+name: Copy approved Finn Fauna originals
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/copy-fauna.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: copy-fauna
+  cancel-in-progress: false
+jobs:
+  copy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+      - name: Copy pinned source tree without executing source code
+        shell: bash
+        env:
+          SOURCE_COMMIT: 308fc4392803ada41d87e890ef18dafd81df6c34
+          SOURCE_TREE: 309f40d18e3a12fcedb4eecd07cffd66e2369b96
+          MEDIA_PATH: bilder/natur/fauna/godkjent
+        run: |
+          set -euo pipefail
+          source_dir="$(mktemp -d)"
+          git -C "$source_dir" init -q
+          git -C "$source_dir" fetch --depth=1 --filter=blob:none https://github.com/Paradispartiet/History-Go.git "$SOURCE_COMMIT"
+          test "$(git -C "$source_dir" rev-parse FETCH_HEAD)" = "$SOURCE_COMMIT"
+          test "$(git -C "$source_dir" rev-parse "FETCH_HEAD:$MEDIA_PATH")" = "$SOURCE_TREE"
+          git -C "$source_dir" archive FETCH_HEAD "$MEDIA_PATH" | tar -x -C "$source_dir"
+          mkdir -p "$MEDIA_PATH" manifests
+          python3 - "$source_dir" <<'PY'
+          import hashlib, json, os, pathlib, shutil, subprocess, sys
+          src = pathlib.Path(sys.argv[1])
+          root = pathlib.Path(os.environ["MEDIA_PATH"])
+          records = []
+          items = subprocess.check_output(["git", "-C", str(src), "ls-tree", "-z", "FETCH_HEAD:" + root.as_posix()]).split(b"\0")
+          for item in filter(None, items):
+              meta, raw_name = item.split(b"\t", 1)
+              mode, kind, sha = meta.decode().split()
+              name = raw_name.decode("ascii")
+              assert mode == "100644" and kind == "blob" and name.endswith(".webp") and "/" not in name
+              source = src / root / name
+              target = root / name
+              assert not target.is_symlink()
+              b = source.read_bytes()
+              assert b[:4] == b"RIFF" and b[8:12] == b"WEBP"
+              assert hashlib.sha1(b"blob " + str(len(b)).encode() + b"\0" + b).hexdigest() == sha
+              if target.exists():
+                  assert target.read_bytes() == b, f"Existing file differs: {target}"
+              else:
+                  shutil.copyfile(source, target)
+              assert hashlib.sha256(target.read_bytes()).digest() == hashlib.sha256(b).digest()
+              records.append(dict(path=target.as_posix(), bytes=len(b), git_blob_sha=sha, sha256=hashlib.sha256(b).hexdigest()))
+          assert len(records) == 66
+          assert sum(r["bytes"] for r in records) == 29605020
+          assert {x.name for x in root.iterdir()} == {pathlib.Path(r["path"]).name for r in records}
+          manifest = dict(source_repository="Paradispartiet/History-Go", source_commit=os.environ["SOURCE_COMMIT"], source_tree=os.environ["SOURCE_TREE"], count=len(records), total_bytes=sum(r["bytes"] for r in records), status="copied_and_byte_verified", files=records)
+          pathlib.Path("manifests/fauna.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
+          PY
+          git add -- "$MEDIA_PATH" manifests/fauna.json
+          tree="$(git write-tree)"
+          test "$(git rev-parse "$tree:$MEDIA_PATH")" = "$SOURCE_TREE"
+          git diff --cached --stat
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m "Copy and verify all 66 approved Finn Fauna originals"
+            git push origin HEAD:main
+          fi
+          echo "All 66 images verified: identical Git tree and individual SHA-256 hashes."
