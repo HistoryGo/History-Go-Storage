@@ -1,0 +1,839 @@
+{
+  "source_repository": "Paradispartiet/History-Go",
+  "source_commit": "308fc4392803ada41d87e890ef18dafd81df6c34",
+  "source_tree": "67f1d740d4c0402333028ff4c2bef6503ddc7a95",
+  "count": 138,
+  "total_bytes": 53232090,
+  "status": "candidate_archive_only",
+  "approval_note": "Copy does not change existing review, activation, or publication status. Original review data remains in data/natur/flora of the source repository.",
+  "files": [
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b01/01_hvitveis.webp",
+      "bytes": 37132,
+      "git_blob_sha": "1375dbae20ac510a53b3c9bd1fc2eaa92c54ff4c",
+      "sha256": "bd0f4f52f8431d49c8751c5c298b88df3abfd2792a16b07d1ed185bd9310b7ab"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b01/02_lovetann.webp",
+      "bytes": 43370,
+      "git_blob_sha": "91345505691c5781aebd5ecc9c67d2cc071e9cb8",
+      "sha256": "d8422328b3623a23c31acfe4438a210d5c57bcfc3a0a82fbf3e91731fa592158"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b01/03_fiol.webp",
+      "bytes": 36038,
+      "git_blob_sha": "9dc942e71bd1deb4fc1b0696133eeb215601108f",
+      "sha256": "b2887f06a3261ace0c217264a8521f409aba2fbc2bc83a991010ee0ccb31a6c1"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b01/04_liljekonvall.webp",
+      "bytes": 33100,
+      "git_blob_sha": "f2e508c9137f6ba56dc6306530fb04d53b1225ec",
+      "sha256": "961b447e2c07c6af6c8b03959b7c1f6048a4c4217c3e68598c86eb4bb5da0e1b"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b01/05_gjoksyre.webp",
+      "bytes": 35792,
+      "git_blob_sha": "6e7075bed26bf4a47cfe9cdbb6e90ecec75eaf3d",
+      "sha256": "3fcacfa9df8f082550a66d85419fca01fe53e47575dab3a0aeb2e0bb95dbb3d1"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b01/06_marianokleblom.webp",
+      "bytes": 35334,
+      "git_blob_sha": "9a8fcd9d7ad70ca806f499575e76a8f29e5c4662",
+      "sha256": "8fbbbd5100ce777a3944d4507cf322eab21fc110aef171cecb3883dc0fd0ef21"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b01/07_blaveis.webp",
+      "bytes": 40418,
+      "git_blob_sha": "8ed2ce6edbf4444e8b9102d34b8b47ae9390d6d6",
+      "sha256": "736431d023991da9e9bf19ebe3611a42c17c05b87eab3b2648d1cf742d475b2c"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b01/08_rodjonsokblom.webp",
+      "bytes": 40098,
+      "git_blob_sha": "6d081d78e675debc8fc0d6c3200d21649f7b38f2",
+      "sha256": "359e50795ede2093ff0f0198b9c4d2352b524de67f26335784fc328f64d5b3f4"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b01/09_ryllik.webp",
+      "bytes": 54540,
+      "git_blob_sha": "c82e6df34a57657f409ba376b67151a242ea1dfb",
+      "sha256": "50f71753177e0a6705f608f890297a9c6646bbb96a987da4617d74c1611fd68d"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b01/10_engsoleie.webp",
+      "bytes": 41662,
+      "git_blob_sha": "1708e09a71bb4e72d32fe702b963c0ab5c55b78f",
+      "sha256": "f32225c5dca5061d9a7779708ac25269a41f47ea43b1ae8ee1a83e410e67f5c0"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b01/11_brennesle.webp",
+      "bytes": 51414,
+      "git_blob_sha": "4ccbcacc5382fe76a5ae1a84e3530e1797ce4774",
+      "sha256": "f1db893213fcec14c16de41f04a709f4adf993453920d4b472e4edc42474463b"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b01/12_prestekrage.webp",
+      "bytes": 52968,
+      "git_blob_sha": "7d9bd347f990b70e2566a8fedfe1e0cdc529a72d",
+      "sha256": "ef5e6e8322682bcce505b7a8507636c5c4ec25b3df60562e32e6136db2b36882"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b01/13_rodklover.webp",
+      "bytes": 54042,
+      "git_blob_sha": "a2cea15ff9b4952d2a5b506c6bfd271191a063db",
+      "sha256": "dd237cd3922f679c4c651e03a40a1c4b8ca59da31161d8d0109c0c9cd16fbf1e"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b01/14_blaa_blomsterklokker.webp",
+      "bytes": 43440,
+      "git_blob_sha": "4aecba1933b1f2968ca25b956d74acc5d3ba96ca",
+      "sha256": "1ee3cd7b7aba22d3d329133efc9b1836f61c238cb4240ed8c1e712a345f8cd15"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b01/15_nypebusk.webp",
+      "bytes": 50798,
+      "git_blob_sha": "c3b028771bbf1d83e577556ca89fa57a94c541a9",
+      "sha256": "be26cea350e2b131834b2b2e6e59977f06fd5d196e66f35232cc3bb26fa8280c"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b02/01_ballblom.webp",
+      "bytes": 362660,
+      "git_blob_sha": "aa6a051e28c9299513a3660d7589931b3cc3a903",
+      "sha256": "c23402fd33faca5ebfcc65c9e0ded08b03c53573bc5c578452a04e85c112e3c9"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b02/01_ballblom_v2.webp",
+      "bytes": 370666,
+      "git_blob_sha": "7f152df7254f87215ee1a28fbf90b94253d302e7",
+      "sha256": "495d013e7e08a72c1df5a4ca1e094402bb00b5a241d2474938eecbe8c9de8cb8"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b02/02_engkarse.webp",
+      "bytes": 394170,
+      "git_blob_sha": "f67f79670dd23783a42f79551635ff5dc96dcab5",
+      "sha256": "7f95d3ed8b1f9f619823b6ae34eb32c677a7ff9072dc326e5344d5510c7aab18"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b02/02_engkarse_v2.webp",
+      "bytes": 341946,
+      "git_blob_sha": "611c508720ab3f11fccad20f5033456b434658e5",
+      "sha256": "211b1333985454b5cbb124ed39c8828972d61ab01775f54177965c0b0449db16"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b03/01_hestehov_var.webp",
+      "bytes": 177904,
+      "git_blob_sha": "f23ea2f496921dd4e077f0c3aa4bb303c2fd6dea",
+      "sha256": "4220c88f825557ce88554456e3faba686ce2c2cf026923753e0746c8d187fafa"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b04/01_engkarse_v3.webp",
+      "bytes": 140904,
+      "git_blob_sha": "346744f204310f1ff066dedaad90721d1e39270a",
+      "sha256": "908aba78bc84baf83b4dff50f3ed1c1eb43c28392eede5431f66134652a307ed"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b04/02_ballblom_v3.webp",
+      "bytes": 149052,
+      "git_blob_sha": "69d93fa920043aec97204528ebaa160cd57f733d",
+      "sha256": "3422fc8480ef5a036a7e59e3033ad85ac15b87f1a87cb602000606ee32b66444"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b04/03_engsoleie_v3.webp",
+      "bytes": 260320,
+      "git_blob_sha": "a63657dea3251934afcd8b8669cace9899cf169a",
+      "sha256": "1e45c1fadcc7fb553f4aa8c4a30680645b711536891e04cc1f52071d31c03b7e"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b05/01_lovetann_v2.webp",
+      "bytes": 355434,
+      "git_blob_sha": "df3e933959180185025c33657c4c71cc00fd61c7",
+      "sha256": "7e82a9e47221136671cb1698f4a125891537fb3dbdc5ea25e8d83452d2d97189"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b05/02_rodjonsokblom_v2.webp",
+      "bytes": 392578,
+      "git_blob_sha": "feaad9255b0c8288423cb4a99f8d5a9472dfcd14",
+      "sha256": "4852503ee3983042e8354789d4dcca6d34add3e80dbbdc2cc2e7ade2b9630c77"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b05/03_prestekrage_v2.webp",
+      "bytes": 199630,
+      "git_blob_sha": "d343ff4a96d828e8d02f1c350cd98e253bd0db1a",
+      "sha256": "046b8da29ff791e880a0e6d5b7363c59e386cbf4145277bb7775a985355df32c"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b05/04_rodklover_v2.webp",
+      "bytes": 482344,
+      "git_blob_sha": "4e6719723b8a53416b76922b233727691a3fc41d",
+      "sha256": "48b390c5e3bba144c0cbb8286fdd9564e01c0eea5123cfc03d5175a4ea043455"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b06/01_ryllik.webp",
+      "bytes": 512386,
+      "git_blob_sha": "5b593314041bb8122f401f78695977fc7db8f31c",
+      "sha256": "187783f090a6930e0df231335bc32a0b93a3d30f1462290011e9d3592dd4b264"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b06/02_geitrams.webp",
+      "bytes": 247534,
+      "git_blob_sha": "1962c3082ad500cd52b419334d6470235a2c66b0",
+      "sha256": "2f26de179dab3249fb6dd7a21e22329b50866ace51fd730d18271724ca813bbb"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b06/03_groblad.webp",
+      "bytes": 400708,
+      "git_blob_sha": "23e2dcadfcb4750312c4fe9c17cd39e701a9139b",
+      "sha256": "a12e4b510f661b92df9a109288f0cf821f50967978ef4ab17555d4c4d54f6346"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b06/04_tiriltunge.webp",
+      "bytes": 436248,
+      "git_blob_sha": "f40d4d02f2a23c2a99344f8957bd37b37efe4978",
+      "sha256": "d652d25e9b070db3eeafa568e2dc593e3afc48cc98ef529f153741728dc87ddf"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b07/02_tiriltunge_v2.webp",
+      "bytes": 403716,
+      "git_blob_sha": "7000ad3263a04817f297896e8206c2b959de94fa",
+      "sha256": "0176eba5035d8bb77302fb1613560cd8fae2e83f200a89cfe9505c559c775f84"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b07/03_hvitklover.webp",
+      "bytes": 574666,
+      "git_blob_sha": "66aefcd7d3ea4ba4bfc5b272cfe8f6914a748a51",
+      "sha256": "f5159027e5684902c068dc7182912736ee296292d06293c477a7b5d5c1dc3a01"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b07/04_blaklokke.webp",
+      "bytes": 307146,
+      "git_blob_sha": "cf2580139a5359b7c2687cfd3a100a911756704b",
+      "sha256": "b7ad45eee829f5a5ccdb86d4ff6535364c4eec8e8ac84011d05a42c09f33093b"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b08/01_rodklover_v3.webp",
+      "bytes": 436528,
+      "git_blob_sha": "904cb1f0f91f665d76e9f07fcb9dbfd04912cb48",
+      "sha256": "0e851b85be2dcc934f975e8ea735d5b13d05aeeaadd76f37bbb12ca98c8be374"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b08/01_rodklover_v4.webp",
+      "bytes": 331512,
+      "git_blob_sha": "4aa2d6b97fd263caee0340286f2b876daa129c25",
+      "sha256": "7c244ba327fbcba16885f13660045e00bd2ff53c924cc8ce33eb121b5ad31f3a"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b08/02_bekkeblom_v1.webp",
+      "bytes": 586612,
+      "git_blob_sha": "3607fad83fde319a8c6e3478f14c425c5b72798f",
+      "sha256": "9bb6220f83653cad62c66bf9f3ee54a57bd79bdd58b43b41fd4b0729261a555d"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b08/03_bergmynte_v1.webp",
+      "bytes": 624034,
+      "git_blob_sha": "735048d4298361f0fd02bd5104dda28080381a58",
+      "sha256": "69b73254d3e497e77be0ddb8b479b8b589ebdb89bbfbf7875205bc27e17572c6"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b08/04_bitterbergknapp_v1.webp",
+      "bytes": 330348,
+      "git_blob_sha": "8d71e52d3ce87394903e1726a0915c75e5bc9d13",
+      "sha256": "a6250bdd5583f2dc36d88480285112ca3a99d79fa0bfd96c773f3e548e7b5696"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b08/05_blodstorkenebb_v1.webp",
+      "bytes": 601524,
+      "git_blob_sha": "cceb3134562f3eabc3f5700091777ecf59f78558",
+      "sha256": "2299eba9fe5e653906850bbbee2435c5eb29b238d46adf05983cdb877d8a8f5d"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b08/06_blaknapp_v1.webp",
+      "bytes": 499202,
+      "git_blob_sha": "2bbdcb67f0730a62db8bd81408a6033cdb19e305",
+      "sha256": "af5936c2ad58f9f44dfa28a4970fa83c10b983ef897f53f4d5a2ce6bdce6d3a3"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b08/07_burot_v1.webp",
+      "bytes": 742024,
+      "git_blob_sha": "dbb1eb58fcbf93c4e81c41dee607192f69d5f50a",
+      "sha256": "0e0af466dd7320ecac7f1f8a66127f6befb62abe734889764ed195c7df077a4b"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/01_enghumleblom_v2.webp",
+      "bytes": 537174,
+      "git_blob_sha": "1ce0c45d3af070907db440977ccb6de0889aefe2",
+      "sha256": "85200af04c3719a8ff54be70ecf06e3d4b10ce1688b14f07b7dac47006daad09"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/02_engknoppurt_v2.webp",
+      "bytes": 420680,
+      "git_blob_sha": "c26069fcd15e182ccebca3ed52e9e88458005fc7",
+      "sha256": "825820729b143d23fa38af05947177c1d77a77406f659afc420f9639a25bc35e"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/03_engsmelle_v1.webp",
+      "bytes": 337656,
+      "git_blob_sha": "1afbc358c9fee5ab1c7cccff5e08dadfc05b9902",
+      "sha256": "721b3c42ae16300d55856d7a41ce4a420fd53033fc0c56a77abd012c8484fcac"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/04_engtjaereblom_v1.webp",
+      "bytes": 179204,
+      "git_blob_sha": "2e25e6c9a06c6ae9817b1afd2c081a4f5e01096c",
+      "sha256": "dd1e1364b7956efc609f26e2d8c04d7f625c38fab0a4471118208136f506990f"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/05_firkantperikum_v1.webp",
+      "bytes": 266358,
+      "git_blob_sha": "ea1d0ad4f916927f3b4da59a1817353fc8b4686e",
+      "sha256": "10616b88cddb89f7d466f2257354e80d84de3c8fd34c4615bf654508a754aacc"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/06_forglemmegei_v1.webp",
+      "bytes": 326998,
+      "git_blob_sha": "de59258e141b0b922424d31a167a16b16335fae6",
+      "sha256": "4b166eca09c6f742ea9c512f36023b3a3a8f91b1db504bb31b86487989dd1a3b"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/07_gjetertaske_v1.webp",
+      "bytes": 216000,
+      "git_blob_sha": "6cdbe644470909f7b8ade074534413a84b444fcb",
+      "sha256": "68dcda34aadf063e6ff8ec1b3dfd0405b8b09732505e835853531213990dfa43"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/08_gulaks_v1.webp",
+      "bytes": 174300,
+      "git_blob_sha": "5e79619f6cca4e531f9daa56b7e0d5f7de6b2bc5",
+      "sha256": "b4554b33a1acf1093576ca20cb3c52c68f57891ca957a0ea181a14986b948f15"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/09_nyresoleier_v1.webp",
+      "bytes": 236596,
+      "git_blob_sha": "0384f753c644e46dbb868ab796f84b1c8e8d2238",
+      "sha256": "b3e85e035fe3061c6e6f35478c866cf4a5eda411ebd5c66ad208b4fcf30007e9"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/10_gullstjerne_v1.webp",
+      "bytes": 184904,
+      "git_blob_sha": "1ca9b46b49dd48977b8b463e667412018bf96c0e",
+      "sha256": "c9cd6ebc0b96bf802e255ba8b0dee451f51a6aa7136a90db96b7c743d3c6b966"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/11_gulmaure_v1.webp",
+      "bytes": 222906,
+      "git_blob_sha": "6f1d1d29598a30cc04cff7ccc85c0fc9dfa8756c",
+      "sha256": "a4a6ad7ef464989d2cdf850048fc010dcbfa999f150736990916d6dfc1d571f3"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/12_haredylle_v1.webp",
+      "bytes": 238810,
+      "git_blob_sha": "3f81267f338ce635c8de0296fa61f9647d72bcc2",
+      "sha256": "4a36a7ca70af33562744205ff82f1a7c4a13e8c89db0763e2ade63491b72f6ad"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/13_humleblom_v1.webp",
+      "bytes": 268886,
+      "git_blob_sha": "50fe2553702e114d6ed56902bbaaafaee0c7c005",
+      "sha256": "876593404ea6824dbe022f492a72d9de3abbab62e4a05502a79667ef792dab89"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/14_hvitbergknapp_v1.webp",
+      "bytes": 370964,
+      "git_blob_sha": "eaab16110ecafcd5ebddde8e72b6cd67e95ae30d",
+      "sha256": "b0961a578a70ed81581b8dbc80bfae995f33d1b7f3e3bf46ad572ed497c0bcda"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/15_hvittvetann_v1.webp",
+      "bytes": 488996,
+      "git_blob_sha": "44a541b7931cf837fc14a0c2b1d599f1bfef3d4e",
+      "sha256": "0f78e23328b4ab6aa68c92864b4818ba34aa714392b28da6764d570b76282dbf"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/16_hvitmaure_v1.webp",
+      "bytes": 301780,
+      "git_blob_sha": "9fa573ed27d6d8a61fe4ab5ac49f41d04926f7c8",
+      "sha256": "17cedd4edf8737fe30ed38042176ee6711ad14286017a0473c08e4567e47baba"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/17_jordreve_v1.webp",
+      "bytes": 356440,
+      "git_blob_sha": "c63341e153213897a685ce9c8693841ceee771f8",
+      "sha256": "a52521d367b6f3070e387f4a6b3a7c6f90ddc15dbf0c379468e5fe515da0ade0"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/18_kattefot_v1.webp",
+      "bytes": 343638,
+      "git_blob_sha": "e28389f70fcfc55beacf7a22d4b64bbaed2a9178",
+      "sha256": "5fd496781db591ba52410e6e2f81ee29f41f3f076e68063fd8aa2345ebbdea05"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/19_krypsoleie_v1.webp",
+      "bytes": 523100,
+      "git_blob_sha": "3eb62d0fe328cd08854bd6529c03f8955c82af29",
+      "sha256": "56f8ed4906d6f816a51a1120bcc4532df3fc2b82f3697491602fe7c304e057fe"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/20_krypveronika_v1.webp",
+      "bytes": 516662,
+      "git_blob_sha": "85110ad6d12e4ef371726d4f9ff999f4abfe814e",
+      "sha256": "6b1bfaf50cb89db281e5a4e9d788aae9aa65a09735e3f19ee65c699d9046c412"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/21_kusymre_v1.webp",
+      "bytes": 409088,
+      "git_blob_sha": "10a493cfb508782d0660afcf33596ff9aaf77889",
+      "sha256": "4b29286e0cd641a8c535f29c3448c8ef118c2767f3ecd4b7dc3332e88b5aa3f6"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/22_marianokleblom_v1.webp",
+      "bytes": 335914,
+      "git_blob_sha": "337836c6e473e66c1e1e00e6163047f5ff8ff0c7",
+      "sha256": "6b6a3fe08242fe4097e97c93b6cf98dd18ad38e1e73bbf092b3470e1027a1319"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/23_lungeurt_v1.webp",
+      "bytes": 514318,
+      "git_blob_sha": "747b129ec71ed52ff69f51bdac8843f741c093a0",
+      "sha256": "be9f9a53577f261d62a724f1f796d4595ba8fec039422d54954954e39f40d366"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/24_markjordbaer_v1.webp",
+      "bytes": 558758,
+      "git_blob_sha": "c08bbd0f1b98b6c10c6755e0915e4844e43caae8",
+      "sha256": "daf7577e0c0d84ff55f88fb02cb3ed6cf6a5bb64f8699bb203e1ffcd7bf28994"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/25_meldestokk_v1.webp",
+      "bytes": 434046,
+      "git_blob_sha": "bbbb6dd2f5149629016ddb138f8fdc6806a00875",
+      "sha256": "51fab312d378dfca94c0dc8775dabfca83b682cc73ce343253adda40596e1c5a"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/26_ormehode_v1.webp",
+      "bytes": 504392,
+      "git_blob_sha": "7f83fcce4e1ba246dea7c73a1d31bc2589b8bc08",
+      "sha256": "a836f6a801eb3ef6e1e69311b6943ae4926091c4c970df94adb832c481e000c0"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/27_stankstorkenebb_v1.webp",
+      "bytes": 635120,
+      "git_blob_sha": "a057aae517028ebb753b97f76eb11a44bb83ed50",
+      "sha256": "e96c24ef583ccd1b8eed7164432d38f07f03aa5fd507800da33078105fc36cdf"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/28_perleblomst_v1.webp",
+      "bytes": 375032,
+      "git_blob_sha": "1bc873a3e3a30d552e2e77d25f21319c5a1ce93b",
+      "sha256": "0524e8a2455f536aef67d543cca1c0bb24b158bfb71e586a3d8e73aeb0d64213"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/29_prikkperikum_v1.webp",
+      "bytes": 268158,
+      "git_blob_sha": "efb9ee18fb2da3f799064cfdfe6429be46ac0a76",
+      "sha256": "e761678d1a3cc9e4dcfd47fe69bd9af38af803b475d4779bd20925607496fb56"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/30_prikktvetann_v1.webp",
+      "bytes": 516072,
+      "git_blob_sha": "6fd16ab8d8473c97b12eaa5f06e0d40d2be08c46",
+      "sha256": "69bb1b961c521d9a862c04f43e5ba2369cf7e6a3a9899e49d8b6194dd431c023"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/31_reinfann_v1.webp",
+      "bytes": 568784,
+      "git_blob_sha": "5efb130ebf1da42f34b09e7aa30174647e76022b",
+      "sha256": "638715a96ac6581f37c6e95e421855ed901407ffa7d46d6b2814272c7549aac5"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/32_russblastjerne_v1.webp",
+      "bytes": 312602,
+      "git_blob_sha": "a89e49d8f90fa26f7e5c8ed5b2d63ae0ca3b5f4c",
+      "sha256": "e8ee55063f0dc3e95385489f6176ffcdadf52b62532f5a3168435cd870dcd980"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/33_sandarve_v1.webp",
+      "bytes": 384620,
+      "git_blob_sha": "098a4c460c4b289e79b651e5da7de582e75b7728",
+      "sha256": "4858248ca90e59ec934e8a5300f6d55b9e2db74cbc072f1b445df35cbfac16e7"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/34_skogfiol_v1.webp",
+      "bytes": 312938,
+      "git_blob_sha": "a28a6281ec9ecf7aac3ad38efb86fb8e98dc3f5c",
+      "sha256": "42b5da9adb26166ab2966397a06a98487ff48c2ffb2b72c4fa365508f0749421"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/35_skogstorkenebb_v1.webp",
+      "bytes": 481590,
+      "git_blob_sha": "f260e6747c79fff07b0b777e9419049dd373fd76",
+      "sha256": "1db93474b58cfb69fb7f81a92b4127d217616ab18b0d9fda8db595935c44eeaf"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/36_smalkjempe_v1.webp",
+      "bytes": 365688,
+      "git_blob_sha": "2dfbf434b6a84354fc014dac0934c443ebfe9177",
+      "sha256": "6724707d7240807c9257ae96cfa3228c47732c5d4d19ff74f8fd2ac48b0ded72"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/37_smorbukk_v1.webp",
+      "bytes": 486406,
+      "git_blob_sha": "28dc7efcb0b3083acda652756346a4d5a28778cc",
+      "sha256": "bd2efe70ef2977c9b98dc6aef335667a5140e03b46b1e1663dacd47ab38452b0"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/38_smaengkall_v1.webp",
+      "bytes": 265756,
+      "git_blob_sha": "6d1e5faea142ec030d3eb0daeb9605a22bd626c2",
+      "sha256": "f2d1191c4c187f871eda9bb1f476fe5370d8f8e9ae622a8a120a4efc7d1e93e2"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/39_snoklokke_v1.webp",
+      "bytes": 233926,
+      "git_blob_sha": "dda093727954c14ffa0a66c68619293ae0e74ab8",
+      "sha256": "15e5d7e9af32dd2bb2d153c23ad16638bcb9e907610aa56f6800ca248bc964c2"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/40_stemorsblomst_v1.webp",
+      "bytes": 347052,
+      "git_blob_sha": "4400ff7a9d88ad738b8634e937284e128240fd03",
+      "sha256": "11858e8eee1e7d6484e44d9e2c5c93bd745e434c9cd21f79a7244968042ce812"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/41_strandvindel_v1.webp",
+      "bytes": 318632,
+      "git_blob_sha": "060b5c4b85715031bb3be1311874ac84217b480f",
+      "sha256": "2e322ac30d42c9fe6ec3545a59f5288f80a8885b88868cac7ee774d943f38dfc"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/42_taklok_v1.webp",
+      "bytes": 422618,
+      "git_blob_sha": "7f113e39c77246b0108639ea0b0826289be752be",
+      "sha256": "5deb839805a92f758cc807f72ed25535da697f6a42a54666a5ab4c93b70ca207"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/43_timian_v1.webp",
+      "bytes": 392398,
+      "git_blob_sha": "8afe4243f368358688ff53ef77261a1f63bc0a1e",
+      "sha256": "8ced8716029fbfa736025e7ba14355bd6a77ef1ee3515ada05f35e43915ee9cd"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/44_tveskjeggveronika_v1.webp",
+      "bytes": 145768,
+      "git_blob_sha": "f722f50caf8ebd23a0bb51b20d98a3bc00ae6367",
+      "sha256": "6c7451030b49c611295a668ae5e77934e8c062bba11aea49ac7014213d0df448"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/45_tysk_honsetarm_v1.webp",
+      "bytes": 163054,
+      "git_blob_sha": "293651ec74359a58d1cf1c23a4b3c53fa7133b92",
+      "sha256": "5185828bf27bbafba63b2637963ca6b6028ae7c1441c2182a54fde00da65c7aa"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/46_vassarve_v1.webp",
+      "bytes": 390286,
+      "git_blob_sha": "54069d8d04a4c9a27e03f1f6733785ac1b7efee6",
+      "sha256": "308c7f5920329ce05521cdb16c8ec978f484d8805081542ff4da7da225601640"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/47_veihaukeskjegg_v1.webp",
+      "bytes": 343546,
+      "git_blob_sha": "4c005ceb93577864ab2d70b087518d73d3ef7e59",
+      "sha256": "b1d48c2fed07ea100c67d36cf78a9e391bbd96e4c9440a4dfd336c59246e3b95"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/48_villkarse_v1.webp",
+      "bytes": 342424,
+      "git_blob_sha": "fc13c33ad601be3209de7a9724f5ab3192b344cf",
+      "sha256": "3a74afa316971780900e378ab4c0af23f6980a11ba66b6f68ea56fa0de87d3b6"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/49_vararve_v1.webp",
+      "bytes": 259784,
+      "git_blob_sha": "6194f3d09af4bf90efa038ff7534a56b5a1d24ca",
+      "sha256": "d45f35d8e0324f82cf219c182afbe51b94626239fff99519e6ae148ef47ee3d2"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/50_varerteknapp_v1.webp",
+      "bytes": 323064,
+      "git_blob_sha": "4f5a386eb138d1ff6f6aacb8e8798a6ff73d3256",
+      "sha256": "2ada05209e8e9be10e81f3be9d017e75308c2d250ec14fec73e617cfc951e62c"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/51_varkaal_v1.webp",
+      "bytes": 390072,
+      "git_blob_sha": "0e1778c94ab078fdf8408e93048338a2a0580c22",
+      "sha256": "0a2a51c46f22ecef9e9458341d81952e6f7d67b0cbf8cbfc7d20f2a304bacd68"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/52_varmure_v1.webp",
+      "bytes": 459592,
+      "git_blob_sha": "b5c91c9233a2aea1eb42466eccd9d85e00bd4e3c",
+      "sha256": "d1ed24cf811c8f853ebf6959e9866cf38b3e546e481d6e415505403bceb35245"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/53_varpengeurt_v1.webp",
+      "bytes": 261536,
+      "git_blob_sha": "949882e56dd3786be44bfe0323bf60dba15ea348",
+      "sha256": "ae34def7539e01b6cbcbfd664b70414eb1076ea42fc3e5ea85696bd0571acede"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/54_akerdylle_v1.webp",
+      "bytes": 375080,
+      "git_blob_sha": "de93f9b14a7aa7a049f40b344e5284ddfbfd90f9",
+      "sha256": "2b059911d087fa3a460fd956e8edaebc3fa6b04273289ba7316c99cacb81b9f4"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/55_akerveronika_v1.webp",
+      "bytes": 351822,
+      "git_blob_sha": "0f5502735919f07ba0e8eb863c004c2afb21553a",
+      "sha256": "99a8cb60039cf1e3352190cb5f52df3a472d78b058556780decbed3f4e634d3b"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/56_akervindel_v1.webp",
+      "bytes": 312750,
+      "git_blob_sha": "914150925a8e8f59cbbbbc31660317f2ac783360",
+      "sha256": "5eda5b9fff4e9d98c1c6f9c4b30c9d7cc64927e16a5709235fcea38f926a7f74"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/57_balderbra_v1.webp",
+      "bytes": 401426,
+      "git_blob_sha": "ef76d51b2127e62c0df2a11ff65b70154c6c6001",
+      "sha256": "a7d6cf8ca9be294f6a78404d326bb47ab59fe28ce6121703ec7e9235afa7bc7f"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/58_rodknapp_v1.webp",
+      "bytes": 477438,
+      "git_blob_sha": "e7f9f81c22c7a5abaafb972d75622602625bb737",
+      "sha256": "8b23f30156b352b658a97266bf62bd3662bc3015a2205c52861ddc91c1a4b78b"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/59_rodtvetann_v1.webp",
+      "bytes": 430460,
+      "git_blob_sha": "9b28b062f2da609ef83eccbf59662401eb09eeec",
+      "sha256": "55a4b56bcefac7e0e3b2c4267f1a0d5cebede3221167b5adbe7277364bb3f98c"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/60_rosslyng_v1.webp",
+      "bytes": 577054,
+      "git_blob_sha": "ba6314781c3b81b6d775c05f1bffe109d0ab457b",
+      "sha256": "79beef89729f99fc720fe56652a940f98e196a9ab2fa9101743bdcfd5f80071e"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/61_svalerot_v1.webp",
+      "bytes": 426160,
+      "git_blob_sha": "f60778d725256fd3bb8d91f293f605d1a0781e72",
+      "sha256": "24eba8b539afbeb2598a3651e9c871d6e2fd6beacb2264b4f4384d29bf1192e8"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/62_rynkerose_v1.webp",
+      "bytes": 604712,
+      "git_blob_sha": "b66382b7a76f60773eef79ad46b3ecb425c41b9b",
+      "sha256": "ee75c09d3ac6a95dd9d261bf5ea2c4e398adc6102f3fc42ce23e158087d19cfd"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/63_hagelupin_v1.webp",
+      "bytes": 515038,
+      "git_blob_sha": "389ac8dc3a6e2a948695de1586f92ccee85c6ee4",
+      "sha256": "25149aa4298c21c4c0b4aa05f18e8e84d1f5b48572544f4f3c87241ac48e3d21"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/64_skvallerkaal_v1.webp",
+      "bytes": 516342,
+      "git_blob_sha": "27b6c73f26c53ed7c3840565605416b01480fad6",
+      "sha256": "f461b3decea5173e18f5edc56624361187f0ed6e08df4d7089743bde9570d248"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/65_kjempebjornkjeks_v1.webp",
+      "bytes": 458968,
+      "git_blob_sha": "1a22fff228e3e73d3d83d882e0be445b709c2519",
+      "sha256": "b4003ead09a50c10c4402dd8d7f2ca1fd4378968389225cfba7238728b791194"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/66_kanadagullris_v1.webp",
+      "bytes": 439150,
+      "git_blob_sha": "738ff7e58c4011fc1c2c96bd75d7fd9322ff9d07",
+      "sha256": "75d6ea60ec82b5d4e0b8e10220f993c11448113446a952dcff3b212741021242"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/67_parkslirekne_v1.webp",
+      "bytes": 589282,
+      "git_blob_sha": "8c33e23ca5587e0cc4db7ab889b762dc5abd9dad",
+      "sha256": "dfdfdd9a0b6643a8ef6ad6b0d8e92e8a514738d531bb92c5da88a6eeba0099b8"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/68_kjempespringfro_v1.webp",
+      "bytes": 452804,
+      "git_blob_sha": "e0ea9015f83e599d9fa8810f28bd67b16dfdd570",
+      "sha256": "ff45761113bede0cfd2b4ba3b07182831d59333e334086ab4052af5ddf56b101"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/69_gravbergknapp_v1.webp",
+      "bytes": 452242,
+      "git_blob_sha": "4e25f6210f4932d379a735d5c0d0601db376f91c",
+      "sha256": "f812bb63cfddc2e9e8e9b9b1efecea6e9eb723fd9e434a60ab54434f34b27cd5"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/70_snobaer_v1.webp",
+      "bytes": 371974,
+      "git_blob_sha": "499f861817273ca96a04bdab37ac368247867136",
+      "sha256": "25b1749bc280fae85ede490f4ef2b40ff763531861da821f8df18d5bd63b73bd"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/71_mahonia_v1.webp",
+      "bytes": 554422,
+      "git_blob_sha": "0fe084f5ddb1a57dc80c6306ca589d0cc5139417",
+      "sha256": "f5af790cc59b1433fc193567f932a362daf814bfa1f35a3ad337c93718d13682"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/72_berberis_v1.webp",
+      "bytes": 641248,
+      "git_blob_sha": "57d1070b052ec5b1f6c30650f47a688a93d14039",
+      "sha256": "20ed141df4e096ba46e0c25d28968ce2932a977b9403317ecd8bd875a2b4a1a2"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/73_spirea_v1.webp",
+      "bytes": 597610,
+      "git_blob_sha": "252c311109bcd3beb0535b242dba234d7ce6f811",
+      "sha256": "ece568085aedd4113b40db569b78f7f55f1940284e0534d1d2a8b8723f51f569"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/74_mispel_v1.webp",
+      "bytes": 696790,
+      "git_blob_sha": "8a4b2561fd576501e75f0cd2474eba8d143aab10",
+      "sha256": "070f9e5ead59525415a383d6276c479d61b4930e4fd5629d95f4c2fd066ad2a4"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/75_syrin_v1.webp",
+      "bytes": 660164,
+      "git_blob_sha": "8a0f0d616ae6f5c546a1366fdb049468c9128c89",
+      "sha256": "e9d56b97735d3fa1b3cd593a369b50d9d20bf7988e336b9ca0ac5bf98245ff23"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/76_buskmure_v1.webp",
+      "bytes": 855084,
+      "git_blob_sha": "d6f7dcbe2eda238ea05a9e614e893d4a6c3f38d3",
+      "sha256": "d27665a2ada50bcc41daa3fee90c0629d48a6ee850f1076751f314aad4e6a1c1"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/77_hagegullregn_v1.webp",
+      "bytes": 665178,
+      "git_blob_sha": "2c076dea8598603ed37c66fd1e24904166b8387b",
+      "sha256": "178f21865bf0b9e124fe51db70c73dbc4ee60cafa79af830371dfef4ba3a614f"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/78_russekaal_v1.webp",
+      "bytes": 499792,
+      "git_blob_sha": "610c7ba75478978a5a3cfdcb4f29f655fa555087",
+      "sha256": "fb733e18eb79ba11842afc8c0898f67622b8d6a00078f3cf6f90313f9ba90582"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/79_sibirsk_ertebusk_v1.webp",
+      "bytes": 794966,
+      "git_blob_sha": "dea018f7c4b396527db9b037d17bf44aae866e57",
+      "sha256": "f419c6c70fadf7a478c638f185204bd33009ffae8f7b21fb0778c036998f3299"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/80_platanlonn_v1.webp",
+      "bytes": 686458,
+      "git_blob_sha": "a9a52def2f4bfc226da05087c4805d2b5a5f8cbc",
+      "sha256": "896305dbd9b8657bacd0dbf4ea9a3e723a436f62d4d2c7003fd2b54930861e66"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/81_prydkirsebaer_v1.webp",
+      "bytes": 664922,
+      "git_blob_sha": "92789dac09f9a915b190774aa4e4fd87727e9781",
+      "sha256": "b9370364b571e26438ebdcfd61c6cbfc93e60d207086c1493b89302d06af73b5"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/82_prydpaere_v1.webp",
+      "bytes": 560302,
+      "git_blob_sha": "4edd7c7ee67c517f93ef85463f3394c1875a5965",
+      "sha256": "5c87844c345df2071db9732e0449f4a2ec9bf44ff647cd6adc5b65caf67e4952"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/82_prydpaere_v2.webp",
+      "bytes": 332938,
+      "git_blob_sha": "b83fdaa1c76f1741fdd0395983cf100631ee9eb6",
+      "sha256": "74be4133c52b7cfc07875eeb611a3539ad9c8d12f06c50b28344f5a869655cd9"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/83_sotmispel_v1.webp",
+      "bytes": 457074,
+      "git_blob_sha": "9f6a28b49ef751d7bb6aac307b03dafdfea1caff",
+      "sha256": "94b7d92595b4018367953c742ab37cdd6e6c7ce62904effb47b447ba5ce90a0f"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/84_tuja_v1.webp",
+      "bytes": 717060,
+      "git_blob_sha": "30147c996579632e9f612c3fd4897803381c14b2",
+      "sha256": "1856438dc86ae7fe1ea4369fdbb9dcd9131a02f3bf764ab75440fa87801595be"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/85_sitkagran_v1.webp",
+      "bytes": 505940,
+      "git_blob_sha": "9fc42236838ad22a748e3f5236ec9a83008d6ea4",
+      "sha256": "fadf60592fbc889e198a46c58448a056eb5fec5e12a1ac5763ee974cf796ecf5"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/86_aakersvineblom_v1.webp",
+      "bytes": 195010,
+      "git_blob_sha": "cb143fd0f24c23410b51f3d5e66c367855762c23",
+      "sha256": "1d9aa9e16e20e1dde8007e2758301c246458a4bc09129478b6ecdc6d0087e43d"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/87_kjempeslirekne_v1.webp",
+      "bytes": 413740,
+      "git_blob_sha": "15792add5d7eb8c4614c6f94e1b177e86db7bc08",
+      "sha256": "3ce3138381287d2c440efa4b296ccc59a1e6018689e499157d00293ee228bf3f"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/88_russesvalerot_v1.webp",
+      "bytes": 322782,
+      "git_blob_sha": "c0afbdff9044f5b0f079c62110bc71674e032eb9",
+      "sha256": "b7723c0cfc6558f8f47294816b3f5cb0df7a8b15cbd0e1ff6bf7845f0f3bd204"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/89_legepestrot_v1.webp",
+      "bytes": 518784,
+      "git_blob_sha": "ab547d4a1d66f930d63f684450c622b3919961c8",
+      "sha256": "2bef3885f2ed8884a4c3fcf9d701ddad76290286d27798c77a7ab3a0f22d2798"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/90_kirsebaerlaurbaer_v1.webp",
+      "bytes": 730024,
+      "git_blob_sha": "098124b91e5ef0557b5b3bcea8dfe38e157179ce",
+      "sha256": "7a9fc512cd9992178dc5e0b75b780c46e0e07f4b9f4c77d646b817691f85f313"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/91_hostberberis_v1.webp",
+      "bytes": 520972,
+      "git_blob_sha": "12d5fcb95e1a73249a7226f74603b914b4bc7b9b",
+      "sha256": "e2311af17cce84c664ebce0edcc6a8923be30b893644d1b6bbcbf9e3007971a2"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/92_blankmispel_v1.webp",
+      "bytes": 824710,
+      "git_blob_sha": "d7404ca56aa5a2cd106ba921efe7c079c1937bcd",
+      "sha256": "eb190de3faaa5790866595c7ee84af84bea956458149e8caaddc5e7897f50aea"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/93_hagtorn_v1.webp",
+      "bytes": 741706,
+      "git_blob_sha": "fd7c6eae8e1c7a4e6faadbb9568ad6c554b30300",
+      "sha256": "d931a22f1c9d2724587ace75853b5d481e72eba79a92c4160150393a29800a5a"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/94_svartsurbaer_v1.webp",
+      "bytes": 615696,
+      "git_blob_sha": "3059a859aea76264001162d81a29e5257192aa12",
+      "sha256": "e3ff78db64a32b06f5c5682e80c93775f5b6879ed2e78574002332d97b63ba85"
+    },
+    {
+      "path": "bilder/natur/flora/illustrasjonskandidater/b09/95_myksiv_v1.webp",
+      "bytes": 358988,
+      "git_blob_sha": "0aaa462e4cd5923a29c8c903521abe76f3169a1d",
+      "sha256": "68b4895f76506012e90fcd82a355346b59d613b13305d170af8fadb48f929343"
+    }
+  ]
+}
