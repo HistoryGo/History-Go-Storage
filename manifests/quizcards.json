@@ -1,0 +1,222 @@
+{
+  "source_repository": "Paradispartiet/History-Go",
+  "source_commit": "308fc4392803ada41d87e890ef18dafd81df6c34",
+  "source_tree": "e4ba38a201fcf870a254dac02d7c12dc13171da4",
+  "count": 30,
+  "total_bytes": 27038791,
+  "image_count": 29,
+  "status": "archive_copy_only",
+  "note": "Existing artwork, metadata and placeholders preserved exactly. No activation or review status changes.",
+  "files": [
+    {
+      "path": "bilder/QuizCards/Akerbrygge.PNG",
+      "bytes": 3267903,
+      "git_blob_sha": "eff15fc68efc2807e45ddcf8fde5c44b575042bc",
+      "sha256": "a044cff69b1f0d00a924240c742e733ba98139001a669094391d8ecddb4dc332",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/QuizCards/Barcode.PNG",
+      "bytes": 2429472,
+      "git_blob_sha": "549a62ef1c7a0c3dcb4a050f3dd9b5b3d18fd79a",
+      "sha256": "8df363bb201a7de8ac672c530987e024a540decbc2ddcc331de401c750c35510",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/QuizCards/Bispelokket.PNG",
+      "bytes": 3248375,
+      "git_blob_sha": "0523692404056f86819fadf3b7335231aa3202ae",
+      "sha256": "39027068c3d4fe43a68eaa438687e1f47cf39b7191e384514806d1bd097884c8",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/QuizCards/Bjørvika.PNG",
+      "bytes": 2634250,
+      "git_blob_sha": "8be985c0da4b8f16eeff039b0ad2356e9baf1d27",
+      "sha256": "210114aa15127233add378711e7f3c8ee7bf53113a1d2c0099839672967320a1",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/QuizCards/Bogstadveien.PNG",
+      "bytes": 2302773,
+      "git_blob_sha": "f0f6d33975e8bd24f3f85f20feed39fd98cb503f",
+      "sha256": "d1d41e0dedc46bc974a6004b7023fce2cb31e0c44a735004da390f57cafe61a7",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/QuizCards/DamstredetTelthusbakken.PNG",
+      "bytes": 2562189,
+      "git_blob_sha": "e9f4823374b7c4d584df580e5ff4e99a83b11ee6",
+      "sha256": "7cfa40c184f1de744a1a5e5ec925c6adb9b61bf8b1d99c04698fc908786625dc",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/QuizCards/Gamle_Deichman.webp",
+      "bytes": 167592,
+      "git_blob_sha": "836f7119647695c48300a17abd7374a08eeff13c",
+      "sha256": "b3daebf63ef0d2f62d15eec4e96cdf43ccf0795b347ee94f2830481a03bfc203",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/QuizCards/Grønland basarene.PNG",
+      "bytes": 1903103,
+      "git_blob_sha": "23fb92684b1aabe87a7682fa659e641930871f56",
+      "sha256": "8e93ffca40e7b9ea1d820e6a4090bc05e595b2524c35fae1dfee3c02914d1553",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/QuizCards/Hausmania.webp",
+      "bytes": 17048,
+      "git_blob_sha": "bf503e0c777e9129b22f04a1878a4c3ef79d780d",
+      "sha256": "52b5f61e20923e97ead9a377b5a969ccbde8d854d35750ebed2d140412aed14c",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/QuizCards/Hausmannsbrua.webp",
+      "bytes": 160332,
+      "git_blob_sha": "c95e7f95d823840575bb8bbbf2bc75106c69ed5a",
+      "sha256": "c45a0dc7df41739f3feccd14738240e1cc0df2c70f615e6fd8457d7de91e231e",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/QuizCards/Helsfyr.webp",
+      "bytes": 95980,
+      "git_blob_sha": "c4fd671a5979eed1ed02339752b6c29e3981ba69",
+      "sha256": "3410038bb8cd50476aac4fa8fc88df99b3f67610ff5b774ac4dec80f73b760dc",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/QuizCards/Kirkeristen.webp",
+      "bytes": 283016,
+      "git_blob_sha": "55003c4541211f76aca452c3f74dc5b837428dd9",
+      "sha256": "be33b516cf89d05b02b2c43e206ce40808674f745bcb1d8d01c1ccf1b377cc4b",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/QuizCards/Møllergata skole.webp",
+      "bytes": 29902,
+      "git_blob_sha": "5d82b94a88de73be445ab8abf170f9bea7964716",
+      "sha256": "206540db5c51f6a82fc244be217fc234d7253be082df2424e4d272b21a5871f7",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/QuizCards/Norges Bank – Bankplassen 4.webp",
+      "bytes": 287188,
+      "git_blob_sha": "b698e176eebbecb974b15f04339f29adf121bb23",
+      "sha256": "d97ad2a1869002922a5aaf052c07d1dc43b0f917ed2d2b16fdb9a4c577d95587",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/QuizCards/Nydalen.PNG",
+      "bytes": 1072439,
+      "git_blob_sha": "054a0c11dcb3a274212aec8c1671b459b2d8c35f",
+      "sha256": "69e1b826af75d0d428aff503b2b51de6b720043c32d879bb18dc2b572693d8c5",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/QuizCards/Oslo Børs.webp",
+      "bytes": 137112,
+      "git_blob_sha": "4d810ffc72f31887529e68cb771c21b117f0d933",
+      "sha256": "311e7b74f3decace7de108c43f895d84f6568875049d1dd362b8bf041a839fe8",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/QuizCards/Peststøtten – Krist kirkegård.webp",
+      "bytes": 10686,
+      "git_blob_sha": "6fed41c914761be650fa11bc192f3fbf1ea5d203",
+      "sha256": "73e4af2159f2d793fcfed843f65689b497a980671f2e905ecba570d22272ea80",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/QuizCards/Prindsen.webp",
+      "bytes": 221032,
+      "git_blob_sha": "119059f560fad1802c0ab383342f33cd44c5f1ac",
+      "sha256": "a51367d2eae99c705716552cd65c21175ad053e916e16cb9fb37b694145da4ae",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/QuizCards/QuizCards.md",
+      "bytes": 1,
+      "git_blob_sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "classification": "metadata"
+    },
+    {
+      "path": "bilder/QuizCards/Rodelokka.PNG",
+      "bytes": 51601,
+      "git_blob_sha": "6438d09529f7b897101dc8eeb08162850acdc649",
+      "sha256": "30e563bde40fe02b7a8d19fe47e9fb836c841936ccc9513c3b8303863860570d",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/QuizCards/Rådhusplassen.webp",
+      "bytes": 232558,
+      "git_blob_sha": "df0f6f6b2a84cc6678261230d44fdc641a14335e",
+      "sha256": "f298ea552419b5275c29bf497b0ba61a4f99f2f0919939de311814ccc4acf6ca",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/QuizCards/Slottsparken.webp",
+      "bytes": 488154,
+      "git_blob_sha": "d8ace860377333331fa7b1c0a36bc9f2257b654b",
+      "sha256": "67b87cb5e7853a30a84210262707eaa7e554e464f7c8ff5f1dd51ba6a5d77b63",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/QuizCards/Spikersuppa.webp",
+      "bytes": 112500,
+      "git_blob_sha": "56f61789eed38edc0064f79a113de8920430a01f",
+      "sha256": "60001da0d0014b622bad26a7e97573f16d0ffff5e6c07bdd967959948c436766",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/QuizCards/Tollboden.webp",
+      "bytes": 158878,
+      "git_blob_sha": "fed247864f9f5bd207948e6d8253de1220ed5328",
+      "sha256": "0cc126ffd9be9306723631b7076332a2bcf77ab1a790294936226e414cf31d14",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/QuizCards/Torggata_Blad.svg",
+      "bytes": 1862,
+      "git_blob_sha": "b93e98b3baeafc2f5df7421921c2fae0f79dfe9d",
+      "sha256": "fba97b6310d7ec738f143dc58ca1ec46cef6c5c9da1257c35795691d27930349",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/QuizCards/Tronsmo_Bokhandel.webp",
+      "bytes": 20924,
+      "git_blob_sha": "21e02957a4dfc9b5668c81ea9dbfcfc99f341342",
+      "sha256": "d28888cc8edb90f9ba3cc3fa8995a13af2fe71031c3e161f9d4da567619e734e",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/QuizCards/Ullern.webp",
+      "bytes": 138018,
+      "git_blob_sha": "cfcb2cee0254addd4263643025188148e08b31f2",
+      "sha256": "11f9933ad7baf63810ec7ed418757b0ac55b96bae08cf85b6134d214acb71926",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/QuizCards/Vaalerenga.PNG",
+      "bytes": 2752694,
+      "git_blob_sha": "428fe3c155b2373ff4384b0e3f0cbdfec54f02a0",
+      "sha256": "c6306eabce3b7760e9543db7206cbd18bde96a5defa395fbc5f15c0bfe799f39",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/QuizCards/Vaterlandsparken.webp",
+      "bytes": 125212,
+      "git_blob_sha": "9a135df9ef55e1427a9ba7a5d6e588d4351d56e1",
+      "sha256": "073a5d503c340d564fc277c99bd8360e15206a5c9346e2f4c085213261c15a57",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/QuizCards/Vinderen.PNG",
+      "bytes": 2125997,
+      "git_blob_sha": "e4175e3f7e0577abe61aae30a7a754b64387a206",
+      "sha256": "1eb7795f382478f95b0c4ccad9f47a41d5328d6625692eb06d36ae18acd65792",
+      "classification": "image"
+    }
+  ]
+}

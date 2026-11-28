@@ -1,0 +1,3680 @@
+{
+  "source_repository": "Paradispartiet/History-Go",
+  "source_commit": "308fc4392803ada41d87e890ef18dafd81df6c34",
+  "source_tree": "be156f402fbb97ae342047f33d7cfda905f3c955",
+  "count": 524,
+  "total_bytes": 365036250,
+  "image_count": 523,
+  "status": "archive_copy_only",
+  "note": "Existing artwork, metadata and placeholders preserved exactly. No activation or review status changes.",
+  "files": [
+    {
+      "path": "bilder/merker/Bilde.png",
+      "bytes": 1,
+      "git_blob_sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "classification": "placeholder_not_image"
+    },
+    {
+      "path": "bilder/merker/Subkultur3.PNG",
+      "bytes": 2444118,
+      "git_blob_sha": "107a10893ea9044ce014437f7e834e447803f2e6",
+      "sha256": "244bf25b678a5953c2dc8fcdc154e2dabf43d0cf83af5096a9b8e329388d55b7",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by-brodert-v6.webp",
+      "bytes": 104440,
+      "git_blob_sha": "ffaa8ed89fd1790552426d753a214ee7e049ef1c",
+      "sha256": "b039a718f97a61766766864157b53bf27a8b21fb703908c6daee8d84640d2a66",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by.PNG",
+      "bytes": 2545356,
+      "git_blob_sha": "185d827274815cfa887ab46777f91af5c89a45a0",
+      "sha256": "1e32b195f4cb7550bde07f2ff136778fcb0a6ec31646d8892376d59654a7cf84",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/locales/en/bolig_og_bomiljo.webp",
+      "bytes": 375054,
+      "git_blob_sha": "257d456482e35ed011ecce6d0222cf2fa87a795e",
+      "sha256": "7714de1512a880868a9a1d5a30c19aac44640f19813c41f3c52f045cded84597",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/locales/en/brutalisme.webp",
+      "bytes": 504400,
+      "git_blob_sha": "797208b35b6ee76ec647f3c1f824676784f45a54",
+      "sha256": "362cf3365be5fae912c9dc9e79a0a1bd3d427a36369fc2621270972e72a22368",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/locales/en/byplanlegging.webp",
+      "bytes": 1441326,
+      "git_blob_sha": "122c4392a1d1b645aa4c6e0703e8644c09085f43",
+      "sha256": "8b8e5e3d1ca8d7ba492b71dee92e5c2f9b9eefeb77b181943e72663efe99cd9f",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/locales/en/funksjonalisme.webp",
+      "bytes": 1430204,
+      "git_blob_sha": "56b67bab192c3afae75405ddc6a49f124b220040",
+      "sha256": "e1a17e4fac7d0d9e04967e45de4110f308bf93529251b2843e2493185c7251d1",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/locales/en/infrastruktur.webp",
+      "bytes": 1148698,
+      "git_blob_sha": "3347f8257de02b6db47aee5f3fec7b1e41903194",
+      "sha256": "14fc22e6f8654be757a97de83507c88a0b340b15e6a47ca83513efa1b0b45939",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/locales/en/klassisk_arkitektur.webp",
+      "bytes": 1308416,
+      "git_blob_sha": "4a5b40540e9f60ed9422aff98bff31b3391067bf",
+      "sha256": "8d6211bea6bf57ad3953f0407f296f3067fdfc6e03cd2c0b8954ea27326378e5",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/locales/en/modernisme.webp",
+      "bytes": 1349230,
+      "git_blob_sha": "b7dd61852b61eb6ee4022a026592ce2c0e725da9",
+      "sha256": "f1df587686f4812e985bce886d99effd12049e053f839c5e87ef9f6c385b7765",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/locales/en/monumenter_og_landemerker.webp",
+      "bytes": 505048,
+      "git_blob_sha": "bb73257a2db7187bc767b26297c64dc8258d3616",
+      "sha256": "586a776ee78846b4c5fd0746af00436c1418b6ddbaa9a0068622d29a63336aa3",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/locales/en/postmodernisme.webp",
+      "bytes": 1421146,
+      "git_blob_sha": "5f8743907f7a00d35d2bf75d2d07e6668fb3e396",
+      "sha256": "ed4a5625367e9d0992101d61ad8eaaa4c1c1fea01352275cc99343ffdbb7823b",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/locales/en/samtidsarkitektur.webp",
+      "bytes": 1390080,
+      "git_blob_sha": "e0319a12f57a188f58372bd7aad96544827de5ee",
+      "sha256": "a980642b096d7dc554f2b79a4f08c750a5ee2d393766ae71ea26d5a0c656a737",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/locales/es/bolig_og_bomiljo.webp",
+      "bytes": 368376,
+      "git_blob_sha": "4142ccb05b210a71d7d30fce48fab5e0b7dc1627",
+      "sha256": "325055c1292e88b400e83d246c7caf893abe0a03928bc521c59e7f73fc75c8b8",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/locales/es/brutalisme.webp",
+      "bytes": 503414,
+      "git_blob_sha": "2c2ec9dca69dd8195bebb8cd258d5b065e5be25c",
+      "sha256": "ba18e9d4fc61b53238cecccd8d7a8cdcb460168740b9662bfa6b45210fb7fdcc",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/locales/es/byplanlegging.webp",
+      "bytes": 1442734,
+      "git_blob_sha": "14d768bd5c3f5123fcfea90c6805a5e741d468b2",
+      "sha256": "f44bf1f2fcc9bd2abab90ea4a9c49592be2390bb1a499f2e112dfa5f68abdcf5",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/locales/es/funksjonalisme.webp",
+      "bytes": 1429906,
+      "git_blob_sha": "0b0706662fa933cb2e3da16bfe440cd6d7696b0b",
+      "sha256": "142e0070ff8f89886df0cc969240e7642081a385b881df36e524d7ffa24856fd",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/locales/es/infrastruktur.webp",
+      "bytes": 1151184,
+      "git_blob_sha": "96274490119044a3527c89dea78f0a79b62392b1",
+      "sha256": "7417c734633668da31db72e2d91be03116d04ee31a7cbcd961600307e471191f",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/locales/es/klassisk_arkitektur.webp",
+      "bytes": 1311104,
+      "git_blob_sha": "e96bb95b7ff4fe8556927318c2daa527179eed4a",
+      "sha256": "5514e70bccf21a03f37c3b5a538b4feecdc774aeac7a90801110ef37011edee2",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/locales/es/modernisme.webp",
+      "bytes": 1351012,
+      "git_blob_sha": "b2ada3c3babecec513a7037e8038c5986b4fdba9",
+      "sha256": "c6ab907b3b8404a152818ceed0e68f6594e0acd86bfd3d8d0773064efa9bd5ae",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/locales/es/monumenter_og_landemerker.webp",
+      "bytes": 504736,
+      "git_blob_sha": "2be431115d0f4d37386b400769142fe0796a995a",
+      "sha256": "00bf1ca68c57af36d68bdcdd8cde673b8e72be4d87887401da0df102ad8d24fe",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/locales/es/postmodernisme.webp",
+      "bytes": 1423106,
+      "git_blob_sha": "5ae09791bd96daea866984aa73318d85b563b8c1",
+      "sha256": "6cdf9a34df0a2038043e1f2fac163d3600ef3a114fb047bcbf0f1224cac6fd6f",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/locales/es/samtidsarkitektur.webp",
+      "bytes": 1388402,
+      "git_blob_sha": "fe33d235e058fe67a9814bbbcd889b4a12c005e6",
+      "sha256": "b4f3610f09da9bfebbf639f8e0ade7c79432bf2ea28dae21e7c216c676d601b3",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/locales/fr/bolig_og_bomiljo.webp",
+      "bytes": 372798,
+      "git_blob_sha": "1775154d36f6d281d2866402bbd68c8e19774605",
+      "sha256": "e4cdff21935567c6fa3cf0b64d8e1a6fcaebc37b490b0b7822cabd5f465744f6",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/locales/fr/brutalisme.webp",
+      "bytes": 496312,
+      "git_blob_sha": "442feb634e59c3295f6c30727199568edbaa029a",
+      "sha256": "5e36b3d2ba45c31ec1d51add62acf2b8a23e548f582c0c11bce77c6109256396",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/locales/fr/byplanlegging.webp",
+      "bytes": 1438040,
+      "git_blob_sha": "9715ee5f44b71b2d74b2300c664bb71db6246d08",
+      "sha256": "223dc2d0d99cef6c374af45a67f72643f9148a6ba082bf9f0d08e22eafbe428b",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/locales/fr/funksjonalisme.webp",
+      "bytes": 1428212,
+      "git_blob_sha": "776c4060feff1a9a6ac6d2ef3ccf50569d1bbad0",
+      "sha256": "f437b2ee30967338270916ff556e874cd8b56950cc591ea4039016a055b4113a",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/locales/fr/infrastruktur.webp",
+      "bytes": 1147922,
+      "git_blob_sha": "351f940f179531d2208cd6389d9dd8704281a98f",
+      "sha256": "2d6478600de3a696e0d63b8cdee4a9e0611cd4433b83d24b0083ef2eec2b05f2",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/locales/fr/klassisk_arkitektur.webp",
+      "bytes": 1307530,
+      "git_blob_sha": "fdf344e0d919b159a1b90a2ab599229bcf93f777",
+      "sha256": "6b47e3aff66200039d02216b7eb3f37738508dc5e81067c36c963fa83c561e7e",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/locales/fr/modernisme.webp",
+      "bytes": 1400904,
+      "git_blob_sha": "fd10fba1d7affdf04783359027a3f203b8e19d23",
+      "sha256": "40e5ad4c7663d1d2d0427a56acb663ec035f42a4f267d01e2dec48614f2ca14a",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/locales/fr/monumenter_og_landemerker.webp",
+      "bytes": 516186,
+      "git_blob_sha": "44f05a58d82f1e6b2bd1d10b30342c5879ccab13",
+      "sha256": "2f51b774d36c4dad272668f38504e836214d128edd6dfa155ac7486295318fdd",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/locales/fr/postmodernisme.webp",
+      "bytes": 1458744,
+      "git_blob_sha": "f7f3ae863b950d4f54b905046ddb30bf03d7d555",
+      "sha256": "72b196457cb7ca465ed4017fea8efe42e0371478f85cb25fdff8fe70e9c70ad3",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/locales/fr/samtidsarkitektur.webp",
+      "bytes": 1386780,
+      "git_blob_sha": "a23112e0334d554df9a1be6293f25244b347eb7a",
+      "sha256": "38e9d261d1022b8cc48d44d615f729109afacd98161921be1a78d279b80c6403",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/locales/pt/bolig_og_bomiljo.webp",
+      "bytes": 372946,
+      "git_blob_sha": "8f4fccf12bbe0719839bea5f0809c61d96e004b7",
+      "sha256": "725434f78fae0e328acefb372293bb421e73c14d8900121e2bbafa3586b55e4a",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/locales/pt/brutalisme.webp",
+      "bytes": 503454,
+      "git_blob_sha": "68f975595ccabceb3005343fd623650c2a3885f9",
+      "sha256": "8d26929994717958349e30c29e31dad52f88682bb5f4bd90a90d1340e6b4cf7d",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/locales/pt/byplanlegging.webp",
+      "bytes": 1442014,
+      "git_blob_sha": "fe262d5e5cb2754e34cf9bd27dc88997f3ed4bca",
+      "sha256": "3780e31f89305f921a84f407b2633391cdcce5485d7a384c9dc5eca18dbce809",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/locales/pt/funksjonalisme.webp",
+      "bytes": 1429880,
+      "git_blob_sha": "ca3ae86d66f42adc23e78a451d3b210d8f993a6c",
+      "sha256": "ed3ec9075d27db8b256f7b6eb494a3b5426b867d9e7c8487d0a410f352885292",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/locales/pt/infrastruktur.webp",
+      "bytes": 1149026,
+      "git_blob_sha": "d7626fab3a3f99f5b85fae41bf971f6b54e31ad4",
+      "sha256": "b16d6e07c206a1ea4f659d3f19bb836c0c447ea0bb36da1407836bc6d2ca9cab",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/locales/pt/klassisk_arkitektur.webp",
+      "bytes": 1310292,
+      "git_blob_sha": "8d7283225fe1fbb07311c49f54a96dc882ad4347",
+      "sha256": "4094f12e677999b29c1adaa78696a011907b606ac46480c5dfae613ce256a36d",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/locales/pt/modernisme.webp",
+      "bytes": 1350720,
+      "git_blob_sha": "49a9a6254d27c56e2b6395433afcaa68388a5d44",
+      "sha256": "4d98019acbf06b649831d16d47e5f05af9e3f89d4d326d803dd9f555ef741c3b",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/locales/pt/monumenter_og_landemerker.webp",
+      "bytes": 505778,
+      "git_blob_sha": "624bdc0a60cde624a0342d000d2fa58d0db5c8e9",
+      "sha256": "38092dff81890a2c513f9c62340c7bc71a76941c531a87ee556dd125ead2208b",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/locales/pt/postmodernisme.webp",
+      "bytes": 1421214,
+      "git_blob_sha": "6b1f9df9ef5407ec698648da85b2165f59469831",
+      "sha256": "82ad3f78fdcffc5d7b8071f5dd464e49165cd141a4f821ee057207e0a8b3a341",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/locales/pt/samtidsarkitektur.webp",
+      "bytes": 1388474,
+      "git_blob_sha": "04a0c25d171485d544909cf52c0bc3067094374d",
+      "sha256": "94b1bf59dbb455c5892af6e44111da9e312e78096b46177318a9cbbad3610d18",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/originaler/byplanlegging-brodert-v2-original-1254.webp",
+      "bytes": 921456,
+      "git_blob_sha": "e4e00bf24c0d2e7742c539b41f6f37464cd2caee",
+      "sha256": "1ba84821cf3e26e5f783cee29fb00a65949739e98046289d0b434e3c9bdbd8a5",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/originaler/infrastruktur-brodert-v2-original-1254.webp",
+      "bytes": 2558004,
+      "git_blob_sha": "612fe7d4089d9d171ea47f2855fd7f00d8176198",
+      "sha256": "78861c5668929ae3ceb565bcb8c84e498007ca30b6c2d93a2bbdeeffcb18d873",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/originaler/klassisk_arkitektur-brodert-v3-original-1254.webp",
+      "bytes": 2657938,
+      "git_blob_sha": "ab82545615e5c3b2e9eef656975bc0a7ef8ddc9d",
+      "sha256": "89240b775f1afd134d722b0bed52af9aa8ab3ea183adb02e310aca97cb1e7ffd",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/originaler/modernisme-brodert-v3-original-1254.webp",
+      "bytes": 824080,
+      "git_blob_sha": "8d7d809059520938ec967ba65ec17b15e8555016",
+      "sha256": "634a620135db92014756dae154b51aa66f9ace1f5d4c83674cb34b7781df23d3",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/originaler/monumenter_og_landemerker-brodert-v2-original-1254.webp",
+      "bytes": 2646712,
+      "git_blob_sha": "dd923a2bcae6d4683210160cbfad00f8e52e7818",
+      "sha256": "0a43762f9bb660f3e07f3880e34ddbdf190284afd07a1f092504acc35ddd9540",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/originaler/samtidsarkitektur-brodert-v2-original-1254.webp",
+      "bytes": 913634,
+      "git_blob_sha": "ced178b8c6cf9eab7d4f9b5e01b4008d90cffdac",
+      "sha256": "853a1d7ffeffe214ed8fab6fe5173826d5f54db9975ab3110a734a3e46cbc9f1",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/oslo-brodert-v1.webp",
+      "bytes": 537770,
+      "git_blob_sha": "176242d403f453a77ecdecb97b59103b257d05e6",
+      "sha256": "58689595400dded9dbf65ee476c72250e4d4a856334c17e08008dba2b0b5a1b3",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/undermerker/bolig_og_bomiljo-brodert-v1.webp",
+      "bytes": 361104,
+      "git_blob_sha": "bf0c620aece5acf86f87be711b3b81da1387d6b4",
+      "sha256": "5558254adb020c3f6675b2b2e7bf69bfe1f495223a231b3eab79462081e33d5b",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/undermerker/bolig_og_bomiljo-brodert-v2.webp",
+      "bytes": 571816,
+      "git_blob_sha": "04af29c7220e9fa71daff9735e93f37349b66b85",
+      "sha256": "f11425ff75d4995b817761a0baa064e9dd6eb0f3dc9da0160f853748a31358de",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/undermerker/brutalisme-brodert-v1.webp",
+      "bytes": 498372,
+      "git_blob_sha": "e9fbcf4ac28e633bdcd62986bbc3e63cfc364774",
+      "sha256": "19ba27d9c3a0c49488899fa7cef6cbb56a8a8b4a9ec82401f9797a1753c4d427",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/undermerker/brutalisme-brodert-v2.webp",
+      "bytes": 575512,
+      "git_blob_sha": "b1513528da31597d346c44bbbd698d4505c698a0",
+      "sha256": "658909e24c8a7724aed0e9eeef2d533f3838fc52f6e6e1c372856a576220bc13",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/undermerker/byplanlegging-brodert-v1.webp",
+      "bytes": 544032,
+      "git_blob_sha": "65595d94eb241d71046167e6b24e1bec35b4cdc6",
+      "sha256": "68591bec74019f83bfa3e23c99e82e157ba0fb8b477cf5df628078df08d35540",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/undermerker/byplanlegging-brodert-v2.webp",
+      "bytes": 636642,
+      "git_blob_sha": "31f2e27e12ba9236e7ee1ffce98e9f67a99705db",
+      "sha256": "8529dcf9861a4780ad4bb26809502ccbf73091bec2d836ec6714b3d7c7b8aec5",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/undermerker/funksjonalisme-brodert-v1.webp",
+      "bytes": 517496,
+      "git_blob_sha": "3e91f6d80ac58669de6340573700fb4876576857",
+      "sha256": "207af148f525ca0c767d06b1cf84b87b05ec89b87dde35fc9f232a844b74b6f1",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/undermerker/funksjonalisme-brodert-v2.webp",
+      "bytes": 570028,
+      "git_blob_sha": "00c5b010f23eebd082d4f3aed60364f9390c0dfa",
+      "sha256": "d3bc62261a9705fb6c3eff142df53e45cd8a29d31c93e19a7ac9a391bfbcdf7f",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/undermerker/infrastruktur-brodert-v1.webp",
+      "bytes": 1146888,
+      "git_blob_sha": "06d39c54af50bb0e1f27c1f24593494391a23b0f",
+      "sha256": "b624cd60e252e196866f6c4d0a15cee5ae758d73826d98c1d7744e8716e77d81",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/undermerker/infrastruktur-brodert-v2.webp",
+      "bytes": 1768320,
+      "git_blob_sha": "01a49b1e70e2ca6705b72d7fa5017666a21ba43e",
+      "sha256": "ea779090970c8e38f0b0ef6ac37198f9dd09e1b934c132eee1f1cced12b8f9ac",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/undermerker/klassisk_arkitektur-brodert-v1.webp",
+      "bytes": 253744,
+      "git_blob_sha": "6a9078d789c22bd4cb8cb0736d74a86f24ea63c0",
+      "sha256": "fb5b35cc3dd8d4e0d385dc594ac32da3ffd116d0e8e0df70b41b96f1c33425d6",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/undermerker/klassisk_arkitektur-brodert-v2.webp",
+      "bytes": 440936,
+      "git_blob_sha": "dda1d6f88cdd75c33e27b1eb8fc7f20985005142",
+      "sha256": "afc067c69e126821c31ab04ca4681f98e46a518c50ead2ccb82d6d3a3e5a5d92",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/undermerker/klassisk_arkitektur-brodert-v3.webp",
+      "bytes": 546280,
+      "git_blob_sha": "4ff888e5834bdac4b712a817b146b4ca6fdc4165",
+      "sha256": "a025663a651be7dc8b0c7aa87680cc25b75a1d41351d9f54cfad818590db192c",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/undermerker/modernisme-brodert-v1.webp",
+      "bytes": 540416,
+      "git_blob_sha": "0c10d1f8ded4fe5aff52aa584bbdd6af103ec1c2",
+      "sha256": "39d0403eb18789c1526c1f1825fa0caccca199958784c479039fb3cf152aaa5e",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/undermerker/modernisme-brodert-v2.webp",
+      "bytes": 620110,
+      "git_blob_sha": "4ca7bcb775569de6035cbd12d05de2a97afe04fd",
+      "sha256": "55334d30bd8f0f8312518276a8fb39db44b90dae3566d72ea319df5460b35c61",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/undermerker/modernisme-brodert-v3.webp",
+      "bytes": 563400,
+      "git_blob_sha": "b9913427c60de6c6561ebac2d5771a8eae6303f0",
+      "sha256": "712ff6f0d6d66870890e5d91fb2fbb93b797b06fc02b1430a1a30ec7601a03c1",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/undermerker/monumenter_og_landemerker-brodert-v1.webp",
+      "bytes": 518810,
+      "git_blob_sha": "63a6b5ae1a6c21feee22c79fa6d59cfc9d01079b",
+      "sha256": "ed86b6fa00a58f8948bf3b9681ac9375e1031e0efda6fc182426356851716c87",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/undermerker/monumenter_og_landemerker-brodert-v2.webp",
+      "bytes": 557058,
+      "git_blob_sha": "d796a350911ae5c5a32a7c8ed01b49eeb98d3364",
+      "sha256": "28f9824cc3d79954b4604a08b32057da0bb1a3370f7ac0ec5957da7ea41938dc",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/undermerker/postmodernisme-brodert-v1.webp",
+      "bytes": 478508,
+      "git_blob_sha": "5bf53d64134edee561a6a1d9b7007e9d5ddd8c55",
+      "sha256": "f87aa141d10d49d7b0737691fbb78ba436b93a3ba61a48238c4bef60f640bc12",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/undermerker/postmodernisme-brodert-v2.webp",
+      "bytes": 643864,
+      "git_blob_sha": "8efefe6df15cdec25f6e485b145bd3ac12f043b7",
+      "sha256": "fa3e30f3ce81fd2ac9bde8646546a989045100bbd72b537cb0f96d366754c703",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/undermerker/samtidsarkitektur-brodert-v1.webp",
+      "bytes": 505184,
+      "git_blob_sha": "93013c984dbb3dd800f89c01e203840a08629453",
+      "sha256": "147c5114f96cd883343bca5f45931a78de25d8070f795f9d77696daa316fbb88",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/by/undermerker/samtidsarkitektur-brodert-v2.webp",
+      "bytes": 586336,
+      "git_blob_sha": "d37ae297ea3b61b0ff86c114050b844e338f0f69",
+      "sha256": "8ff150f6b664b0ae9cbbad474d44bfd1e27980928930e1c66cac40eea3c81c3d",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/film_tv-brodert-v5.webp",
+      "bytes": 77800,
+      "git_blob_sha": "672a5df711f1f7ecde485d3a2813af5c68331ac3",
+      "sha256": "cfc95904732d53cbf778693c9c1e65602a93df0319042ff893babc578fbbba4d",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/film_tv.svg",
+      "bytes": 2717,
+      "git_blob_sha": "70700d488c137f0678e6a36c949cde182294ba31",
+      "sha256": "e48bbdfc075c0f27aa2b33daa67464206b176e87fd0991fc09e64f832e0cabd0",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/film_tv/undermerker/arkiv_og_kanon-brodert-v1.webp",
+      "bytes": 587992,
+      "git_blob_sha": "af07278da3b833a2ca334aba61a548f104187cfb",
+      "sha256": "c7d0699c85ae42de9bc94c73bf670e324637d22838f5273a4558c2d57a7ab5f2",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/film_tv/undermerker/dokumentarfilm-brodert-v1.webp",
+      "bytes": 474110,
+      "git_blob_sha": "0a0f7c768230ee6193f45f599077c370b8cb2284",
+      "sha256": "5930257ad941f0d8359283bd55411a6085def63c114ade5b3fedd463bfc58b2d",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/film_tv/undermerker/film_og_tv_produksjon-brodert-v1.webp",
+      "bytes": 472622,
+      "git_blob_sha": "6c282ad6b529d66f125b3b4c8e50b73fc025d9e0",
+      "sha256": "3b0680272984508d700055361a53129d603514ce0ae65e08d47e6cc3a7938301",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/film_tv/undermerker/filmfestivaler-brodert-v1.webp",
+      "bytes": 199394,
+      "git_blob_sha": "34552a30d3a5cdbf1d7635bdb88bc9679ea8bab8",
+      "sha256": "8400ee7d3ccce2d5e59a9f3dc1d5306c27e7a192ec80536e28af8bd2a2ef891a",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/film_tv/undermerker/filmfestivaler-brodert-v2-kandidat.webp",
+      "bytes": 508544,
+      "git_blob_sha": "5916b292911c86de4faebd6e4243561335b4a942",
+      "sha256": "ebb59193a4bb0c92ad0806f7d7a3a4c15a9ce2953107c5f1688b221e3266ca98",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/film_tv/undermerker/filmfestivaler-brodert-v3.webp",
+      "bytes": 404368,
+      "git_blob_sha": "0fe02fe5c6185ef3f25c549d8a984bb17d6e69f4",
+      "sha256": "ec1c62d99acdcddd0e5275624dd2e878430e9ea5cfe1acdac7b7dad83cc4276d",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/film_tv/undermerker/filmlocations-brodert-v1.webp",
+      "bytes": 184132,
+      "git_blob_sha": "501177a9805a384b3e547efb87b7fe2b8ca6ef6f",
+      "sha256": "d1a28895adaa50fa19f94ed72f5c6b6ac85abfc82c30befb291091bfc702726a",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/film_tv/undermerker/filmlocations-brodert-v2-kandidat.webp",
+      "bytes": 523002,
+      "git_blob_sha": "bfc3bda9826da0010c0907b6c6ab50d303cd3e7e",
+      "sha256": "7549f03819a8f5e67d6a9652471937b62f6c202b8ab14de895ddff13da686796",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/film_tv/undermerker/filmlocations-brodert-v3.webp",
+      "bytes": 420684,
+      "git_blob_sha": "3fdc85b11d902a53b0b71c514365ffb7a3bca9b0",
+      "sha256": "e2c44ebb35f46fef275daa17145a76806b651f6fa4a29784fc88e55d2c6fdb19",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/film_tv/undermerker/klassikere-brodert-v1.webp",
+      "bytes": 477120,
+      "git_blob_sha": "3678f64f2b526c6f1e80ae1b8703fe4310c43870",
+      "sha256": "39b28542ca4ca9215c54d8810df6e57bac1816a9000c1bbd6943c957d11550d5",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/film_tv/undermerker/kortfilm-brodert-v1.webp",
+      "bytes": 382864,
+      "git_blob_sha": "ed694fb448c582c27b0050d0ddc2e9afe6ee3667",
+      "sha256": "64257f44bbbf3a763fe8b3b8e3f621c6a708d4213d8c5559c0e1a8994e94df56",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/film_tv/undermerker/norsk_film_og_tv-brodert-v1.webp",
+      "bytes": 532784,
+      "git_blob_sha": "488ea8e23864b1db2130c7265d301f29a0628bc3",
+      "sha256": "b8c23b45bbf20f0308c82abea852d6a43ffda28cf11fe44344a5bf402f4efd77",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/film_tv/undermerker/nyheter_og_reportasje-brodert-v1.webp",
+      "bytes": 477942,
+      "git_blob_sha": "6fc42a9de07429e0371736c8c12f7036031a1c53",
+      "sha256": "19ba49acb138e57c8b219b1a13ecdfad232c9df552555122486f8ab607299a65",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/film_tv/undermerker/spillefilm-brodert-v1.webp",
+      "bytes": 256474,
+      "git_blob_sha": "03eead6f49f781be156bc6e0673d1d5c3d52c266",
+      "sha256": "6a3d302c7f4351c374ead2d99d00bf4d7ea465e3616c9e1cf3c87fd6962cc852",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/film_tv/undermerker/spillefilm-brodert-v2.webp",
+      "bytes": 510186,
+      "git_blob_sha": "9bb61029f1119855c972e18a828d4790cab86e72",
+      "sha256": "6d2bb5097dd1c0de21e817358ef2d45e1ddd75daaf8b400eaf38147997387db7",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/film_tv/undermerker/tv_serier-brodert-v1.webp",
+      "bytes": 448212,
+      "git_blob_sha": "0f46a5c0a65a1e4bf10431e2427df4fa580860a1",
+      "sha256": "63fe4ce0804be6842605359abee6501350ce1b012239157e6c76aa6b3d047a44",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/film_tv/undermerker/visningssteder-brodert-v1.webp",
+      "bytes": 577588,
+      "git_blob_sha": "8e8f7eb29b30b4ac78a4590a7492a8b1be60be34",
+      "sha256": "abb3129cccd305b3c4e338c09a6299320cbd2a988a81cae103631a9086ac4618",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/filosofi-brodert-v1.webp",
+      "bytes": 340060,
+      "git_blob_sha": "fe83310f204f0c3160ae259de8433771d81e6c36",
+      "sha256": "f6a1daf4456282f7ee5fb43722272fb48fdec3e852625503427c80a64e78f346",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/filosofi.PNG",
+      "bytes": 14999,
+      "git_blob_sha": "fe15a8f8e966c0c9d4f69a456e112be08ff9d77d",
+      "sha256": "cd7defced0393781bf3a187d23b3f1083578924b7b56a16f9ed780ea755ba0f6",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/fysen-mat.svg",
+      "bytes": 403,
+      "git_blob_sha": "e178cd315ef58c4337e3acae11b859854b0db0da",
+      "sha256": "f777d15579219ee11f210c587a5284dd1342702bb1c539d907e8730c3bc9ff5a",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/helse-brodert-v1.webp",
+      "bytes": 365982,
+      "git_blob_sha": "9e2de59f96e82e1bc42979108fdc71d07c6b57d8",
+      "sha256": "7918bd9ea343d807f3feb254e7b8878ff9eb60c7d55f8df66f6b280e31e5e24b",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/helse.svg",
+      "bytes": 2551,
+      "git_blob_sha": "ee463af1b4280cab2680bce38f56e72847a5321b",
+      "sha256": "505f0757ead25b157206ac26f2047c3a8dd54eb2ab4d0f7a5472fd5478d27e4d",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie.PNG",
+      "bytes": 2561261,
+      "git_blob_sha": "b74e316e34af8a4009c1e53bc5d7bd3c96849f14",
+      "sha256": "72c4e3033bf8c7e8070432f405518236409e0f27bbc87d115dd6defd8c382c3b",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/locales/en/attenhundretallet.webp",
+      "bytes": 167770,
+      "git_blob_sha": "04cb339ce9b873f79edc136e21e43c58ed9c8f0d",
+      "sha256": "ad7e196b86c354de39fb034f9bb1a8e33a57bb84779076bbcc2e0c735f59790b",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/locales/en/byhistorie.webp",
+      "bytes": 406474,
+      "git_blob_sha": "0fa809b19bf6a974398f905d20a0bf85d883b099",
+      "sha256": "4563c2efd363c3bc5fb74c81e58d4b24bbff9e928ac4f9daa1f1375da9050083",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/locales/en/etterkrigstid.webp",
+      "bytes": 479926,
+      "git_blob_sha": "580c0bcd47bb742a90ee5178c4d33416150f4370",
+      "sha256": "74b1d21542292e18d514f76d258cf21696094b5364d366507fbf30fef5b42811",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/locales/en/forhistorie.webp",
+      "bytes": 518196,
+      "git_blob_sha": "54007f2f1251c36778854bab036e52c4ccc74b15",
+      "sha256": "14f1da2e4c2ecdc5f70eca42c8003082c18a025359770d45b581b8a5807c8a30",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/locales/en/industrihistorie.webp",
+      "bytes": 410406,
+      "git_blob_sha": "ba50d004c605f18a990623faabbf298ed8ec93dc",
+      "sha256": "e43662d63ee3b82de71d72d6f109bcc5205ea038e16ac1de1b13e6bb5c41f711",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/locales/en/krigshistorie.webp",
+      "bytes": 350018,
+      "git_blob_sha": "92ea3c65003a7732a5dd2b317b2544e55fd3fb45",
+      "sha256": "d64642548a1749c8f1c21e541002a1b878f59f7cb9f7db9a7069318e944103dc",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/locales/en/krim_ulykker_og_branner.webp",
+      "bytes": 446010,
+      "git_blob_sha": "9526ea2901533eeb69031a88b42a756f101d2a54",
+      "sha256": "d38169e83a9391fcf7a782f39265435fa763bb751675b519ec51f1f6625e6f7f",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/locales/en/kulturminner_og_bevaring.webp",
+      "bytes": 380620,
+      "git_blob_sha": "5c01991d0a19e148346c84a53107e146587fe3b6",
+      "sha256": "812c3c5aea8578ee4e9d69e033e56c8e31fb6684b9b427ea415844f7f8b43072",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/locales/en/middelalder.webp",
+      "bytes": 275914,
+      "git_blob_sha": "4ef115455adc3a174928137b547d465ede49a347",
+      "sha256": "93b0adf2a8f935e1ca85a8df8319d1267b897e41686135725347ac18e8037755",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/locales/en/migrasjon_og_minoritetshistorie.webp",
+      "bytes": 353110,
+      "git_blob_sha": "7f52a235349b35e0a00f0145550a3cc0b199d6a2",
+      "sha256": "54000afd2566699d8c150505960602f611344d9575a45e9a28484ecfe133d9d1",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/locales/en/nittenhundre_1900_1945.webp",
+      "bytes": 174648,
+      "git_blob_sha": "4a5fcbb0c39c95fd49a4b7f9122d4e2f911373fa",
+      "sha256": "4ccd082acd559bd71b256d85b16045819d8bace78dabaa0f9f463284e8b18ce2",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/locales/en/samtidshistorie.webp",
+      "bytes": 344086,
+      "git_blob_sha": "f89e325f6050a7adecb6f238e57640c100356411",
+      "sha256": "6c6139dd99cf682da62506227cd35e0314a3ce328b8544d83e9b14514ab7a1f1",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/locales/en/sosialhistorie.webp",
+      "bytes": 380382,
+      "git_blob_sha": "91d3b3743bf69a015127cb473c0eb244633b15fa",
+      "sha256": "bc8ac464620e9b1ac9b42971cef45c449e1d2e0d127cf85a5c938d178f853061",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/locales/en/tidlig_modernetid.webp",
+      "bytes": 283952,
+      "git_blob_sha": "b02015143ddb2a5c89a4f93deb3316b44a3cd7c2",
+      "sha256": "d87884997f73f1178ab8081a5f841469794190d6e0f954386d8df87fe45170db",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/locales/es/attenhundretallet.webp",
+      "bytes": 166056,
+      "git_blob_sha": "4b250c4388cadc69313d4467a27f7da4aa7e73fb",
+      "sha256": "8944c224f9476c363ab8c3784419699fbab899adf7ff0a8b481ee69a047926a5",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/locales/es/byhistorie.webp",
+      "bytes": 407418,
+      "git_blob_sha": "021280010571110e4ddf987416437d8d66762ca9",
+      "sha256": "820379f5860903f182f4710034ad90f24f316dcd7963ac8d6be70ff9291e5ed8",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/locales/es/etterkrigstid.webp",
+      "bytes": 479520,
+      "git_blob_sha": "e195f223a5882a6521b5fd720cd6c56120d998ba",
+      "sha256": "1b5aba05b0e782ec8fd4a5268a604e9313876deaf90b4abb08f880318bf73413",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/locales/es/forhistorie.webp",
+      "bytes": 517640,
+      "git_blob_sha": "1bc66b5199bc3dce0d9593e65c721de286d4b018",
+      "sha256": "ef6a13b355ffc6bf8f2ddee96d9ffef3facec1d80086579b7d6ab816a78990dc",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/locales/es/industrihistorie.webp",
+      "bytes": 411240,
+      "git_blob_sha": "33b39604045294039e38dd57d1b28ba704c5612e",
+      "sha256": "12f0cffb40c42bda85bfb0d12ab998430412cc3844f3e3a84f914bbb9f3e7428",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/locales/es/krigshistorie.webp",
+      "bytes": 350410,
+      "git_blob_sha": "7b7c8f872903896bf2795c6c89908df0c0d054c6",
+      "sha256": "331b86d14d80daee97e3551921f217048ad5516f38b82ded426a0d94dc922088",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/locales/es/krim_ulykker_og_branner.webp",
+      "bytes": 447634,
+      "git_blob_sha": "593c1e945051ec6ce60f4ac328745b4350bf11a8",
+      "sha256": "6a9ffcebf20ae11b0706fbce34f430ce2d4b92c2ee7204f4ebdd64b3941d3bd8",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/locales/es/kulturminner_og_bevaring.webp",
+      "bytes": 380578,
+      "git_blob_sha": "bf920d95913e1d88ecd8e6a03fb87b355c35d407",
+      "sha256": "115afb0dc7b69ea1c102abc87b3a0d218cdbb1fac3484c7ad929ef260a1a0b2f",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/locales/es/middelalder.webp",
+      "bytes": 276410,
+      "git_blob_sha": "de0e50c79a6a18c4df0cdf89647e15252c69dae5",
+      "sha256": "0e032261dc34b1b5b324286d9434fcde437015e553a8e5e20c52b9ac51235fa0",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/locales/es/migrasjon_og_minoritetshistorie.webp",
+      "bytes": 354242,
+      "git_blob_sha": "95870ef5be3279476da84178f547ab08d1290cbd",
+      "sha256": "4d6db3c854fda1f6accb2a3e125d857d7945d5881a525e89ae8eb36c71ff244f",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/locales/es/nittenhundre_1900_1945.webp",
+      "bytes": 174986,
+      "git_blob_sha": "95e3e7be3927aabe6cbffa2333fe4adcc95e6377",
+      "sha256": "172fd0000f60cfb41493a579fcd5fa7d4b655b0e693f3c345109b477f15a551b",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/locales/es/samtidshistorie.webp",
+      "bytes": 344186,
+      "git_blob_sha": "3988f91a39c3bcb4f01f7041eadf26861fc01f81",
+      "sha256": "7308c8929a6a5e2d110993ada6aa0896ded7bc5fcad5d1028297b95724b3f5bf",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/locales/es/sosialhistorie.webp",
+      "bytes": 382030,
+      "git_blob_sha": "8e0e840c962bc803f9e4fc11f26b690b14559810",
+      "sha256": "33b9d2e6c9133fe4b57be2dbb8e592d142856ee6fe6800f6d2c3575a0a140b0d",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/locales/es/tidlig_modernetid.webp",
+      "bytes": 284772,
+      "git_blob_sha": "79c425930b7107819b28b15a50ddae14d28eb166",
+      "sha256": "46f33c908456a24be234836e1dc07eeb0d0dfebabb79f35878531d7997547c0d",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/locales/fr/attenhundretallet.webp",
+      "bytes": 167330,
+      "git_blob_sha": "7d03cc988654a74eb1abffdb2fc5ba268373517e",
+      "sha256": "b63eabe6c4e7a0f49b4d341cc67f950886462eb1cf1bd0ca29b63ac1699028ea",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/locales/fr/byhistorie.webp",
+      "bytes": 407768,
+      "git_blob_sha": "5f3ea4f267f10bbd2161fb2b62aa936b96888ddd",
+      "sha256": "b6382110104fce6ad0e69f8c6ae931e8c94157f5fa5cba5b2d44ecdbd7cff203",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/locales/fr/etterkrigstid.webp",
+      "bytes": 480090,
+      "git_blob_sha": "1fb118635bb4161a1d722044d9d30c65ab35db63",
+      "sha256": "8d637fbdca624f2520cd83e2a3b82ee975d2009d68868eee85866fe18cf0e696",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/locales/fr/forhistorie.webp",
+      "bytes": 517996,
+      "git_blob_sha": "2c3a9990f970a6efe07eda816772e2e33865d0d0",
+      "sha256": "66b8ef5337334cd948d40863bbb386d631e1bb53b8fbcd68f996743aef869522",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/locales/fr/industrihistorie.webp",
+      "bytes": 411040,
+      "git_blob_sha": "2d318f7dfc79753a73ccde8a75bb5382b45140e2",
+      "sha256": "e2019b7e08aaf707d38fee81518857c9086219aa88cb62a3b7214dc95df925b1",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/locales/fr/krigshistorie.webp",
+      "bytes": 350522,
+      "git_blob_sha": "6f2a5de73a2808f4ac336df5ca24226e57938fda",
+      "sha256": "fb3e7e5eeaf2cec82c0970eb3a2741bb12894aa6f00e79f03827b6e8e0a48d98",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/locales/fr/krim_ulykker_og_branner.webp",
+      "bytes": 447504,
+      "git_blob_sha": "138404a4e143643df957ab821e6a9dee8cd7d1c3",
+      "sha256": "b18550225d99c99fd92fe729f938781027c04c089b658f25c656b6b3a6d3b379",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/locales/fr/kulturminner_og_bevaring.webp",
+      "bytes": 379704,
+      "git_blob_sha": "3f7e2cf9015a36dcb660a9201c5bf1b2631838b2",
+      "sha256": "fb700f3b4d4d4ad6f5dbb6bcee81a4734a4e1c1d05d2b5649797c46cb8988756",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/locales/fr/middelalder.webp",
+      "bytes": 276396,
+      "git_blob_sha": "2696027da3e9923fcdae6fe450c865a50194fe00",
+      "sha256": "e4997e97ad660584ab1ff4e24d733f5897802376f3c2a568a7b3b33edaab5869",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/locales/fr/migrasjon_og_minoritetshistorie.webp",
+      "bytes": 354862,
+      "git_blob_sha": "cb8a0eb02feceed7ae0df6109bbf980e515a7fdc",
+      "sha256": "088f315c11b7bf029d25399aad5ec5dafa2083668fb3f8159b1b3d8e0980044f",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/locales/fr/nittenhundre_1900_1945.webp",
+      "bytes": 175066,
+      "git_blob_sha": "c589d7b7093a45035f07b1e228a478b648fe9e97",
+      "sha256": "2d261d7bc42d7feb65f5f289c2307f22b72a92b417d9c778072470d261a4f181",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/locales/fr/samtidshistorie.webp",
+      "bytes": 344058,
+      "git_blob_sha": "efffd1b892ed1be24e91cd298ee9a664787265ab",
+      "sha256": "e952b592d8f15995ba640f109b6d877c938638a7e8c08d82375d3560167adc88",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/locales/fr/sosialhistorie.webp",
+      "bytes": 382310,
+      "git_blob_sha": "fb30d0eb7fbeea27d1425374992575ebde8fe810",
+      "sha256": "84c60dc85af694e5abb91142a0a919f2728de526e2c2f096dfbce1138b7cfb46",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/locales/fr/tidlig_modernetid.webp",
+      "bytes": 284914,
+      "git_blob_sha": "93325670e9be69d9b9eee602271847695905c60e",
+      "sha256": "74138ecc7e9763b10fe8d005cf394ec44102896b381a84ceeb5540e6e7d87ce3",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/locales/pt/attenhundretallet.webp",
+      "bytes": 166784,
+      "git_blob_sha": "9d7492c2986a91b78442fddc0387ce1123007cc3",
+      "sha256": "e829de21c178e17efce1e15f7a2eee36bacd9ec36250c3282c2bfd3e75670269",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/locales/pt/byhistorie.webp",
+      "bytes": 407920,
+      "git_blob_sha": "bd951ffed4c7bd91ae0527b39c08c794147b9592",
+      "sha256": "2cb736b47286eeeb1d8f26c97f57401fe59a25d143a0296a1680cf6605d66de6",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/locales/pt/etterkrigstid.webp",
+      "bytes": 480344,
+      "git_blob_sha": "1d04e3b71a20c06063069222cf1db0f7956ac310",
+      "sha256": "e210133e104df880dff288aedbbfb184f8cd01eff87707e11e90fbc40bcd6c9d",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/locales/pt/forhistorie.webp",
+      "bytes": 518602,
+      "git_blob_sha": "cabddd7ef6566b6aadb1bd9ec123363232bfc8e1",
+      "sha256": "a7d80032304a13580482dd504a367ffdebd8d0ec5097e1ebfb5fac2b85af99f3",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/locales/pt/industrihistorie.webp",
+      "bytes": 411622,
+      "git_blob_sha": "bca97af69e7cabba5b711889be9a81f3de642428",
+      "sha256": "8ff1ba05655ef9006365389511116f5132c83626065372c8e8676a140c8f5a5d",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/locales/pt/krigshistorie.webp",
+      "bytes": 350766,
+      "git_blob_sha": "ea4286510b52f7a11743c484f832ee9617996e37",
+      "sha256": "922990052824095f6019ba49f00ae04c8b3b1c788befc5e8796b0290866b3064",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/locales/pt/krim_ulykker_og_branner.webp",
+      "bytes": 447222,
+      "git_blob_sha": "a23114dc8f5a8977dae9bf57f92149bd8ec6326c",
+      "sha256": "4ea6f4efd78875b3a61b1ec614c831150c52edc207fae12139f9000b6580be78",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/locales/pt/kulturminner_og_bevaring.webp",
+      "bytes": 380830,
+      "git_blob_sha": "749a0eb079af5fb9168ac3ece9d116c5b76e046e",
+      "sha256": "acf525e4b87f1a8504240caa4217641ee57c0856f48c48f7fe4af79c88770792",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/locales/pt/middelalder.webp",
+      "bytes": 276356,
+      "git_blob_sha": "77fa26e6422db07fdafefebfb781596e6ddca0fb",
+      "sha256": "d092c2750a73009ac937344e692b57b8b148f8e413436566ed1f2ff5bc576f44",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/locales/pt/migrasjon_og_minoritetshistorie.webp",
+      "bytes": 355022,
+      "git_blob_sha": "5ffd7e7aa9ff475ffa79fa4dfe1a503be66f59bc",
+      "sha256": "2ceebdda22a22d640e904379ab5beb3f67104c4bb966956936a6d22239b05278",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/locales/pt/nittenhundre_1900_1945.webp",
+      "bytes": 175058,
+      "git_blob_sha": "89188e5a487b1085a649be3cb501bc93f27cd2b0",
+      "sha256": "5c9f345918742fa312397095bd0f84af609b737ec6d1f822e537c4b5ca70073d",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/locales/pt/samtidshistorie.webp",
+      "bytes": 344312,
+      "git_blob_sha": "c19f2f3f5bbc1822fdee3c05727ae135800ba5fc",
+      "sha256": "8edc77ed0e99f4107b4aaba8ce756ef3dc36a74afb06c93cdeb0c0216cd7403a",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/locales/pt/sosialhistorie.webp",
+      "bytes": 381862,
+      "git_blob_sha": "3387ae39bc45563caa1c12df97471204a71fb4f7",
+      "sha256": "261e8d5db6179b608fe18aed8d7ed3312106eb742d83cafdbfe211a6d2fee768",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/locales/pt/tidlig_modernetid.webp",
+      "bytes": 284264,
+      "git_blob_sha": "9bf4657a7cddf6f52f31fe0047c1332f36abe24e",
+      "sha256": "be09bbfce9987ec27fefac4548fd95e1bdc22e2db737561ae305de504372e220",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/undermerker/attenhundretallet-brodert-v1.webp",
+      "bytes": 166898,
+      "git_blob_sha": "aaff24e81d940bc60d463e9aa2b9dd0d502ebc8f",
+      "sha256": "4f877eca2ae56608b9609c93b1697b775dbabd6f613fe75785ca45254cbea3fa",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/undermerker/byhistorie-brodert-v1.webp",
+      "bytes": 405414,
+      "git_blob_sha": "2ba0f83c8e7cd120312f88e97ba03bc295d2a63c",
+      "sha256": "3ced1fdcb88529cbc9f3d864227452012e62badba6c9a784a6697e7895c459f4",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/undermerker/etterkrigstid-brodert-v1.webp",
+      "bytes": 509358,
+      "git_blob_sha": "1415330db451469b02869664fc578ec47281593c",
+      "sha256": "58a95e2c146b22f53703371c3a32a75cae705146de7d49e70cdf7123406700f0",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/undermerker/forhistorie-brodert-v1.webp",
+      "bytes": 550980,
+      "git_blob_sha": "cda06198c91da713a17bf84bdc26e4b7aea71d93",
+      "sha256": "a99acbd1743fe010d143f178cd300fbd88a37ee3a6b13bf5416feedd723cc768",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/undermerker/industrihistorie-brodert-v1.webp",
+      "bytes": 452918,
+      "git_blob_sha": "8b70ae9e76eb790ac0352dd18b911017ef9e665e",
+      "sha256": "9246ed235bfe5251758448d42bff47e2113f4a9456bc01b500869a49594c9e39",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/undermerker/krigshistorie-brodert-v1.webp",
+      "bytes": 350018,
+      "git_blob_sha": "174713e5f69eab72be2d0bcd8cda6ac596b14f1a",
+      "sha256": "1411f60ad2ce6328f5f12b35dd7ed015376e59dd9314b109b9fd7708fa627b92",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/undermerker/krim_ulykker_og_branner-brodert-v1.webp",
+      "bytes": 446712,
+      "git_blob_sha": "ef274faad88d99b784b1ef7dc1f5f41c12735ad7",
+      "sha256": "55625906105881b90c3d3d5b56e3e69e07c01fd31437debe44572785738a79bc",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/undermerker/kulturminner_og_bevaring-brodert-v1.webp",
+      "bytes": 380224,
+      "git_blob_sha": "081c7cfc3561c750a36d56a0d16379e51b525a29",
+      "sha256": "25f93980a92f0b0bfb2a3b45cc6578e8928fa582ff718f57308e41fecbc5c47b",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/undermerker/middelalder-brodert-v1.webp",
+      "bytes": 279550,
+      "git_blob_sha": "2837fae1f07d67b620a67551f7baf6de26a43f04",
+      "sha256": "897b0cf1f8395de6ad913151daee884bfcdfb987474aaaa132c2c65121ab537f",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/undermerker/migrasjon_og_minoritetshistorie-brodert-v1.webp",
+      "bytes": 354764,
+      "git_blob_sha": "c41722a87eec8d4df024d9124a706c5f1b43680e",
+      "sha256": "eceacfaa13b4165551c124759de8cebffacfb67d6710bf32d3aa394e25891241",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/undermerker/nittenhundre_1900_1945-brodert-v1.webp",
+      "bytes": 175048,
+      "git_blob_sha": "8e3efbd0699364d6139990799b82159a42d9dee9",
+      "sha256": "8eb9cfa0d84dfdd39aef2c03cdb91ffa149d9fd45824738a4357aeaeb4a1e003",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/undermerker/samtidshistorie-brodert-v1.webp",
+      "bytes": 343558,
+      "git_blob_sha": "5a790c33a22ce5ab1507b813c8829f43dbdecb17",
+      "sha256": "d6a17747ee06b2f6d99d12235b6450e7f6208130466048b7cdcf59c3f2a2f4c0",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/undermerker/sosialhistorie-brodert-v1.webp",
+      "bytes": 381102,
+      "git_blob_sha": "2c0f10a8945b8c7e885b25c273c81a8c68b79ef7",
+      "sha256": "96ef4b4868d094c6bf645f24788903a715a49999dcdc932d0a4f657258cd0ca6",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/historie/undermerker/tidlig_modernetid-brodert-v1.webp",
+      "bytes": 283522,
+      "git_blob_sha": "d31a90232fc5d2b6754a5695db3da705af426184",
+      "sha256": "9261ab2a114c35f357d54bc216ca7af12ec4a08b5e539ccdc77c54d733c427e7",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/kunst-brodert.webp",
+      "bytes": 6896,
+      "git_blob_sha": "ce0bcb37bd50a53e01c96d02c3a6f50ef1a7d566",
+      "sha256": "d94d80de8e566ffbc6f1f68fe9341d33ba670da37ef7a7c1c0d9d621b2255aec",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/kunst.PNG",
+      "bytes": 2089597,
+      "git_blob_sha": "7e9e3f4a260d3f69d66dc3ec779143201dded920",
+      "sha256": "48519b33d32f19f4197b20c81f6613eb5b1e434bcf1563fd2cd383c1bebb93df",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/kunst.svg",
+      "bytes": 3319,
+      "git_blob_sha": "f599d77208d6f15f9a9ab97733550a8927e8d4ad",
+      "sha256": "559a1a354e77690131ba81031b9042255c51657f45763ac29bda46772f7f2ffa",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/kunst/originaler/design_og_form-brodert-v2-master-1254.webp",
+      "bytes": 646984,
+      "git_blob_sha": "4f534f2426ba2f0e12de66129077f2a82cb91291",
+      "sha256": "8feafcbce89655f6205b8393603ecc43799274fb0062c377829cb80842d63aa4",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/kunst/originaler/design_og_form-brodert-v2-original-1254.png",
+      "bytes": 3014157,
+      "git_blob_sha": "dff95f1b7fbb366ee3ec3a0008d63b9898f85584",
+      "sha256": "4ecc570a21abe4a32de0b73a953b11531f7adba12146a09a9f684f4ecbde3329",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/kunst/originaler/fotokunst-brodert-v1-master-1254.webp",
+      "bytes": 629038,
+      "git_blob_sha": "8be05e46a9a0ac90654b7b3e51ab2c9b68874ef2",
+      "sha256": "4959e0e3a9324d5453f9282c95f21f95f7cf7bf0873906fbc00bcb6985da662f",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/kunst/originaler/fotokunst-brodert-v1-original-1254.png",
+      "bytes": 3056608,
+      "git_blob_sha": "03907ce7fe5a353ef95c2915acaceae58646e4ba",
+      "sha256": "a70697b5921d0cfe7253ff9787fe870a8d9f0c4e75a89e9a024f8d436cc01d18",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/kunst/originaler/fotokunst-brodert-v2-matt-gul-master-1254.webp",
+      "bytes": 669896,
+      "git_blob_sha": "3c72d69e114601b4b0b526d5c1a9dc325bccbaa4",
+      "sha256": "c31c338d40889c44578d9a1e3b1377b8cc2183040aa0dbbc4973ed6770c258f3",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/kunst/originaler/kunsthistorie-brodert-v1-master-1254.webp",
+      "bytes": 711298,
+      "git_blob_sha": "d5b2f8e7ef932c73d73d6e04b20743e28a9f3c29",
+      "sha256": "b25e67e6d0aa670f4672f876641b2a9fd3e5d6101a3f96fe5a0daff4f89329e0",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/kunst/originaler/kunsthistorie-brodert-v1-original-1254.png",
+      "bytes": 3056832,
+      "git_blob_sha": "371329bd3507e8c820aca6e5d93efb15d262589e",
+      "sha256": "c406c5bf3fa279ef81268220c7f0d5e56df3bb7133a263b5b3ef7aa498c02f19",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/kunst/originaler/kunsthistorie-brodert-v2-matt-gul-master-1254.webp",
+      "bytes": 787518,
+      "git_blob_sha": "40c1a781283d1f57a73e6511bf9f5fb8c3870c62",
+      "sha256": "59667d90fe36e39a3ac9c6ffe3e9bb0356a18eba0e843b04512374d93b08a58a",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/kunst/originaler/kunstinstitusjoner-brodert-v1-master-1254.webp",
+      "bytes": 678908,
+      "git_blob_sha": "0286d3f2eba05ed03c20dc9e4ba4bed034dfcecb",
+      "sha256": "721c9a470a99ca54e0695cd3b52eed5c7796ea36b38397eec3b6d047838c57fa",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/kunst/originaler/kunstinstitusjoner-brodert-v1-original-1254.png",
+      "bytes": 3173979,
+      "git_blob_sha": "8030112fdb175b0dea02f0e6646da9227001080e",
+      "sha256": "15bf77a1aa3934057c7b30ca577a9e5e37b9e9ac3980c838df08328ac9f0148f",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/kunst/originaler/kunstinstitusjoner-brodert-v2-matt-gul-master-1254.webp",
+      "bytes": 669008,
+      "git_blob_sha": "8fb3ef75e44fdba7aa6e3223444c38b805975986",
+      "sha256": "a53d9b3719b1300b66d48bc171b439c9dc0a21217e9c1a05e1e4a6c91f93480c",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/kunst/originaler/maleri-brodert-v1-master-1254.webp",
+      "bytes": 831104,
+      "git_blob_sha": "569e788000015d06755525ef4c105ff511a2003e",
+      "sha256": "4fcb6c0f7de83bd1dd4c7a0eb1575ac5d563b53189791da0afe3dbdbcde91981",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/kunst/originaler/maleri-brodert-v1-original-1254.png",
+      "bytes": 3156429,
+      "git_blob_sha": "a33790ea2bc7f431b0ee1412a2255069a920b180",
+      "sha256": "4dd6c040cea3c5bdeae5db0a5727a00330f9beca952a16bf6d4b3f5f4b166ca4",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/kunst/originaler/maleri-brodert-v2-matt-gul-master-1254.webp",
+      "bytes": 711528,
+      "git_blob_sha": "13cc5451e33f97a4b97580df80d8023b07db77ba",
+      "sha256": "06d8badd43f125440692526e8f541a9b163acebe31b706c79c2a3042c7044ee5",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/kunst/originaler/offentlig_kunst-brodert-v1-master-1254.webp",
+      "bytes": 720568,
+      "git_blob_sha": "6f1e8010c5b4da8ace931fe876bdc74dea401691",
+      "sha256": "047eacc7a19ea9a96cd6f80c1203a9463bf512d700dd42d7922d33d4fb355134",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/kunst/originaler/offentlig_kunst-brodert-v1-original-1254.png",
+      "bytes": 3205291,
+      "git_blob_sha": "66edcfdfa08ed9d500d7b03514820c0c508c459e",
+      "sha256": "4ad4b83ad741f65e3f2224d7da0a1627d99d01e88fe84886eb7a3e0611b326a3",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/kunst/originaler/offentlig_kunst-brodert-v2-matt-gul-master-1254.webp",
+      "bytes": 666688,
+      "git_blob_sha": "e3aa5e9eb8e50a1c203e04afab3c36fa48ac5280",
+      "sha256": "a513b7cab62a6cdc42d726a74b1708889c5ee22d1074dcaf3530221a493e0745",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/kunst/originaler/samtidskunst-brodert-v1-master-1254.webp",
+      "bytes": 733654,
+      "git_blob_sha": "14bdb9f50dd36afd64f004e5c2f744d58b51c43b",
+      "sha256": "1045692c856a9eab7ac61b57fdf223b6dcd494b946400b41df954a921a373d09",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/kunst/originaler/samtidskunst-brodert-v1-original-1254.png",
+      "bytes": 2897326,
+      "git_blob_sha": "47fd8ccf43eccc4edd5faa210d3d69aa4cbde399",
+      "sha256": "998519573270dddd3366d49f7dd5ff401ef96c7dde080531627248f5f415faed",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/kunst/originaler/samtidskunst-brodert-v2-matt-gul-master-1254.webp",
+      "bytes": 780978,
+      "git_blob_sha": "f561d7fee3061dfc712cf5a96ce9c05b898c25a9",
+      "sha256": "e6f21ef063f54ff3c65d5d4a1743612bf44439d5b267b0e525e2ed5d074279c9",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/kunst/originaler/skulptur-brodert-v1-master-1254.webp",
+      "bytes": 673310,
+      "git_blob_sha": "ad7b510f419d240f8115445baa9640b999074578",
+      "sha256": "9555ac46ea7b5d97126baa819b616056808dff230b983ba7b8792d92e6a5a136",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/kunst/originaler/skulptur-brodert-v1-original-1254.png",
+      "bytes": 3238093,
+      "git_blob_sha": "e3ca875e28f69861728b2f05474c2b08b1255a3e",
+      "sha256": "de54beaddb65258a628cf916f9811aedd00a227f6e36ccbff967cc0376859668",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/kunst/originaler/skulptur-brodert-v2-matt-gul-master-1254.webp",
+      "bytes": 639180,
+      "git_blob_sha": "820cf494140919f61ac8d792ad61da42e552c879",
+      "sha256": "4ed10d58673969808117204a98ca89b3edfda526e74437ae7d32439151edaa00",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/kunst/originaler/street_art-brodert-v1-master-1254.webp",
+      "bytes": 727718,
+      "git_blob_sha": "9429cad437f1423603eb005fc8dba8f4b5c5f46b",
+      "sha256": "d17806e6163391bc43286270648cd66c731af19026b8ac7acd53a44a9cf8b476",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/kunst/originaler/street_art-brodert-v1-original-1254.png",
+      "bytes": 3094265,
+      "git_blob_sha": "11ce856df6212de71caf9a20bd8b0dbaca7305b1",
+      "sha256": "324d196cd15c7aae5d1d6eeac8028dffd987eea82f095d512b05ca5532b8d829",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/kunst/originaler/street_art-brodert-v2-matt-gul-master-1254.webp",
+      "bytes": 806384,
+      "git_blob_sha": "2b9d9dc34a8fef19fe70c58be256a6e400ab6570",
+      "sha256": "d9ca02d527a4ea6c7caaeaf48f7b5da15a14b78dd761da9e59a39638bd5c439e",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/kunst/originaler/tegning_og_grafikk-brodert-v2-master-1254.webp",
+      "bytes": 677168,
+      "git_blob_sha": "b504cb5a01aad4abb87df693664764c474b1ee23",
+      "sha256": "c55770490848938eb4bcf4269ab9c4b193fdff032bcd46d3c2cbc58972a3679b",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/kunst/originaler/tegning_og_grafikk-brodert-v2-original-1254.png",
+      "bytes": 3138934,
+      "git_blob_sha": "e2680b36b07955038b64b048159b6f316ed25ba1",
+      "sha256": "e0d4e8aa6820b94036312676326387974c8ae276809d4279c410aaa591a18a58",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/kunst/undermerker/design_og_form-brodert-v2.webp",
+      "bytes": 414038,
+      "git_blob_sha": "ac549d7c6dbcc44af67c2256c351c608633da081",
+      "sha256": "318a270ec13d6204fb6a7f8ad6f8fd423961dfd9947de48c505b7657138d1175",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/kunst/undermerker/fotokunst-brodert-v1.webp",
+      "bytes": 446724,
+      "git_blob_sha": "8eb5ff67976e34d743aa3d76060569f18ae161f9",
+      "sha256": "cb44883760cf5c5caa804ad7fb8b99dd28c95650221588fbf724f8504d29acc9",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/kunst/undermerker/fotokunst-brodert-v2-matt-gul.webp",
+      "bytes": 498476,
+      "git_blob_sha": "e2186190e270fbc3f8b51b739f6044e32d535f5e",
+      "sha256": "42513605e764effce6af9d68334bd0d70c46b6e3c92df0deef388e4005129f67",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/kunst/undermerker/kunsthistorie-brodert-v1.webp",
+      "bytes": 497802,
+      "git_blob_sha": "584f10a6584b658793a6e3666fcb326e80e7770e",
+      "sha256": "bfd74ee73661722d599a57fd21e26d079fa9abd2cd6722981bb9ccf6c5110468",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/kunst/undermerker/kunsthistorie-brodert-v2-matt-gul.webp",
+      "bytes": 585946,
+      "git_blob_sha": "4ee91168370df55bf491a77565cd5f486f982cf4",
+      "sha256": "c9c45e6575d74758e1645985e078eb8af5479c2a5a3c25c453e7c1fc07300375",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/kunst/undermerker/kunstinstitusjoner-brodert-v1.webp",
+      "bytes": 435040,
+      "git_blob_sha": "0b4a643decb6ce9d1d6de94a3c8bd5011c1734cf",
+      "sha256": "929aa44ea75bd9f7f3a0c096e14cb2d1f749308accf466b3923cc9dea27041e1",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/kunst/undermerker/kunstinstitusjoner-brodert-v2-matt-gul.webp",
+      "bytes": 512536,
+      "git_blob_sha": "8814ce0d9264693907609e7d5d8c28752db02dc0",
+      "sha256": "b080a557e83013a0793f3b2510c4940d06af4b1802283a758ae142b6fc285fe4",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/kunst/undermerker/maleri-brodert-v1.webp",
+      "bytes": 513876,
+      "git_blob_sha": "abcfa911bc5c6b373d29f98bf4b75955f7376cb3",
+      "sha256": "32d825009574b0f2df77fb4da8ec0376dbadfcb5423af7f91c05dd771b332931",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/kunst/undermerker/maleri-brodert-v2-matt-gul.webp",
+      "bytes": 513110,
+      "git_blob_sha": "881995746061ff6b992798fcde47631adda02802",
+      "sha256": "b24bcea54169ce3078e9a04e46599a60e5ebeede41a578bd98884211727d0301",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/kunst/undermerker/offentlig_kunst-brodert-v1.webp",
+      "bytes": 473906,
+      "git_blob_sha": "bb9508a6cc4b69b65bf1f45c5fd13fd2f164fff9",
+      "sha256": "8146888f546e5a89b001dc5f2cb32f3f44e089fa3f961b62b01e5b510576058f",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/kunst/undermerker/offentlig_kunst-brodert-v2-matt-gul.webp",
+      "bytes": 514396,
+      "git_blob_sha": "e2242cc2b06ea3bb03b9b4616fee5d00dd9752b5",
+      "sha256": "815587aee6729e6b573dd9aa864e02797f8911c31842c57c61d553fc6db0ed14",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/kunst/undermerker/samtidskunst-brodert-v1.webp",
+      "bytes": 506950,
+      "git_blob_sha": "e27b6d5fd11118eb63ef2f0105f5afa791e270b3",
+      "sha256": "39e8309cb86b1886f8941912262f45f4d99deb47abaad478beca1fd3f6f2da25",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/kunst/undermerker/samtidskunst-brodert-v2-matt-gul.webp",
+      "bytes": 575672,
+      "git_blob_sha": "115e15c4a92a57bf8934ca9bb638d330fec5467e",
+      "sha256": "5d23c6f1874be0dc9494e2df57f3d426d5aaf34f59287bd98252102a16ec5707",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/kunst/undermerker/skulptur-brodert-v1.webp",
+      "bytes": 454298,
+      "git_blob_sha": "a725010fda78f8253ffd865c8f1a65bfc18a35e8",
+      "sha256": "ac4e5c05ccc1084b7df7f2006168b405c5177761f9272709f8346ffc8ad4aec5",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/kunst/undermerker/skulptur-brodert-v2-matt-gul.webp",
+      "bytes": 452552,
+      "git_blob_sha": "a1d20677985628549c7066bbcf2a6240ade003bf",
+      "sha256": "d51404793f0286449f1a44c2034bcf6d6b8bd81f29e618b12fa0bbe09f40e4bf",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/kunst/undermerker/street_art-brodert-v1.webp",
+      "bytes": 494824,
+      "git_blob_sha": "f109b0a7e7b1414c094d4a956d9bd88e99b26e6b",
+      "sha256": "b7bff4572454fbeace554d72666bd3e1d5a8de04f7b8f408fe34a7e140654bae",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/kunst/undermerker/street_art-brodert-v2-matt-gul.webp",
+      "bytes": 599424,
+      "git_blob_sha": "0d29995b7e8a0e648074023f9decf942dd13753a",
+      "sha256": "6940b4fcb35f23ed479841705b330b0a54120bfe7b61bf84862e0f7dadb821ac",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/kunst/undermerker/tegning_og_grafikk-brodert-v2.webp",
+      "bytes": 511310,
+      "git_blob_sha": "e360e3dee1c2e1026cada172c3db85fab19ac5cb",
+      "sha256": "490a7e7af44e9697211a3a1d030561c3fe1007a55828b289bd86434127a57b20",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/kunst3.png",
+      "bytes": 2771185,
+      "git_blob_sha": "cdedac7a164efcf140477e7e5d7eb9ceab10da89",
+      "sha256": "558ceec9d50bf55b18f8794d38b4389b78504ba23961600c2b0cb20e27ae7816",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/litteratur-brodert-v4.webp",
+      "bytes": 70468,
+      "git_blob_sha": "c3a79907636967182604eb26d703cf8e2031fcc9",
+      "sha256": "60229ab09937bf1690e8df5489273aab0fe2c2a2eef06a5a8f296f0ad21efaf9",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/litteratur.PNG",
+      "bytes": 1979388,
+      "git_blob_sha": "b4b9da91c002b852353f3d93509413c61b25deaf",
+      "sha256": "7726ae6227ffbcfaa9a2e29de6b4ca4b4559c6bad1172e3788e401ea6d41e9b9",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/litteratur/originaler/barn_og_ungdom-original-1254.png",
+      "bytes": 3061219,
+      "git_blob_sha": "01bf355f5a1a8e322fab87afab7075aefe172224",
+      "sha256": "00484c7f1b0c4a025ee65a210cec1c5a412c7611cc56dc9938dd345c20f5f1fe",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/litteratur/originaler/drama-original-1254.png",
+      "bytes": 3083163,
+      "git_blob_sha": "79d70d412334d56f1184a1dc01d8ed9497b2b92c",
+      "sha256": "df7818465117aedad41e212ce96e027f4574b8fe7c4b2bc13d5952c57e3144b6",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/litteratur/originaler/forfattere_og_litteratursteder-original-1254.png",
+      "bytes": 3086958,
+      "git_blob_sha": "05cb4edea53ce13ae045545d11a0f08eacd30adc",
+      "sha256": "0178c45d3edc61d970f22056213f37215192b475e6abf4f3bfa2ae3700f597e8",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/litteratur/originaler/klassikere-original-1254.png",
+      "bytes": 3117487,
+      "git_blob_sha": "1427557fd194a83cff9c611800bd12cf13630e5d",
+      "sha256": "27321cb9565ed2b7aad241eedea43a4e1f2320f3abcd6f49a055506fa6704426",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/litteratur/originaler/krim-original-1254.png",
+      "bytes": 3049875,
+      "git_blob_sha": "4a4ea4a3974f19ad6e6d4582b8c0a4d2df249a1c",
+      "sha256": "18dc51a0e99f80041f5a9f3c2f15b5c6a1c2ab3ea9c84324cfdf1f477297843b",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/litteratur/originaler/poesi-original-1254.png",
+      "bytes": 3231171,
+      "git_blob_sha": "8f3c29c980608e17e407a409e606aee8c4c4744c",
+      "sha256": "cd8e43d263d3dc626c43539e689b5919fe70dd65a9ca44de4b45201931709606",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/litteratur/originaler/sakprosa-original-1254.png",
+      "bytes": 3021262,
+      "git_blob_sha": "574d9950dd170c56473d6a7ee0b6965278db6296",
+      "sha256": "b752daed3f28e7214d067813bdac1ee27bd2f5f4a4b7bd07be1dce9d9e9ccd3c",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/litteratur/originaler/skjonnlitteratur-original-1254.png",
+      "bytes": 3053210,
+      "git_blob_sha": "f30e28e90ddf5bf4eafc046d57f53e72dae212c9",
+      "sha256": "31e041b42db5d4f4b6f452a48432517108cf3ffbfa41c7270b1521b9499f5425",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/litteratur/undermerker/barn_og_ungdom-brodert-v1.webp",
+      "bytes": 536642,
+      "git_blob_sha": "df2dd0658fb8be0ae0c65b5729c2419f2e8f8b19",
+      "sha256": "40d09f35350b67fd32d6c004bb28af37163ef254a1c5a16b6d339e99da7278dc",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/litteratur/undermerker/drama-brodert-v1.webp",
+      "bytes": 517774,
+      "git_blob_sha": "fea574b5e7ef8f9f94b0676d085f84d420c5928a",
+      "sha256": "86a2d3d613c7dd71fb698f5689c7c050572528828e275372c8773de7c4e6ea71",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/litteratur/undermerker/forfattere_og_litteratursteder-brodert-v1.webp",
+      "bytes": 505752,
+      "git_blob_sha": "2986ae5c23a3717e8dea6e891471ccbce06e1a01",
+      "sha256": "d1c5f49a623c1c1291a4a9a17e9dfddbdf55cef6cb07cba2bc9fb4d3e2d99118",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/litteratur/undermerker/klassikere-brodert-v1.webp",
+      "bytes": 522704,
+      "git_blob_sha": "c76435819e717d57c1dd38a075451979254b1360",
+      "sha256": "4e678b2ce6c51209fed9d0b9de00a2b1ba79998a5af2ef57581637ad2e696b62",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/litteratur/undermerker/krim-brodert-v1.webp",
+      "bytes": 513794,
+      "git_blob_sha": "d40752021a24158cba386da7728713ca0ed8f55a",
+      "sha256": "f67810662f34e796896815ec032471c493b50bc9ad59d7112f8761ba49757d2f",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/litteratur/undermerker/poesi-brodert-v1.webp",
+      "bytes": 421530,
+      "git_blob_sha": "00fd176c2376543ebe5503c3a15b60d35dc078a5",
+      "sha256": "363ea0a23fba44e16482606a86e96241b5f52ac5b001dee626cdefcc3cc164fd",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/litteratur/undermerker/sakprosa-brodert-v1.webp",
+      "bytes": 518576,
+      "git_blob_sha": "834ac7628640dbabf3c6612eb1fdb07b62db0225",
+      "sha256": "f5bc46ae8b1037b7ecca2ac981b8cf1c9c7a6a4c707ac4e4d2e078c7b7cf7fa5",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/litteratur/undermerker/skjonnlitteratur-brodert-v1.webp",
+      "bytes": 532544,
+      "git_blob_sha": "a93584a0bec36f128fcb9b1760e51a137c1bd851",
+      "sha256": "8c5b61c93e53d6c42c26042c48d1901ad4dbb409da4d1bc372b7b1ebdfe5eadd",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/media-brodert-lysbla.webp",
+      "bytes": 8792,
+      "git_blob_sha": "d757c013c55b6e95838e4cb05eb457f84814c182",
+      "sha256": "0c441da73cff11e85411807c6c8f8c2a33f302d78c2aae9544a0ad75f4cb47bf",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/media.svg",
+      "bytes": 3043,
+      "git_blob_sha": "b68b0bd3722ac8421be21f33a55e7bb31742c6aa",
+      "sha256": "f5213ac7db994906203779395af3127027c1d2b91d9fedf3e20c9b4c0efdf85a",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/medier.PNG",
+      "bytes": 14492,
+      "git_blob_sha": "ae225156456a7b851d094199269313f8662fa1a0",
+      "sha256": "b9a3fa6209aba67d15cd5aac3769be2ba3d2e3f9af6e36611b2e41ff9c861e67",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/musikk-brodert-v1.webp",
+      "bytes": 306562,
+      "git_blob_sha": "1e99197d15a0db6b3c7feac727ff2962a25752c0",
+      "sha256": "a06a49e0fc319ad22114dade8e26564eb1dd9ea1bd973e4b63950353b06fa17d",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/musikk.PNG",
+      "bytes": 2524466,
+      "git_blob_sha": "bb974594160847c66d07f422e060ec9e352caeca",
+      "sha256": "b2eedf587cf4101cdaa11ffbc824b481e29aad49cac58c8aeb4bfd2257794e01",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/musikk/originaler/elektronisk-original-1254.png",
+      "bytes": 3109752,
+      "git_blob_sha": "ae9266b12e4fb6e747f55edf74b5e99f752d4a9d",
+      "sha256": "3ef997f7e8dfdee5e78e2e30a94bdc20a8c6e4686b297c6c1b418a4235bde7ea",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/musikk/originaler/hiphop-original-1254.png",
+      "bytes": 3133928,
+      "git_blob_sha": "dc852be4d4787fc49c574eb4622735a7c45dc0f1",
+      "sha256": "6b45584436bae0ac0fb064999f474ccb9fbf78c20d7f4c6f96ea176ab3368991",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/musikk/originaler/jazz-original-1254.png",
+      "bytes": 3039661,
+      "git_blob_sha": "4a1590e43d031934b4ee38274a23adcd005c343d",
+      "sha256": "a902a0b35b5cdd28e57fe16d0fc2b26bda4e796d72a41bd9415d7d182db41211",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/musikk/originaler/klassisk-original-1254.png",
+      "bytes": 2972116,
+      "git_blob_sha": "2ba548c357d75bc64433bc020ef11eec01d9bfde",
+      "sha256": "bfbbda7993fac8b4d2a73b39479e8cdc5e30a87b751789c1263d88b60c04bd67",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/musikk/originaler/konsertsteder-original-1254.png",
+      "bytes": 3022621,
+      "git_blob_sha": "430868ba3d8cfdfba82af9aa1657fee798ea0835",
+      "sha256": "bb1cca71c70e5c3c38b2f31f058abc2ace0df0103c2a7665c4bbbd657a738976",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/musikk/originaler/lyd_og_produksjon-original-1254.png",
+      "bytes": 3043076,
+      "git_blob_sha": "71ef46ae158077192437d364eac9c052ab92113e",
+      "sha256": "203451dd36cba7db2448b689db392f11e1f4282f0a46258fa9ef4b10ef290e57",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/musikk/originaler/pop-original-1254.png",
+      "bytes": 3019605,
+      "git_blob_sha": "a7f4bc432e3be789ce01df02a4c88f4efaaae2ff",
+      "sha256": "29798a2f9b7fb48202cf81bf20ed8f93771e0f3002a02051d88ed596427d875b",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/musikk/originaler/rock-original-1254.png",
+      "bytes": 3131197,
+      "git_blob_sha": "a2650ebfff3f792711848a6ca49a8d68d1af1e27",
+      "sha256": "b60b736e8df80e0055ac4743b12230f7472af83ad77fba31fbe35fec69cad786",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/musikk/originaler/samtidsmusikk-original-1254.png",
+      "bytes": 3080059,
+      "git_blob_sha": "346e35dabf1c155546f36febf439488d77677eef",
+      "sha256": "525a4b29d0d7f8c07de504d29a7f293b15c3a1648edcb213ad1035a1dac7db94",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/musikk/undermerker/elektronisk-brodert-v2.webp",
+      "bytes": 548326,
+      "git_blob_sha": "6b23d8636a43584037d26114e30f9502a2ec9275",
+      "sha256": "7a3faf7717bdb9bbc90706e36cc7d04f0473c2b70d6e045a264aaddf2c860b04",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/musikk/undermerker/hiphop-brodert-v2.webp",
+      "bytes": 550142,
+      "git_blob_sha": "f7a56842a0c8da86354f46a24d37b3265c2b5aad",
+      "sha256": "795edc0a91a365ab673e5aa1fc09ce51a17abc348b786fbd056b3cb433adf773",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/musikk/undermerker/jazz-brodert-v2.webp",
+      "bytes": 357444,
+      "git_blob_sha": "415366c89c70e7e17a8dfe5e8ea8902f19481bc6",
+      "sha256": "f68a5f09fefe090766d3691fba4d27472e2f37154a533b2894731166f1e74a6d",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/musikk/undermerker/klassisk-brodert-v2.webp",
+      "bytes": 444306,
+      "git_blob_sha": "ea348924fe9f1b564fcc5c0185af3ccfcea907a2",
+      "sha256": "8e82554b13a4cec81a7cd346fb50d481a065b9431bf9abebbcb36fd9fad827c7",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/musikk/undermerker/konsertsteder-brodert-v2.webp",
+      "bytes": 530044,
+      "git_blob_sha": "65fdc2143116a75412e042a2d6a2552099d69e42",
+      "sha256": "19e09ed1677ea6aa92b95671f2db23121d1e9fdbd148864d986f43a5720f2cbc",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/musikk/undermerker/lyd_og_produksjon-brodert-v2.webp",
+      "bytes": 517234,
+      "git_blob_sha": "31f379bd4c7812d2e393fb91df14bf30b670f5f8",
+      "sha256": "b44e0905723ba913b76e21c571b02c77db38927829011ad49b5021011bcffa35",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/musikk/undermerker/pop-brodert-v2.webp",
+      "bytes": 385398,
+      "git_blob_sha": "eb33a0eb802ac888f7d2c212aa6b4c7ae8a95506",
+      "sha256": "ab302c1bf1d0af9a94264a5ad6b83e48b0fa4067fa97ee72016ddb241fe48d93",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/musikk/undermerker/rock-brodert-v2.webp",
+      "bytes": 478234,
+      "git_blob_sha": "595d98f3d295c2551eb75b155fba6d9f7ce2f8e0",
+      "sha256": "29fdd19b0af0495d00db2c2e8939b930a4408b05340964fa1dc7c61270108a6e",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/musikk/undermerker/samtidsmusikk-brodert-v2.webp",
+      "bytes": 547588,
+      "git_blob_sha": "902740bfb76df2af0309956dd0f8dedb8495e51f",
+      "sha256": "25d0826eb78e1e6ecc9d183149e802084f114e8f512e025965923fe1f4664450",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/naeringsliv.PNG",
+      "bytes": 2703938,
+      "git_blob_sha": "4150b64dc3c048741f2d94576864e964d67f4d01",
+      "sha256": "f14d3f835942b49f34e095f3ef5eb1d8f3042ec63e5e0a53f2e58768fe1ed959",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/naeringsliv3.webp",
+      "bytes": 13964,
+      "git_blob_sha": "a85e8d1b128408d74145073e3f5f4730533cc474",
+      "sha256": "58c8e55000e9ef8be10e99b60ec1d1c77a2176d4e89836c71ab34401fab98b80",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/natur-brodert-v4.webp",
+      "bytes": 76044,
+      "git_blob_sha": "ea2ba4e77ba72c76b913ac549c70495d60871d2c",
+      "sha256": "ccc77b4722ae39665d9385620a286569874d099fd1a00e820872dc206a8bb91f",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/natur.PNG",
+      "bytes": 2172471,
+      "git_blob_sha": "33dbd4252d0e7c531241bf46c5d52010598b044f",
+      "sha256": "5c84428d31c19fb15400cacfbabaf0e39e282538602769d4e218c54493fa12b6",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/politikk.PNG",
+      "bytes": 2592220,
+      "git_blob_sha": "248926f74ba32fcbe1d3084430860158fe9bd0ca",
+      "sha256": "5d5dd4da0290b62e6527ded75d98b2b11b790b0eacc1f2307c886cfe81c60ea5",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/populaerkultur.PNG",
+      "bytes": 2632599,
+      "git_blob_sha": "488f74789bdcbd16c76a382e055a220113f1c230",
+      "sha256": "45505bf8da5f135fa9cccb0be6800f5847a2e2b805c97d9a4556a552b7c3473d",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/psykologi-brodert-v1.webp",
+      "bytes": 378340,
+      "git_blob_sha": "bc96981831dfdeb2ecfe49afe3b0d2a586719631",
+      "sha256": "5f21522909a6ac18173c73f27862a1c420e920a2fed7e4b1885de17edcb1aa06",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/psykologi.svg",
+      "bytes": 2880,
+      "git_blob_sha": "28d4b3d2095723371117cfd0a05de0e3cbe43b08",
+      "sha256": "a17956bbbbc75d9c3be01be2d2f5f0733b4307b190fbbfa60149ab85f7d80f86",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/religion-godkjent.webp",
+      "bytes": 18514,
+      "git_blob_sha": "661f793ea9b0f0f65078402edf87e7498b2f1ccb",
+      "sha256": "4202b7b41e58f98c3c409fcb84babc46ec46b30b5198b53cef523f393f4e9ed0",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/religion.PNG",
+      "bytes": 3307,
+      "git_blob_sha": "be517ea75e53562b27d790f9897fcb68a4205c11",
+      "sha256": "06b31d56dcd7529e966a2cf2a3ce6893de397bc719c82a802eea16526246c1f3",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/religion.svg",
+      "bytes": 2322,
+      "git_blob_sha": "8cd670e6364fe4082f9967dccae3a943196e01a3",
+      "sha256": "00ee34a194a229334192afe30cbb03c85fd37a9115c162ddc3dded57e842ac0b",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/religion.webp",
+      "bytes": 86190,
+      "git_blob_sha": "5156720a3f1a78a17e699725c246049413419bec",
+      "sha256": "44481e53a4d18f6f54d41ba9f071f4cf6b464636ead32e9c2c76594ded61acdb",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/religion/familie/andre_tros_og_livssynstradisjoner.svg",
+      "bytes": 1892,
+      "git_blob_sha": "8671db338755761d2654d3949b3e01961a044030",
+      "sha256": "9a15d95aef5395bc3db904a338d8d249b1dcde5e7278d9bd1593ec45d55c0e38",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/religion/familie/andre_tros_og_livssynstradisjoner.webp",
+      "bytes": 99946,
+      "git_blob_sha": "bd7ca01606b30c04238410e02136fe24c3fe305c",
+      "sha256": "962245316c9a2d451c3c8913df965ec967e69c683f0e15453aa733ea7fcac191",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/religion/familie/buddhisme.svg",
+      "bytes": 2382,
+      "git_blob_sha": "a21e829d5c38cd1205607fb775791cf0b44ca804",
+      "sha256": "0f37edb9ae6e08f643db79245399b2b8168c837efeb8de14ed793af296d34bcf",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/religion/familie/buddhisme.webp",
+      "bytes": 101344,
+      "git_blob_sha": "fa8a4b174f8d3047643b9cb0dd4e7fcaa1ac3b68",
+      "sha256": "e9e6ce3b1709c9af3552957fdf3874e65a3953ca52c27225be7b810b5efe672b",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/religion/familie/godkjent/andre_tros_og_livssynstradisjoner.webp",
+      "bytes": 11440,
+      "git_blob_sha": "1c5cdd0b6359065d7df2825a13cad139fe7ab30f",
+      "sha256": "2f99c4eb8bf9fb81cd58c7ff7be54de32f7b7e76e2b6f97d3527455e566edb7b",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/religion/familie/godkjent/buddhisme.webp",
+      "bytes": 12048,
+      "git_blob_sha": "9a721e31858bc0964d6105f62cb62c36077a7887",
+      "sha256": "37070d0a374902be04ab8453b82c27640236cfce02d6db8a44d7315107828438",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/religion/familie/godkjent/hinduisme.webp",
+      "bytes": 11214,
+      "git_blob_sha": "f21b38e61d92d6988c9bc6490dbf14975cf72e63",
+      "sha256": "8c8da4231f44b3b5975f37ff31f87a508db9ea3bec328c777275bb46f36f5cd7",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/religion/familie/godkjent/islam.webp",
+      "bytes": 10916,
+      "git_blob_sha": "f8cbc63929fba70fd94c3b81747efe8398bf4224",
+      "sha256": "d10c740113bd09ac1af706c846d231b69fa9efca12f01369a478f7788621660e",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/religion/familie/godkjent/jodedom.webp",
+      "bytes": 10466,
+      "git_blob_sha": "1425c46442670ed290b68207cbb7621993366ecf",
+      "sha256": "d1a116252cf98d2e56c155376f42eed7a861e8f011b5e20939abbd4799b66d86",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/religion/familie/godkjent/kristendom.webp",
+      "bytes": 10976,
+      "git_blob_sha": "b44a6988ac96e62f9ef20fc1e196d235ff7479e6",
+      "sha256": "94f4de72a80442b9cd4a889678705be3ca1d95372e0e1e6a002b3570fdf5cc90",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/religion/familie/godkjent/livssyn.webp",
+      "bytes": 11034,
+      "git_blob_sha": "c2c02c74dcaf163c7372a3f11e2323d63b378ca0",
+      "sha256": "a06a2c278a3a896f5194a558430f12bf20734e1983354e618c7f5c5aeae6edc5",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/religion/familie/godkjent/naturreligion.webp",
+      "bytes": 12300,
+      "git_blob_sha": "9ad36093a0698cb465c3a2e8e36e4956163fabc7",
+      "sha256": "3d4c79357cf592c41cdd499081590f0b1f78cdb6af0a6343f4995b4e117a3aa8",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/religion/familie/hinduisme.svg",
+      "bytes": 2839,
+      "git_blob_sha": "cd2719673fff784c9266f308e1b85867b1f0b2f4",
+      "sha256": "037678f4674d93c41bc5b3a1d932c47072cb6da7f945a35275ec725f2fe56baa",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/religion/familie/hinduisme.webp",
+      "bytes": 99356,
+      "git_blob_sha": "675aacb5a7d96ca84071169fbafe78f7db25469f",
+      "sha256": "dfe1953ce52c69060b71c180af22555a4c9808c27e4ae2f0a9964eec62724008",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/religion/familie/islam.svg",
+      "bytes": 1949,
+      "git_blob_sha": "609303a107bb08b2ccd348a218831673ae72b471",
+      "sha256": "0f95a369d81f4a4858169650ab15849633c56ccf1acfa0431b142b046105eafa",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/religion/familie/islam.webp",
+      "bytes": 85052,
+      "git_blob_sha": "d2f66da64e7f528a370d1ec2cedf7f7e041d88a7",
+      "sha256": "57cd58d9ae65e27eb7a2eb1f8ff7f8cd97de51292e812d23cd10d104e9600585",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/religion/familie/jodedom.svg",
+      "bytes": 1777,
+      "git_blob_sha": "c03b9ceb54b4aad87094646cf78f66c17fe993a6",
+      "sha256": "d1f6d2c043da7017ac9922959c097ff4fe093184e3f6e8c7f549669b35b54de7",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/religion/familie/jodedom.webp",
+      "bytes": 98510,
+      "git_blob_sha": "637ae96b5aa87292ce99e68657c78f153fdc939a",
+      "sha256": "fb69fcb94d572c4ff29446315efbbd02f77f03c9c7bf8bfff575625b11d75db5",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/religion/familie/kristendom.svg",
+      "bytes": 1752,
+      "git_blob_sha": "a4f6777402f45264907e1771eec6823968d58195",
+      "sha256": "9ad9fa3b8bde37971181e2a63c149504997764629013da768c47a786e5f4a33b",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/religion/familie/kristendom.webp",
+      "bytes": 98880,
+      "git_blob_sha": "6f49bdc211af3bc6fefefe83cad8b09ef3606198",
+      "sha256": "8ad9513c0fca4cb5145e9be2551f7ffc705275589a59f9ba8cc5f2469414fb5c",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/religion/familie/livssyn.svg",
+      "bytes": 1797,
+      "git_blob_sha": "6d861b9e96e0cd337be0a527e8d16f60ad44c4ca",
+      "sha256": "348e44541534531658e06413ac8e29af87c29f456948afc9166aab92a9d38ca7",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/religion/familie/livssyn.webp",
+      "bytes": 88986,
+      "git_blob_sha": "95c6baee8838faed732ef91ba3580b6114d53bb3",
+      "sha256": "17216879c992a15973316a1dfff07d25a72aec1d71d223059a20a605d795917a",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/religion/familie/naturreligion.svg",
+      "bytes": 2719,
+      "git_blob_sha": "83260caeb0b20fe7d92c764cbe443016c99f5ace",
+      "sha256": "9c30a51065f6492cd7e1895ef6018980ab9139f3c4188cd514e6b59361d6c3f6",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/religion/familie/naturreligion.webp",
+      "bytes": 103964,
+      "git_blob_sha": "85363abc576fd2a27daa159106bd974371642d12",
+      "sha256": "f5b5c27c0cd9491d77197acbf45ac72051ab451d0c937ed049e8bd96cc91d745",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/religion/kirke.svg",
+      "bytes": 1522,
+      "git_blob_sha": "015df445460c458e689afa931d021fdfe31343a4",
+      "sha256": "7cc93f7eba9b4f5c3b7ee4061d0ce228126085bb113cadfd3b5d890fda6fc2b5",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/religion/moske.svg",
+      "bytes": 1578,
+      "git_blob_sha": "2729b1843c4ed4b6f1a54f1e01e875c186b906d7",
+      "sha256": "3ab76506016c76d73cd9a2ae664b6a68bf6dbb23c0fd8ae720f1d9e5d6595a15",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/religion/synagoge.svg",
+      "bytes": 1449,
+      "git_blob_sha": "0579baae6cc5235cecc00c92d429479822146ae8",
+      "sha256": "66cd421b8f62ebbdfb1b699263fbeb282175310f6cc237f578dada75104c35d0",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/religion/tempel.svg",
+      "bytes": 1501,
+      "git_blob_sha": "5df50f2cf199167ad2cb9c7e77d7479753333cb8",
+      "sha256": "83778df8a5c3ef3c4579c08c33b40e21806fb457634e1eda43e1fff05424d06f",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/scenekunst-brodert-v1.webp",
+      "bytes": 340806,
+      "git_blob_sha": "caad982a26a18ef9a07e6075380753073814883b",
+      "sha256": "4c03c618936f0bda9382cac59d78eb22e011a4e39b3ff21c364a7ef41cd4cfb6",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/scenekunst.svg",
+      "bytes": 917,
+      "git_blob_sha": "00dcc68d1da9d5f1bc75e6cdc742962014ba1511",
+      "sha256": "2f6d983a1e79edae7d94223a22a4e9c7b23355da8e576130c515e607c4d3e938",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/scenekunst/locales/en/dans.webp",
+      "bytes": 1331486,
+      "git_blob_sha": "3aafc2eaae290fefa75d1ce3eaad0161f31ca4d1",
+      "sha256": "f7626a34037680c206a8ac2aa5e86a01dedf700a6d4cf32949c8de0b386caab1",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/scenekunst/locales/en/dramaturgi.webp",
+      "bytes": 1429972,
+      "git_blob_sha": "253947aa64a84026ec2a19be5563a58701042c3f",
+      "sha256": "a1deca521f433ebb20bec61e178fef5e0bc816c667fa435e0dc4f5c936d9c40b",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/scenekunst/locales/en/musikkteater.webp",
+      "bytes": 1399152,
+      "git_blob_sha": "d50a567163ccdfecad03a06ec51a219a7d86ffc0",
+      "sha256": "9a4fa4ac0ea43278cfe518a1029d67b07cc05a60b33f58d0452b5926b5ff3652",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/scenekunst/locales/en/performance.webp",
+      "bytes": 348476,
+      "git_blob_sha": "45d6dcc722aaaf9fbb84b763f427ae8d28c4236c",
+      "sha256": "ef3ecddf2bad45be308126e04c3888ce102bac2fd3e7efffba45e8c645b62fec",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/scenekunst/locales/en/regi.webp",
+      "bytes": 1269886,
+      "git_blob_sha": "f3840bfcf8aedcede672541c888ced6e66941e94",
+      "sha256": "b387faf1d6b9877c012893a21fe0d1b8f51a65c4ee76b86df45fed675601320d",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/scenekunst/locales/en/sceneproduksjon.webp",
+      "bytes": 1150936,
+      "git_blob_sha": "8e5099610495224acd338956519a703d9146b67b",
+      "sha256": "2e657cc63411b5b5a6a8642777b4ac2376c7567b58c1eeb1ebd58535ccc24c28",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/scenekunst/locales/en/teater.webp",
+      "bytes": 1422648,
+      "git_blob_sha": "d8226d966907cde7d44665944c11b596fd1c33e9",
+      "sha256": "21dced3c85a6ce76d40244a7681cb478229983949eeae3566f1fbec49ba816c3",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/scenekunst/locales/es/dans.webp",
+      "bytes": 1330786,
+      "git_blob_sha": "9ed730a62713f03f2005836f429fb02f63235cd1",
+      "sha256": "0b92fb4b470572d73d7afc5e680d426b5d0e06c3019b58828d9a2f24745c491d",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/scenekunst/locales/es/dramaturgi.webp",
+      "bytes": 1432292,
+      "git_blob_sha": "e34949818b58f6d414818f5a5d043fe744ebf8ad",
+      "sha256": "67bf555710d5f7646e75e7ce7476a733691bb94f3fbd6faacce12e38785f9c38",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/scenekunst/locales/es/musikkteater.webp",
+      "bytes": 1397118,
+      "git_blob_sha": "62da63b59af5aca10ac28e78d5b9ce238ba0fe3c",
+      "sha256": "c89f2868cb1c79ccf37d7dae748aaa8132cc4ce3d3d832fed85fe573ba5ab29f",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/scenekunst/locales/es/performance.webp",
+      "bytes": 348476,
+      "git_blob_sha": "45d6dcc722aaaf9fbb84b763f427ae8d28c4236c",
+      "sha256": "ef3ecddf2bad45be308126e04c3888ce102bac2fd3e7efffba45e8c645b62fec",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/scenekunst/locales/es/regi.webp",
+      "bytes": 1271126,
+      "git_blob_sha": "fe16e06336ff3d48394811c390dda6f25c9f2f3c",
+      "sha256": "4bd87eb43f63161b2be3b972c2cbc50a4f5f18f96be0c97f5245277b2c8b0948",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/scenekunst/locales/es/sceneproduksjon.webp",
+      "bytes": 1153716,
+      "git_blob_sha": "daecbc226ca45fd297225158054f1f5aa9d958dc",
+      "sha256": "d1e891d61e65564d703458d59094da19715bd8f37bf3e286e95d078be2f9108a",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/scenekunst/locales/es/teater.webp",
+      "bytes": 1419992,
+      "git_blob_sha": "cc2ad0501a7fe448fee29f3736bf911c953709c8",
+      "sha256": "9ed30421fa38846e1fda72c8899d4fd949ae2a44c2caf1bcb76e06e52bb27371",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/scenekunst/locales/fr/dans.webp",
+      "bytes": 1332206,
+      "git_blob_sha": "217babc902c26d1f3e497ac5ee7c1bd893f8e5cb",
+      "sha256": "0dc236376e6e028265a8e0f3825694b6e1704de25f31e61a4b90173b34bfc7f8",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/scenekunst/locales/fr/dramaturgi.webp",
+      "bytes": 1432968,
+      "git_blob_sha": "53f4ad97feb647cbddce4cd326c1a246dee6ff21",
+      "sha256": "8c8ed528d3c2e5192ffee361780d87ca37e041ee1926b219a07416a020455e54",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/scenekunst/locales/fr/musikkteater.webp",
+      "bytes": 1401372,
+      "git_blob_sha": "e2f50b363896a092099fa568e0ea15bcf26642ba",
+      "sha256": "33f6efb91bc05192f188de7c1c4cdfdc2eefeccc40d67fec35981bcde5d0ab60",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/scenekunst/locales/fr/performance.webp",
+      "bytes": 348476,
+      "git_blob_sha": "45d6dcc722aaaf9fbb84b763f427ae8d28c4236c",
+      "sha256": "ef3ecddf2bad45be308126e04c3888ce102bac2fd3e7efffba45e8c645b62fec",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/scenekunst/locales/fr/regi.webp",
+      "bytes": 1268314,
+      "git_blob_sha": "21b8a32bc562e99c0ad7174543ff39a5a3acc0e7",
+      "sha256": "56f31fcdf4573deafa828a54d10d27803a4c98723f26064a3cbefdae180a3a23",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/scenekunst/locales/fr/sceneproduksjon.webp",
+      "bytes": 1154178,
+      "git_blob_sha": "fd5e1b6522bfc5995dd6dc21beee8de147562bcf",
+      "sha256": "3bb9d2e06d59d92e42775b5611460a27e8c81d8d72380b2871afb5c28793739a",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/scenekunst/locales/fr/teater.webp",
+      "bytes": 1423642,
+      "git_blob_sha": "f9e9b93b4566579bb4cef0c09a48dedd0ea3b803",
+      "sha256": "66a2b91d163283bb37caf5fc506ab39d66d5f901bffb1316c3a515d0d0631e38",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/scenekunst/locales/pt/dans.webp",
+      "bytes": 1331874,
+      "git_blob_sha": "a50f27f68191902b37ae45dbdabb5fe53da83655",
+      "sha256": "efc07b11fab3dd81f91674dc3ab179e0ef305ca2ab1cda91f850fe74ad595caa",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/scenekunst/locales/pt/dramaturgi.webp",
+      "bytes": 1432292,
+      "git_blob_sha": "e34949818b58f6d414818f5a5d043fe744ebf8ad",
+      "sha256": "67bf555710d5f7646e75e7ce7476a733691bb94f3fbd6faacce12e38785f9c38",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/scenekunst/locales/pt/musikkteater.webp",
+      "bytes": 1397118,
+      "git_blob_sha": "62da63b59af5aca10ac28e78d5b9ce238ba0fe3c",
+      "sha256": "c89f2868cb1c79ccf37d7dae748aaa8132cc4ce3d3d832fed85fe573ba5ab29f",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/scenekunst/locales/pt/performance.webp",
+      "bytes": 348476,
+      "git_blob_sha": "45d6dcc722aaaf9fbb84b763f427ae8d28c4236c",
+      "sha256": "ef3ecddf2bad45be308126e04c3888ce102bac2fd3e7efffba45e8c645b62fec",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/scenekunst/locales/pt/regi.webp",
+      "bytes": 1270178,
+      "git_blob_sha": "ad9392142c5767a063560920781e8f3c7de8a06f",
+      "sha256": "4c22971b2b2d5cf739a7e496a4a016f3709ea05f299773eb6fe89a29543ada40",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/scenekunst/locales/pt/sceneproduksjon.webp",
+      "bytes": 1150658,
+      "git_blob_sha": "c328488133058718345c317931da6ef963582492",
+      "sha256": "620b24aef453536439906735f9ff4b7902f95f425862d5b9372370eba7a15c23",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/scenekunst/locales/pt/teater.webp",
+      "bytes": 1419992,
+      "git_blob_sha": "cc2ad0501a7fe448fee29f3736bf911c953709c8",
+      "sha256": "9ed30421fa38846e1fda72c8899d4fd949ae2a44c2caf1bcb76e06e52bb27371",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/scenekunst/undermerker/dans-brodert-v1.webp",
+      "bytes": 192188,
+      "git_blob_sha": "845c3db95f535a041ee644ebcfc17d05cf1a99af",
+      "sha256": "d3c14d9027a3918cb59228e4c501d402bf76ec4e43534616982de7afd5eb80a9",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/scenekunst/undermerker/dans-brodert-v2.webp",
+      "bytes": 442262,
+      "git_blob_sha": "d2780c85ac77b16b9c83d2fc521070c14565c7c7",
+      "sha256": "ca83f80cc601841cc660b163b15c8df606b0d820660a40d946c00f8d986ef93d",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/scenekunst/undermerker/dramaturgi-brodert-v1.webp",
+      "bytes": 206408,
+      "git_blob_sha": "beccb2d238496b3249b536c77b5c1d54e00052c3",
+      "sha256": "e5e73ffa9f02ac44e15844a76b46e191a050e60d093625c89b3bc64f9363607c",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/scenekunst/undermerker/dramaturgi-brodert-v3.webp",
+      "bytes": 1467226,
+      "git_blob_sha": "4a68613b355d08d04728f26135b2eb849db706c6",
+      "sha256": "4ac17ef33751f174ca73642c70a7338b3e5da0d760f5a317107d91456812f3ab",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/scenekunst/undermerker/musikkteater-brodert-v1.webp",
+      "bytes": 211706,
+      "git_blob_sha": "5be3566da070dc77c8211ce248b9da20448a0678",
+      "sha256": "d9188b5a3f99e5ddc6291cfac130268a825c5ac4bdda0eed93c2bccf2ec283be",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/scenekunst/undermerker/musikkteater-brodert-v2.webp",
+      "bytes": 373504,
+      "git_blob_sha": "2b0bed4823398f9a64cd0aa29fd0fcc4b1c37355",
+      "sha256": "d8d92228e56b6597090eb8050c1467f029cfea46ec34ebb65ef6487b5b39890c",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/scenekunst/undermerker/musikkteater-brodert-v3.webp",
+      "bytes": 390198,
+      "git_blob_sha": "e55ebfe296a5a02d3fa5981349bb31706e187cb5",
+      "sha256": "af61d254d71bc8bf5c29609c8839c352553c9b2b79973e48d1cbd8e72e0ab650",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/scenekunst/undermerker/performance-brodert-v1.webp",
+      "bytes": 201546,
+      "git_blob_sha": "e1af821f9e312ef285d5775d30d7f50a9fc6e205",
+      "sha256": "8db742821e244de9924774c1c6630b223d1072cbf54bc6c34b1b0632373aace3",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/scenekunst/undermerker/performance-brodert-v2.webp",
+      "bytes": 348476,
+      "git_blob_sha": "45d6dcc722aaaf9fbb84b763f427ae8d28c4236c",
+      "sha256": "ef3ecddf2bad45be308126e04c3888ce102bac2fd3e7efffba45e8c645b62fec",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/scenekunst/undermerker/regi-brodert-v1.webp",
+      "bytes": 195364,
+      "git_blob_sha": "ccdc5088210fc169826ff195fddd89948749bd50",
+      "sha256": "28ad495f8f186dfcc2f017e891257971695ed01e0db7361806b13faaadbcd24e",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/scenekunst/undermerker/regi-brodert-v3.webp",
+      "bytes": 464098,
+      "git_blob_sha": "76468c234bf3e3f034445215d623b8ecc9c2c3ef",
+      "sha256": "dd079e22ebbcb2a3304582aed087e22f42a422bf3652d588b756b2ad17ce005f",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/scenekunst/undermerker/sceneproduksjon-brodert-v1.webp",
+      "bytes": 197794,
+      "git_blob_sha": "43144a131f0a8370851b6d7f9504117be2cd53d9",
+      "sha256": "25c3998a4456f85863f593bfb368f2854ae6ffad762bc1e93fc27cdbafa7bc4e",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/scenekunst/undermerker/sceneproduksjon-brodert-v3.webp",
+      "bytes": 459862,
+      "git_blob_sha": "72fa668697af69b8b73043e6223540e80109fe13",
+      "sha256": "760f3690f092be148a52a64e10c3ec9e2daf517faf500c7c279546fdb2cc8de8",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/scenekunst/undermerker/teater-brodert-v1.webp",
+      "bytes": 265844,
+      "git_blob_sha": "a83e78fac22b8634d9fceae6346e2a298adac2fa",
+      "sha256": "6dc8ffa98911ca152914ecd71afa579ddfde6bf111a2a6b38681deb4fb2fdf75",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/scenekunst/undermerker/teater-brodert-v2.webp",
+      "bytes": 449234,
+      "git_blob_sha": "0d9b72ab70a71eeb377db8756e707e2e9e94901e",
+      "sha256": "bfa38522935c7895a495a2b470b77120e9164037c5832e6125d8448f305948ad",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/sport.PNG",
+      "bytes": 2753409,
+      "git_blob_sha": "56970eecd6b2ceac309e6f63dd677f1a3b922fea",
+      "sha256": "7e8c44b6b72cdc60a4b6aa6df104bfee2e5b257a979e763f46c913d56b72238c",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/subkultur.PNG",
+      "bytes": 2264076,
+      "git_blob_sha": "9731cc74984c656e4776b83e5bf182dcc0ebe292",
+      "sha256": "d94cf5f35f499a2f38d84ee352e6112d58024bfea70be2a11968e876fb5770da",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/subkultur2.PNG",
+      "bytes": 2603958,
+      "git_blob_sha": "ce95d2cc3f0090576f168906b23a927bfb4536e0",
+      "sha256": "6eb8044aec400559668f5b4bd47d25df14ebd469c2ca122381fcff6cb2bd18d5",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/teknologi.svg",
+      "bytes": 1429,
+      "git_blob_sha": "e5fba4b0582dcc87d6fded6610ff15f32c1f4066",
+      "sha256": "d49ee31a968d339670b17e7a334ea37220ed0a14d54aa5d79c2184c7bcc024f9",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/utdanning-brodert-v1.webp",
+      "bytes": 377838,
+      "git_blob_sha": "ffa8cba66b13affd2c973345b576d5f90c99fd9d",
+      "sha256": "505934c4983ce7d6ffbe9e5ee43e76ccac2efd7e881a07507b81430767e49655",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/utdanning.svg",
+      "bytes": 2801,
+      "git_blob_sha": "c815d1136d5d5855e2ee003721106651cf391937",
+      "sha256": "35d30c408614841de3cc8a6feb6bc11a77b42d5bb6107eecb682cf6dc7e3a9ad",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap.PNG",
+      "bytes": 14997,
+      "git_blob_sha": "c4deb8c263a8cc8b4354a95232f362b2c5770f34",
+      "sha256": "857304358a2a6903addba4fefd1f5dc69be086f212ff260200bd579c6df1aaeb",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/arkiv/naturvitenskap-v1.webp",
+      "bytes": 132366,
+      "git_blob_sha": "074eb9b4c42e88bbfc2f587650e68f2f4e1818fc",
+      "sha256": "4b045f74d4636b14513907a142ebb30ad1638eac38e322d4713584d93a9f2304",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/arkiv/teknologi-v1.webp",
+      "bytes": 140324,
+      "git_blob_sha": "dc859dfe22634c09a455d3fddd1ee2ca577e613b",
+      "sha256": "6f3596a36c09076772aa56dad75b32a29514bbeff92c811a1fa880f05675a8ca",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/brodert/astronomi_og_fysikk.svg",
+      "bytes": 22033,
+      "git_blob_sha": "64a506436e1f2b2f67d341bd7502d37ebe71adcc",
+      "sha256": "a390f4c23c000dcd65dcbd529894c5db0558f328814771a04f4e23994b6278ce",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/brodert/astronomi_og_fysikk.webp",
+      "bytes": 139340,
+      "git_blob_sha": "118b8f2e1744fe41f53c4177d195463e6c16f09e",
+      "sha256": "3b3c7826fe2dc1fd8dfce957bce461428189e027c79ffc14f56dbd9dcf1015bb",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/brodert/astronomi_og_fysikk_v2.webp",
+      "bytes": 527434,
+      "git_blob_sha": "9fa55a920aa065293e7069907d9f4d1cd4d14d53",
+      "sha256": "c5600c2e46c954c280b1b0c536eb0876f087ca0cacb03334f3785843727de701",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/brodert/data_programvare_og_algoritmer.webp",
+      "bytes": 302238,
+      "git_blob_sha": "268a9b08d7288d11496ca4622b84960c6c7895c0",
+      "sha256": "9438613b67d45bd106fae850186359a912599381c8cb57a011d07abcd4ab5847",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/brodert/data_programvare_og_algoritmer_v7.webp",
+      "bytes": 480466,
+      "git_blob_sha": "6e16567e318a07893a49107b044aba826015024f",
+      "sha256": "4a021a1fdc940389596c0a498cde31bf645cf748c4a123e52c9f583c82ede865",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/brodert/elektronikk_robotikk_og_automatisering.webp",
+      "bytes": 358502,
+      "git_blob_sha": "451a0c7ba48573d50cb37770f06fd465a09ded21",
+      "sha256": "d00565f2ff85092f3807a832fd604df1390251cf009c574d350a26bbc4bc2e4d",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/brodert/forskning_og_metode.svg",
+      "bytes": 22077,
+      "git_blob_sha": "bbfe2116507a9c8d6edb0430f9e0ced5a650086e",
+      "sha256": "ab560908a1f1407aca38e67526f4fd3605b44a69ecb2e1f0625e1179f590d38e",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/brodert/forskning_og_metode.webp",
+      "bytes": 136130,
+      "git_blob_sha": "463c317e7d86db8f161b21e7ee6052ee3588ed83",
+      "sha256": "51c3a002d968973d57dcd79cf3ac1f02e012b698897222210a45b545236522ce",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/brodert/forskning_og_metode_v2.webp",
+      "bytes": 523620,
+      "git_blob_sha": "dbd416f185b5d929379732d3213fdb485f8977f1",
+      "sha256": "8b3e278a9157a8b63f5f1e216026828902eb0746ce924fe03c44977d8ca30c46",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/brodert/informasjonsteknologi.svg",
+      "bytes": 22183,
+      "git_blob_sha": "0f3e125d7249114392106c95c93dd3f419f36fd1",
+      "sha256": "60ba00789b4265d0db1bcb72ce2bb76bec2c78cb4eb6cd753b6c6d8b8de08ea1",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/brodert/informasjonsteknologi.webp",
+      "bytes": 135270,
+      "git_blob_sha": "80a6fc163a2756696c3096d0b0efee89a738826d",
+      "sha256": "cf165d169cbf6d7f9df5397c65a84d36723ceeb2e8a289b58a78579c16f06751",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/brodert/informasjonsteknologi_v2.webp",
+      "bytes": 514938,
+      "git_blob_sha": "c324e55d7ee765a68a76af8f56241a0094c3a55e",
+      "sha256": "7141c17f4732fc0494f809280a8a076e89af84a024eb4a0059bf52489e3572fa",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/brodert/kjemi_og_materialvitenskap.svg",
+      "bytes": 22061,
+      "git_blob_sha": "2808358f327514ecdb0a52fb2526af1e67f3a985",
+      "sha256": "f5553a476a7309d9862865e0dec43049b2d8d6138c1e5ef0eb5e59a3cfda3d8a",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/brodert/kjemi_og_materialvitenskap.webp",
+      "bytes": 135246,
+      "git_blob_sha": "a658471cbac2ad299f5b679bc60dd194816abadc",
+      "sha256": "e7fc2095eab4ed341225b8dfa3d04276bc5aa4505bef3681d0e2c97789f7595a",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/brodert/kjemi_og_materialvitenskap_v2.webp",
+      "bytes": 510392,
+      "git_blob_sha": "a7bd01a5e24fdf3bf0aa3b68f51ef95934c75f08",
+      "sha256": "e4675d0abe86735209d07fd1fe4acd62e00da58e8f0290edc8d139de5d6af3e8",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/brodert/klima_og_miljovitenskap.webp",
+      "bytes": 384428,
+      "git_blob_sha": "d4cbb5cfedaf518281945f19aa568749d95a12a2",
+      "sha256": "ffea4bbc53a14d3d1240520ac892eed579d152a9fc8ed525827cbb596db6647b",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/brodert/matematikk.svg",
+      "bytes": 21885,
+      "git_blob_sha": "fbaf5b922130c1d2a70b6375f47e38d5b5a1959c",
+      "sha256": "f98b7eae6fd3af693a1ed200da65a3a4d30e5506f074c3278fb695eba68fb87f",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/brodert/matematikk.webp",
+      "bytes": 132976,
+      "git_blob_sha": "3ff598cf21b79cc3cd057cb3bd1dab99322a4a3d",
+      "sha256": "a419c371f8964215f9432b8512aa5e1861c3dfb3cdc1b2747f86d22d9d0b9e7f",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/brodert/matematikk_v2.webp",
+      "bytes": 497138,
+      "git_blob_sha": "bc8387571d41de9b3dfbc20e8a24459464225701",
+      "sha256": "2df296e96cd296967e62465c39cf721a022951b96814c2e52c00a3e2e1278148",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/brodert/matematikk_v3.webp",
+      "bytes": 583444,
+      "git_blob_sha": "b3469d216b4117f6316c4914c5fcb61a6db1c2e1",
+      "sha256": "d7bbe97a799e3834a37b20e52dc0bd5b587021cf00f738908cc5b6dba5054492",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/brodert/medisin.webp",
+      "bytes": 529654,
+      "git_blob_sha": "bf312eaf28177bd625bda99adf77abd149365855",
+      "sha256": "3b70c4b045a554d9435b63b0cdbe3eb08c7a951a75920c3397a7c37dd51c482e",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/brodert/naturvitenskap.svg",
+      "bytes": 22033,
+      "git_blob_sha": "4313ef45b0c4fd3142bdcaf0879f714bf18e4472",
+      "sha256": "eb6aa78a3ac7b32355daf01e42f665d3d8fc2db97c4768a97e4cb1523d7b06a9",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/brodert/naturvitenskap.webp",
+      "bytes": 402302,
+      "git_blob_sha": "3de7017a7bdb76fe3a147964fe642a8434d2d1d3",
+      "sha256": "0a9dfb9859ebd2c83f939e184ca123c27214376c556d7768cca6961ee7838a23",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/brodert/nettverk_og_digital_infrastruktur.webp",
+      "bytes": 270566,
+      "git_blob_sha": "1241b2f91a93d7cb09e7fb319ba86a464c974c47",
+      "sha256": "0a84009ae6eeb423c37a69337c5444e833500c952365fb2aad50cf2279fc8f0f",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/brodert/nettverk_og_digital_infrastruktur_v7.webp",
+      "bytes": 672392,
+      "git_blob_sha": "36221e9ba775d329945e77fb23c1a1c83f42912d",
+      "sha256": "637120f038cee734711656971b04cf271c26b72f9ad0efb601e4caa9f966a0cd",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/brodert/psykologi_og_hjerne.webp",
+      "bytes": 387024,
+      "git_blob_sha": "1f265dc64bee24e2081ef56eab42dcf81eabd033",
+      "sha256": "b9a8c217cb8a9aa16a950266f93b97f58c931e9d12c170267e14ac9a388bb710",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/brodert/teknologi.svg",
+      "bytes": 22091,
+      "git_blob_sha": "9b3a789ecc4161199d09977de8daf3caec0a4af0",
+      "sha256": "9e8fb60e82a87078ded0391799934b0e9e572bafbf946bfc44a3e9e0bccc64cc",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/brodert/teknologi.webp",
+      "bytes": 313956,
+      "git_blob_sha": "e902b0ddc7102c2f94912a0900adb00423338db4",
+      "sha256": "ea1b62138c8ccab0be38ab774fc1f3a1c5ea4493fda727a20b450720f00168ab",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/brodert/teknologi_og_ingeniorfag.webp",
+      "bytes": 254120,
+      "git_blob_sha": "2a43a8e0afcbd41464361a2651ca4120f48423dd",
+      "sha256": "77f36e5a1085f8ca96132c17d672349377c2aace1261aca584b5056f3464e44f",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/brodert/teknologi_og_ingeniorfag_v7.webp",
+      "bytes": 593244,
+      "git_blob_sha": "dd89f5bb872db2e0679e234b422c6f67e63bc7f1",
+      "sha256": "109b24572e54a78853f03059910fbbb398261ab1d8fab30b0d6118485c120422",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/brodert/vitenskap.svg",
+      "bytes": 22400,
+      "git_blob_sha": "bde10703afed70afb31061f553f23aa3bb145484",
+      "sha256": "3a79d7569094d5924bed5d3973582bec5402675a2e4f8be8943c27f1df2924c3",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/brodert/vitenskap.webp",
+      "bytes": 142610,
+      "git_blob_sha": "ec38b26dd714bc1604e5139546a7e8893a5e2736",
+      "sha256": "4db38d919d1ac107b267ca61ea8f0e150a2acaa9f18b6bd28fd1da3b8f663374",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/brodert/vitenskaps_og_teknologihistorie.webp",
+      "bytes": 376990,
+      "git_blob_sha": "09ba579ba4e4df067def6f4c9a4aa22135e44b3f",
+      "sha256": "785c5d0e87c68fa88823b02dfa3f5cbdf3cae223778c7c6941a921536bf6cea4",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/brodert/vitenskapshistorie.webp",
+      "bytes": 526618,
+      "git_blob_sha": "090ef2137b821a9f7d20605935ed3c4b38fd333a",
+      "sha256": "227db3a78f9266fe832e3c279c88f04ca88df292f15a91b6a63770eb452fe2d9",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/astronomi_og_fysikk-v2.webp",
+      "bytes": 527434,
+      "git_blob_sha": "9fa55a920aa065293e7069907d9f4d1cd4d14d53",
+      "sha256": "c5600c2e46c954c280b1b0c536eb0876f087ca0cacb03334f3785843727de701",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/contact-sheet-localized-v2.jpg",
+      "bytes": 1083697,
+      "git_blob_sha": "cd2e96cde7fb1a1c7430103dfd78e60ef4825d1b",
+      "sha256": "efa3916b5f0894f0c9a0a9fccb300f03393cf6aa5627bc2a5d76d7f697f58ecf",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/contact-sheet-v4-remaining-four.jpg",
+      "bytes": 1027618,
+      "git_blob_sha": "f171985a8098619718528e96c6e4eee87e994ea6",
+      "sha256": "6dee876eb9b7102d7520228ee3751c906897e1de05a988f992ec42cf5a90aedd",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/contact-sheet-v5-mobile.jpg",
+      "bytes": 944755,
+      "git_blob_sha": "8de27792db193d52c136c4088b889f5bc17b52e7",
+      "sha256": "6e7033b541d34d86008692f461d697b59d523042b160dc6d55eada915308790a",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/contact-sheet-v6-larger-typography.jpg",
+      "bytes": 803023,
+      "git_blob_sha": "1cc5e98498514f8d2e036021b396a21371e3c0fa",
+      "sha256": "6887fdccaec0855b0952218315bee44e16dcbf365db89cdc41304d0ce6b5c949",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/forskning_og_metode-v2.webp",
+      "bytes": 523620,
+      "git_blob_sha": "dbd416f185b5d929379732d3213fdb485f8977f1",
+      "sha256": "8b3e278a9157a8b63f5f1e216026828902eb0746ce924fe03c44977d8ca30c46",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/informasjonsteknologi-v2.webp",
+      "bytes": 514938,
+      "git_blob_sha": "c324e55d7ee765a68a76af8f56241a0094c3a55e",
+      "sha256": "7141c17f4732fc0494f809280a8a076e89af84a024eb4a0059bf52489e3572fa",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/kjemi_og_materialvitenskap-v2.webp",
+      "bytes": 510392,
+      "git_blob_sha": "a7bd01a5e24fdf3bf0aa3b68f51ef95934c75f08",
+      "sha256": "e4675d0abe86735209d07fd1fe4acd62e00da58e8f0290edc8d139de5d6af3e8",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/locales/en/astronomi_og_fysikk-v2.webp",
+      "bytes": 497860,
+      "git_blob_sha": "3675154d901c6c985f934fba61da61340359e1cd",
+      "sha256": "1571d65241ffdcbea557171e1c7989e25268770366774f4dbeaca2f08c00a39c",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/locales/en/forskning_og_metode-v2.webp",
+      "bytes": 494640,
+      "git_blob_sha": "284a218149c572e5e8559a91f1392b24fa183b58",
+      "sha256": "da110818c4fc2af566b3cd60f44615d2ec6477ea60cdd6e887a7af5cafe907de",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/locales/en/informasjonsteknologi-v2.webp",
+      "bytes": 485200,
+      "git_blob_sha": "4bb13a4479593a590288f12c1b907403756607cf",
+      "sha256": "959255287252a37165b900ad447a6af5c966cab4a04d08d4308e7bddc92df07c",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/locales/en/kjemi_og_materialvitenskap-v2.webp",
+      "bytes": 482210,
+      "git_blob_sha": "a405b1a13b6698dd9063e4881f64c6da2036e03c",
+      "sha256": "4d194dab685682b7752e62b722d26b80ffd8edc6fbc3174ccfdbb96c81898f8d",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/locales/en/matematikk-v2.webp",
+      "bytes": 476086,
+      "git_blob_sha": "edb8adca0cf26e4d062d70db1de67825908e27b7",
+      "sha256": "3f24557c71fb065c2a5a05d69a4832c461e57b8e8e16f8da931f0b14317356d9",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/locales/es/astronomi_og_fysikk-v2.webp",
+      "bytes": 497282,
+      "git_blob_sha": "fe37299d31be5833b27e870c74743a89711835dc",
+      "sha256": "5acb5be9b42af2fcf912f05659d48178d8c0040af240c65d92a226596e5ea112",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/locales/es/forskning_og_metode-v2.webp",
+      "bytes": 493872,
+      "git_blob_sha": "0ef297913c8d841c2e245e4bb0eebf77574a2319",
+      "sha256": "720629cf8a174420685179c60f680f4f38d33b460d101cbbccb4c1c97e011abe",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/locales/es/informasjonsteknologi-v2.webp",
+      "bytes": 483866,
+      "git_blob_sha": "6017ede4b992bda80ee79e3299840f44cc01af16",
+      "sha256": "1d8bf49a098c85dae563ed8abedda6b6dccadb1e0f80a211ae3bbffb33f77a95",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/locales/es/kjemi_og_materialvitenskap-v2.webp",
+      "bytes": 481536,
+      "git_blob_sha": "01e76e34543649bfe87316dc55b45d739e995186",
+      "sha256": "b32e4cf8c93fd016c184c02cc6a5bf1d87aeef17507fdc3580c3dbad16e8e6c6",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/locales/es/matematikk-v2.webp",
+      "bytes": 475176,
+      "git_blob_sha": "7a43f277665c214f539ff8f8d4da112731f50da4",
+      "sha256": "6d9482f19190f3ee5b9b6c5beaaa5e088a919b11db6f42f4bafec0470f155d3a",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/locales/fr/astronomi_og_fysikk-v2.webp",
+      "bytes": 498066,
+      "git_blob_sha": "f5f821edd55f44841b1efd7e9de8fb571eaf3b75",
+      "sha256": "0a7e816a2240195e91f20f50ce1931381abda865932ae008ac4b93ab4d7441f7",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/locales/fr/forskning_og_metode-v2.webp",
+      "bytes": 494972,
+      "git_blob_sha": "993a3a703f0b5c15ef93a7f9ee0a1cb000c6380c",
+      "sha256": "b22fa7365ce646104fd1d176567f62caabf372434126f63843fe37b3d9a245aa",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/locales/fr/informasjonsteknologi-v2.webp",
+      "bytes": 484628,
+      "git_blob_sha": "f21d690329265e3a2947504c593645f3ce5b26ce",
+      "sha256": "af9047511e806739300c06e311046b97f0587fac16049e97e020468924c13104",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/locales/fr/kjemi_og_materialvitenskap-v2.webp",
+      "bytes": 482466,
+      "git_blob_sha": "f955d74371504500cd1380320474f16114434b66",
+      "sha256": "473e6131320b4cac256ead52538463a8eedec661052fb6ab89e0faf23d8c3413",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/locales/fr/matematikk-v2.webp",
+      "bytes": 478702,
+      "git_blob_sha": "fa0d7ddbcfba81b0e84a6129f96b08ba31e6165b",
+      "sha256": "b3e5ef3219953eb7c4ed2dd2c643f6ab06e3e68445584be887206b50d6c1cf15",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/locales/pt/astronomi_og_fysikk-v2.webp",
+      "bytes": 497380,
+      "git_blob_sha": "bc46e769fb905324aec6dcb27ff3f6a7b614530d",
+      "sha256": "f77b8e96f28f0fad4a37dbb6113003b95c8509c04a641ae86944b0182e6f2992",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/locales/pt/forskning_og_metode-v2.webp",
+      "bytes": 493834,
+      "git_blob_sha": "5ce12aac13a02365d03c69ac5bb78e5f7c671981",
+      "sha256": "d3ed3cdcbe32d12549a53095a66ecf0597526cf74694e57df4efaadb31501e23",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/locales/pt/informasjonsteknologi-v2.webp",
+      "bytes": 484464,
+      "git_blob_sha": "ab6da3220ef321c2acc31f50a103205177d6a044",
+      "sha256": "dc4e6ae7c1dbfe90401dded81505ee8d079be3740fd6325a46d67743ba9323bc",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/locales/pt/kjemi_og_materialvitenskap-v2.webp",
+      "bytes": 481398,
+      "git_blob_sha": "031c104888a326bf6c9285c222f97f4f02556b35",
+      "sha256": "b2ec47fb42a25c492a1988a0015a15f57da9df81590b5c5f5815bf4a7e0aaf44",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/locales/pt/matematikk-v2.webp",
+      "bytes": 474616,
+      "git_blob_sha": "362d5d8468c871554c134679187a76b5d8d0b142",
+      "sha256": "808f65bf14b3e76ea67226563386296c95875e40ffa294b50e2961218bf79cae",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/matematikk-v2.webp",
+      "bytes": 497138,
+      "git_blob_sha": "bc8387571d41de9b3dfbc20e8a24459464225701",
+      "sha256": "2df296e96cd296967e62465c39cf721a022951b96814c2e52c00a3e2e1278148",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/en/astronomi_og_fysikk-v4-broderi.webp",
+      "bytes": 513132,
+      "git_blob_sha": "1031614b44aeb7b593718900f00b05e6a13a793a",
+      "sha256": "db82c4c4324e645cedfc76bd1303a472b498d68bc1509dbf16d1399ab52c216a",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/en/astronomi_og_fysikk-v5-broderi.webp",
+      "bytes": 544242,
+      "git_blob_sha": "2ab00a4d22aac7f2b6d3c21a62804aa4c69adb20",
+      "sha256": "68a59af3a255ef9a58bb88e8613ec3b3cea5e7750bf0b413a092b6b6869488de",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/en/astronomi_og_fysikk-v6-two-line.webp",
+      "bytes": 443030,
+      "git_blob_sha": "e23053c2077d3973f6296b7ca35675e077a2b00f",
+      "sha256": "63169304a1bdd4841adc8b854af012d2f7f22298ad841c561d206bfe716844bd",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/en/forskning_og_metode-v3.webp",
+      "bytes": 495840,
+      "git_blob_sha": "fa46ee3b3620d5362fae871c5210899d90e34968",
+      "sha256": "f11325f7d54417cc296524b88ded75b31d8ade29fb8047c52dcc297dfa8b6753",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/en/forskning_og_metode-v4-broderi.webp",
+      "bytes": 497082,
+      "git_blob_sha": "a246de29a938ac14c30d3d0abf4fd99c77743bc4",
+      "sha256": "88fc583b51533730008e378a8e5fcc8906c2e8c6989aec69e4fcbb04ce3b41e7",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/en/forskning_og_metode-v5-broderi.webp",
+      "bytes": 530646,
+      "git_blob_sha": "8efb641d34a7bdf8ded0257087a7b65dfa8b0839",
+      "sha256": "12dd2d17b997846811c5d8d0dc290ab8702be5c43d1a607548b483a17e680d7d",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/en/forskning_og_metode-v6-two-line.webp",
+      "bytes": 438256,
+      "git_blob_sha": "ebb1dc03972ab2b53a3ed5ff036b05a5f56bd33d",
+      "sha256": "a02bffae3745cb9ca4a30604c66b1ea755d36f263b60a1b74baa6914813c7942",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/en/informasjonsteknologi-v4-broderi.webp",
+      "bytes": 496278,
+      "git_blob_sha": "d6d043a1a5c33640882f643c4d12a51ae2a628ae",
+      "sha256": "220738c44b6385efc9200f1cd61344c1811fb3059af05a8d9547bd5bd70023d8",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/en/informasjonsteknologi-v5-broderi.webp",
+      "bytes": 525120,
+      "git_blob_sha": "8b7be057ff594f12074fab9594f26a8d23659265",
+      "sha256": "d1f886f4a229bb708dbec7388b6996e0a902aae305423097dc5a09dd12633abb",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/en/informasjonsteknologi-v6-two-line.webp",
+      "bytes": 423334,
+      "git_blob_sha": "76c65864c35f3e3d0e2f76aa41fac3bb4f863ef2",
+      "sha256": "549440eb9f80c5416e42d6d0589702f82b3544e16fdbf3d3c2b46498c036eacd",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/en/kjemi_og_materialvitenskap-v4-broderi.webp",
+      "bytes": 497356,
+      "git_blob_sha": "a9fd4a02c5aeb9d20bc21fc355b53f7433533021",
+      "sha256": "dceb9de176d96274a6ddaf8f8be09b773d4cff9925876f5a6b32cabab1b0851b",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/en/kjemi_og_materialvitenskap-v5-broderi.webp",
+      "bytes": 528566,
+      "git_blob_sha": "73596186c24764725191ea7f942759d99ae2f12f",
+      "sha256": "0bfb9da5b2ee47aa8beb9fa48ede356c8c1e1aa486fdc4f6b22b8aa91f4bfaa1",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/en/kjemi_og_materialvitenskap-v6-two-line.webp",
+      "bytes": 439624,
+      "git_blob_sha": "caa2b51e613f67958f61be98b49dd070d27aaaec",
+      "sha256": "18f45a69def329b3ce8a325707a7990a71f3b8a1348d8c8b559e6378851d8e74",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/en/matematikk-v4-broderi.webp",
+      "bytes": 488630,
+      "git_blob_sha": "20eee0fa83f39db80956e996d3e0f0aba8524577",
+      "sha256": "33c403161cd84828af43a2a6dbfd21f8b69254c1bd020e1d5cc79b409cf6b72f",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/en/matematikk-v5-broderi.webp",
+      "bytes": 523388,
+      "git_blob_sha": "25858eba36dcef36fd650049a66c24c3791c8014",
+      "sha256": "f18920d9b61d0fdb692d46a2bf915b2e6385b4cd33e4dbea31dc962d7084cdd7",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/es/astronomi_og_fysikk-v4-broderi.webp",
+      "bytes": 509626,
+      "git_blob_sha": "08ff7386b91b3a7e53e5b23fd6ff5c8a84fa1466",
+      "sha256": "fabe6f2a53585e39b78ef4fb22df489e9ea2acb37d8c90bb3ec26bf719bc219a",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/es/astronomi_og_fysikk-v5-broderi.webp",
+      "bytes": 544042,
+      "git_blob_sha": "0a661a8f1089903b86796c44b462d9005daf934a",
+      "sha256": "40a4292353ac27db43614528756d4da003a2f7d09afa687b2bb06ead92c154c9",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/es/astronomi_og_fysikk-v6-two-line.webp",
+      "bytes": 441466,
+      "git_blob_sha": "b55974f52a28a86422dc2f792bd768b39567fac6",
+      "sha256": "712ceb60427a576e7e43e3fd672227458776c595a8909dc099b0ff155b073f6d",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/es/forskning_og_metode-v3.webp",
+      "bytes": 495618,
+      "git_blob_sha": "5678c5fd147b9dea2959bdfb9d6879663ba525a3",
+      "sha256": "5c8fe0978bb337331f2f6175d4afac66be89600dc53c72d958569f0fbeb20336",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/es/forskning_og_metode-v4-broderi.webp",
+      "bytes": 497122,
+      "git_blob_sha": "c6342ded860eea079ad20ec0fc717d1b0b45b590",
+      "sha256": "49518b414c8f270e814bf171db4e041e1e3fe0fa4dc305c6862cf7b29ca729de",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/es/forskning_og_metode-v5-broderi.webp",
+      "bytes": 529284,
+      "git_blob_sha": "63d259fd1336d594d18a2b6e01108aed8c004241",
+      "sha256": "20f81381b622509a6031b5a43f07ae3436550651becac822fe950e84915ddfcd",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/es/forskning_og_metode-v6-two-line.webp",
+      "bytes": 427510,
+      "git_blob_sha": "9c881dba4261cfc2b14a06a70385d37d9a6c4c19",
+      "sha256": "a650c935271e8f06a8aebc589b74c83fb2edd8bfaf17ce09dc8ca83d77d68fd7",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/es/informasjonsteknologi-v4-broderi.webp",
+      "bytes": 495014,
+      "git_blob_sha": "94b4e00679da5df22d4ce4f227c6d63900b06428",
+      "sha256": "9262198c0651baecd8b3b600191da5fdb93816da242450c25faee144d731263c",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/es/informasjonsteknologi-v5-broderi.webp",
+      "bytes": 524314,
+      "git_blob_sha": "d32ceacff0f4d55179d98bd0558a07978cdc91ef",
+      "sha256": "2c91b21bd94e895f02a0a90da1f20d689f07d54eca38805a3f776b4ccddda0d1",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/es/informasjonsteknologi-v6-two-line.webp",
+      "bytes": 422640,
+      "git_blob_sha": "4877fb8211b1fd477de594e82fc64e7f8a851ce2",
+      "sha256": "7d24ab0ce7cff93b7440cb2ba4fcafc7dce9930c645641f106e62486ac39593a",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/es/kjemi_og_materialvitenskap-v4-broderi.webp",
+      "bytes": 496528,
+      "git_blob_sha": "8bcb7138888f9dc59d5d773a56d69682dccf9356",
+      "sha256": "170a12eed400a74be2e855411420cf923e21085f37f1d4e563d6a1f9fa8b7bf1",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/es/kjemi_og_materialvitenskap-v5-broderi.webp",
+      "bytes": 527826,
+      "git_blob_sha": "5c40faf02ce02c0f96ba4378e4e8c0baf06f90fc",
+      "sha256": "a2f10d2c5301ab2ee9206013ca5a59498d3b46fda4f5d6dbfec22efeeb242f23",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/es/kjemi_og_materialvitenskap-v6-two-line.webp",
+      "bytes": 437034,
+      "git_blob_sha": "970851f76511c5f21052485b2548fed92435cd8d",
+      "sha256": "98342da708aa4b02484c3fb65e6c2dca05ccb575d66af5ab88df5186136c1dcf",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/es/matematikk-v4-broderi.webp",
+      "bytes": 490396,
+      "git_blob_sha": "7826bf409ee5261e4cde79a1cf7b730c76344001",
+      "sha256": "6fca5932d75fd3e61d2ebbc61ffc987c0dd989eb9ecfeffff0ef4942c2736c5a",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/es/matematikk-v5-broderi.webp",
+      "bytes": 522620,
+      "git_blob_sha": "1c6aee5803439f6883ac165345b032eac3331960",
+      "sha256": "ed907895603b5cc68992ca66cbd18edf2d82295b23e85b4e400ecc1621930690",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/fr/astronomi_og_fysikk-v4-broderi.webp",
+      "bytes": 513010,
+      "git_blob_sha": "fc740f2359a9c241fedca3d22c04fd2153d2630c",
+      "sha256": "be384b1262626b62157df8c977d3d443cfeec87a7172490ec0dd3a5f4fdba0a1",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/fr/astronomi_og_fysikk-v5-broderi.webp",
+      "bytes": 544012,
+      "git_blob_sha": "4997b3ebc28d6aa8e1597800273396f1803e0600",
+      "sha256": "3ed243c1c6751cf8d6fa108b3c4cafbdffe62ce718cdb667f4dc4034d8a82a4f",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/fr/astronomi_og_fysikk-v6-two-line.webp",
+      "bytes": 438732,
+      "git_blob_sha": "ce58755a0dce9d4c997a9e395528a147ebb4ad69",
+      "sha256": "aa6b763f2bd080ebc56f98ba277b764c687457e0a74cf02807c1d28ccbe80bbe",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/fr/forskning_og_metode-v3.webp",
+      "bytes": 496214,
+      "git_blob_sha": "f6a9c6812565a5e044dfda2624dc2decdd2a0779",
+      "sha256": "6e0d32385c987e72bf0ab066fb4945668555beba2d115b2b3da854922ebb5126",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/fr/forskning_og_metode-v4-broderi.webp",
+      "bytes": 497100,
+      "git_blob_sha": "8b5726e7ca273a3e2c7ffa0b1bbcf9482a0dde66",
+      "sha256": "c40f36d53dd83be576e92b4d148c279be8d2b0ad32b7ef41f51b995bdab1fbbc",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/fr/forskning_og_metode-v4-comparison.jpg",
+      "bytes": 529585,
+      "git_blob_sha": "b2ba92f5941dd4b0a2694a1ff3309b8abe2505ff",
+      "sha256": "feadb1d4711b3e05ab7e7af6c854230727fb9856d5561e657e69d8caae5a684d",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/fr/forskning_og_metode-v5-broderi.webp",
+      "bytes": 530492,
+      "git_blob_sha": "67d4558409a0d497f30442478df83f5f10cd4d9b",
+      "sha256": "2e31d4ed5ba583b3218b4f0cfb595a087dcb1f223347ac782de8172cfa4ee38a",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/fr/forskning_og_metode-v6-two-line.webp",
+      "bytes": 440690,
+      "git_blob_sha": "d4c4012c1fc8db60761127a29701347b88808cda",
+      "sha256": "d83527c88e591cb4808a0f019b125bd47bd33b8a39298d636804a8e414fb6c8e",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/fr/informasjonsteknologi-v4-broderi.webp",
+      "bytes": 494744,
+      "git_blob_sha": "26fcc692793b121b64b45a2fccb6a770379b5eda",
+      "sha256": "624d420eb2f3481e84a779f59002d84ed5116742bf0216aef4e74a7852ee203f",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/fr/informasjonsteknologi-v5-broderi.webp",
+      "bytes": 529374,
+      "git_blob_sha": "875d7021cb8a488d7bfa762b7404d869733f6589",
+      "sha256": "118e8249fd910016243e90f7457e3937d57796258b52cd92d0ea5ed71009dab6",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/fr/informasjonsteknologi-v6-two-line.webp",
+      "bytes": 423896,
+      "git_blob_sha": "73305d683ab218fdb9ea37b0f16de038da9f1834",
+      "sha256": "5195595cee3b76c398418edf09fb0197f3125e0cdfb5daf6b665addf2e16cc00",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/fr/kjemi_og_materialvitenskap-v4-broderi.webp",
+      "bytes": 497130,
+      "git_blob_sha": "877b0ec590725af57314f2d7100a598bb80cccb1",
+      "sha256": "e7d79cf66fff875bac1fb7b93054600c9628847dc6c9dc3e441a508d5ce705bb",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/fr/kjemi_og_materialvitenskap-v5-broderi.webp",
+      "bytes": 528528,
+      "git_blob_sha": "ba1320f4f7e240cdfd25f3c105de66cfd9068fb1",
+      "sha256": "731f1e99ee9278e9b7d36030b0093a458b3f5a92f1f4a593843417438142ae5a",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/fr/kjemi_og_materialvitenskap-v6-two-line.webp",
+      "bytes": 436030,
+      "git_blob_sha": "00212c8c7947f0047d6006116215d838d206e2af",
+      "sha256": "169fce9acc30be732bf71722636e49f85fe7badeaf3ef4c9c0f3d589d2e8496c",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/fr/matematikk-v4-broderi.webp",
+      "bytes": 493892,
+      "git_blob_sha": "849eae0db359bfaee155e56ae88722cf7e961ffd",
+      "sha256": "020fe0161926fb66bab5850dad9d0da8313b6e91a412989c124381cbc220484b",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/fr/matematikk-v5-broderi.webp",
+      "bytes": 524176,
+      "git_blob_sha": "e79f3acd49d75b5610cd4de5a4a44943e30c13ab",
+      "sha256": "86a5784ba1a617e2ed28fe7393c7b3f78a406cb9f3a8a9de7322a0a3a4876d26",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/nb/data_programvare_og_algoritmer-v7-brodert.webp",
+      "bytes": 480466,
+      "git_blob_sha": "6e16567e318a07893a49107b044aba826015024f",
+      "sha256": "4a021a1fdc940389596c0a498cde31bf645cf748c4a123e52c9f583c82ede865",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/nb/nettverk_og_digital_infrastruktur-v7-brodert.webp",
+      "bytes": 672392,
+      "git_blob_sha": "36221e9ba775d329945e77fb23c1a1c83f42912d",
+      "sha256": "637120f038cee734711656971b04cf271c26b72f9ad0efb601e4caa9f966a0cd",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/nb/teknologi_og_ingeniorfag-v7-brodert.webp",
+      "bytes": 593244,
+      "git_blob_sha": "dd89f5bb872db2e0679e234b422c6f67e63bc7f1",
+      "sha256": "109b24572e54a78853f03059910fbbb398261ab1d8fab30b0d6118485c120422",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/pt/astronomi_og_fysikk-v4-broderi.webp",
+      "bytes": 509714,
+      "git_blob_sha": "4c0ff58581ab5341969ade865941a3b3209c6cd5",
+      "sha256": "b7fe542aa2fa317514ed095ee7bd5c1360b569e3325a3c188ae4a1c81e8564f4",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/pt/astronomi_og_fysikk-v5-broderi.webp",
+      "bytes": 543232,
+      "git_blob_sha": "b4a026e391f5326729d6c520afd7e901a42a6a09",
+      "sha256": "4e24b2b50c7994cc78b69f34c443d2d624aedc517cb636a541673625487d7153",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/pt/astronomi_og_fysikk-v6-two-line.webp",
+      "bytes": 441400,
+      "git_blob_sha": "de7a7efe4e7ba20ed38de97e1b705e2e5d94a108",
+      "sha256": "0f3914215d0528225e80cabbead1ad2f48f8d64094447510269e377a0e850fc8",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/pt/forskning_og_metode-v3.webp",
+      "bytes": 494682,
+      "git_blob_sha": "fa5535fef01b76a78c406eaeb12639066dc95521",
+      "sha256": "18fa2ac873f8d1011684f11de5b9a2f66d49fb652e9a84b6f35543f72a7e06c6",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/pt/forskning_og_metode-v4-broderi.webp",
+      "bytes": 496136,
+      "git_blob_sha": "5c75c1935935a30eee9611c5669266d023782ed3",
+      "sha256": "7cfffd61ff4d3b199886b9c941e34e5894b5f7511bf62f9e425d0ffff9ffcc37",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/pt/forskning_og_metode-v5-broderi.webp",
+      "bytes": 530470,
+      "git_blob_sha": "01b36c6734e89435ea85a294fffa1284937748f8",
+      "sha256": "a2fef74b1e1010feccd471080126b03770f9a091d85ad7940fc2a9e31f0cc35d",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/pt/forskning_og_metode-v6-two-line.webp",
+      "bytes": 429564,
+      "git_blob_sha": "3b39d640354ee4699a6a876fe9fdd47bb0911c4e",
+      "sha256": "d05b515005433e5357cad95fe946dc6e3dc31fc46beafa3f3f1055b5e413134c",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/pt/informasjonsteknologi-v4-broderi.webp",
+      "bytes": 495572,
+      "git_blob_sha": "e66264339fc742f15898a5b77dd4da972232bc76",
+      "sha256": "ab063a7ad062f6f58e9ae05da6b7847b2bd57a07efc628209949add006fa482a",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/pt/informasjonsteknologi-v5-broderi.webp",
+      "bytes": 525150,
+      "git_blob_sha": "6fb17e9585312624e3f8e72519068ef47137b3cb",
+      "sha256": "1d3b5533a620817ab975caba55eac24f2490a9b2a1dc41584dc691095c4c8427",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/pt/informasjonsteknologi-v6-two-line.webp",
+      "bytes": 432374,
+      "git_blob_sha": "e7587ee562f5b6c86a402acb01a85bdcd54c25de",
+      "sha256": "2f355a39572fc252a81efe056ce871d1da03cfaef3a6728cfed730ec159e2353",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/pt/kjemi_og_materialvitenskap-v4-broderi.webp",
+      "bytes": 495944,
+      "git_blob_sha": "ff3befcd6c670140f625b2e6fe07c193fdde9c95",
+      "sha256": "707b599836047db5192f50e534ac999f83cadafd699c1ce7ad2051f9679ef906",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/pt/kjemi_og_materialvitenskap-v5-broderi.webp",
+      "bytes": 529028,
+      "git_blob_sha": "dffe77588d84b54b05c3ed9441119ecd36bd4f95",
+      "sha256": "4ea6cf4e9be29df4f6c61e1d938ea1e864207212c3fb8a7cdd63c0b2a09aef3c",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/pt/kjemi_og_materialvitenskap-v6-two-line.webp",
+      "bytes": 436842,
+      "git_blob_sha": "37dbe26438416a5137dcefea081146d65a799084",
+      "sha256": "a945083fd0477d70c2a8e96730620e3846b6bc9a5f3bbb84a9b29270143166e2",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/pt/matematikk-v4-broderi.webp",
+      "bytes": 487030,
+      "git_blob_sha": "61778303e36bbda35caf306a942293d2228db0d6",
+      "sha256": "7822dc9ae086afe83256edc66d2be75934c0a94e4f8514d3a80adb594dbbd047",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/kandidater/revisjoner/pt/matematikk-v5-broderi.webp",
+      "bytes": 521318,
+      "git_blob_sha": "54c32cd375bfb1d91addaf5f118dce6c985e8405",
+      "sha256": "94d1b7095edc754409247140c3cdc97b4356874263a4408b69847f79b234bd52",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/locales/en/data_programvare_og_algoritmer.webp",
+      "bytes": 300626,
+      "git_blob_sha": "32b6948de3f5efe11131cf84ac734b347b013508",
+      "sha256": "b216a972e8970a06c2d5a828818eeb68ef5baac09ae404c9277e82f030e9311a",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/locales/en/elektronikk_robotikk_og_automatisering.webp",
+      "bytes": 310356,
+      "git_blob_sha": "c8f54e7e5b87026e70bc7c03ae3121c07ca47464",
+      "sha256": "a64f821c6469143dd6b097771b4312d8a5fd333d0a95a96387fa73310b80f92a",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/locales/en/klima_og_miljovitenskap.webp",
+      "bytes": 331572,
+      "git_blob_sha": "dda3ebe6a4b5ef9eeba191fb1b4845727ced7e00",
+      "sha256": "0d71bd4880d9480be27dd86f65e76c3410f40df5b59625652f7a761a55af75c0",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/locales/en/medisin.webp",
+      "bytes": 493710,
+      "git_blob_sha": "2b03afac08aabd8e27d39de755fdd935e9584c32",
+      "sha256": "b1518327c5441bb019ce22eea607a418c442a8466a16f5a2baf0eedb1f2c88d5",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/locales/en/naturvitenskap.webp",
+      "bytes": 341526,
+      "git_blob_sha": "851da8f304a1d4e4d3b6afcde9b9dc576c71c24f",
+      "sha256": "64802232fea612c6e08b7c285511218191dc6791a81bdff0ecef7a8a49632893",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/locales/en/nettverk_og_digital_infrastruktur.webp",
+      "bytes": 271444,
+      "git_blob_sha": "b7ac9e872e2d7fc94ababf3bf905a4e9e4bea613",
+      "sha256": "d4644926f367004d52ccff17167b6b1c88d93a0166e73923fa76f471e4330597",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/locales/en/psykologi_og_hjerne.webp",
+      "bytes": 387110,
+      "git_blob_sha": "92c13155fc874154ac32c2171055d7d838c2049c",
+      "sha256": "d5843f8093dde0f925eaa24e2795e61ab9a2cbb44429f2dbee44e4f658149e36",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/locales/en/teknologi.webp",
+      "bytes": 314712,
+      "git_blob_sha": "baab054bca38c10b1e150f2534c762885e270358",
+      "sha256": "b449febab82b5f2de481e116db82d661b26e7016b3d6bc3068268c307a5a8110",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/locales/en/teknologi_og_ingeniorfag.webp",
+      "bytes": 252898,
+      "git_blob_sha": "91a9c8aa8e6aad9f90a9914c5e10678ec76a850b",
+      "sha256": "709ab03718859dae9f194fde7b52b41e8ede8a7f5a985d133d31da4777bdf9ff",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/locales/en/vitenskaps_og_teknologihistorie.webp",
+      "bytes": 333700,
+      "git_blob_sha": "5f114ee7fe430d124154cafe5f92838f1fb9ba59",
+      "sha256": "4a684f755b4bdc8a3de84b42796df4fbc8c153f17cda3a4d4aab3de782c8f232",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/locales/en/vitenskapshistorie.webp",
+      "bytes": 493646,
+      "git_blob_sha": "6e21ff878e4dbf5fe37da9e562ad23474ffb9d25",
+      "sha256": "e11fd8ac9ccf57e7ff5352451b829f0eee2ee2e9977852cf0b8c10fd16fa078e",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/locales/es/data_programvare_og_algoritmer.webp",
+      "bytes": 301666,
+      "git_blob_sha": "7014f29948760877a3a6c45196c89d79694a2ff7",
+      "sha256": "87550cdbf1e0b89872e6a07836591080c06b138bd7f8ca46c1050f6f33b3cec5",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/locales/es/elektronikk_robotikk_og_automatisering.webp",
+      "bytes": 310424,
+      "git_blob_sha": "4e85d7294cbebd851600526ae854194807f2ca48",
+      "sha256": "61b84143764793a58b131612301ec977b29f25496f04b623531b5bb9e24f972a",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/locales/es/klima_og_miljovitenskap.webp",
+      "bytes": 328904,
+      "git_blob_sha": "3dc14ccebbe7daf2905ee3548bf7bd12dec619f9",
+      "sha256": "93132ce670e3f5d607323a57360098f1724989ab219891778b72ef6e6985b76e",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/locales/es/medisin.webp",
+      "bytes": 493008,
+      "git_blob_sha": "3c71121389a63e4735472857549fee0271b96275",
+      "sha256": "a4747c8d0d2d8d75363645a589e4b9455ec4453ff7108d3554a5147b7826e815",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/locales/es/naturvitenskap.webp",
+      "bytes": 342698,
+      "git_blob_sha": "9b3672d4d2d2fe39d1a5b51735721a14b194df87",
+      "sha256": "989e50cd8e9b97a4bd82e919816ce571ab565f6622a1c090ba4f7bf1e0bef5ef",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/locales/es/nettverk_og_digital_infrastruktur.webp",
+      "bytes": 265392,
+      "git_blob_sha": "dafba52defffc5e34d05a5b1ecfb05f9fb2a4346",
+      "sha256": "20a2bfdab7d7d7a398958dfd651691dcf854ce3b10bf9954d7c2211499f248fd",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/locales/es/psykologi_og_hjerne.webp",
+      "bytes": 385788,
+      "git_blob_sha": "9118af80f03a4432d7d992fb6012499aa4141475",
+      "sha256": "b3a934cf1dfe6b405bab6be6ff6badea92126f4956b062098ec5c8527e4c2c67",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/locales/es/teknologi.webp",
+      "bytes": 315002,
+      "git_blob_sha": "f57e63077b13516ccacb2f4be3f70b477659d975",
+      "sha256": "fa5893923327d73edabff3430d95dd60073c2cf234348f0b1dddf4b41d61e0ac",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/locales/es/teknologi_og_ingeniorfag.webp",
+      "bytes": 252326,
+      "git_blob_sha": "2833566bb7ea7335e65df7ff504d0f945614b279",
+      "sha256": "37ae8f28a5037e1a878ba9b0ff2d39ee1f59798b0b384c13edf75b5c7f127ed9",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/locales/es/vitenskaps_og_teknologihistorie.webp",
+      "bytes": 333328,
+      "git_blob_sha": "d57a2dcafdf57d4c69c1fd97400f1a799e6c17bd",
+      "sha256": "b43ece8de9a79794c5e45c28cb43c0e987d6dc52452319092815799effe4e445",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/locales/es/vitenskapshistorie.webp",
+      "bytes": 493726,
+      "git_blob_sha": "9f876dbabf5b97556a9e7099d2ce3d9be038a3ae",
+      "sha256": "6cc86caceea389a3af37056ac5143178785b4e708a5156f70c141a8e9ad8addc",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/locales/fr/data_programvare_og_algoritmer.webp",
+      "bytes": 340794,
+      "git_blob_sha": "10efdc14dc9abc124cef6385112e167b84f5442a",
+      "sha256": "669cbc8cb6917a1b6e1ba3f72e542d3a7925273fdfda494e4aa5ab6b16b8c041",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/locales/fr/elektronikk_robotikk_og_automatisering.webp",
+      "bytes": 318668,
+      "git_blob_sha": "8cfc5ef4e8225252f72d038c688450c87212bc4b",
+      "sha256": "a316cec26258637202d34f9b55195a9f6febaa174d6b50b5357a5f68bf8f0313",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/locales/fr/klima_og_miljovitenskap.webp",
+      "bytes": 334840,
+      "git_blob_sha": "bae14c6042ad239d9898eeb4a26a12b12f5128a2",
+      "sha256": "7184e24a96390797773a28d3de456a817c5f94f6753b14c2d42e85067e10b545",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/locales/fr/medisin.webp",
+      "bytes": 495268,
+      "git_blob_sha": "2a86623e15a6ff3f333c5d9e0ee4fba5c45ceaba",
+      "sha256": "49a5e1f16631653b8e03633a0730f0cc1f63d74871f89c93863f8b401a6f798a",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/locales/fr/naturvitenskap.webp",
+      "bytes": 343684,
+      "git_blob_sha": "f07353e895f6bbef17e02e926da72864991ff481",
+      "sha256": "07c8003edc86b170a091f32f9d6cc6f08a23849c0b54d4db7e9e1d8b6ac26d94",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/locales/fr/nettverk_og_digital_infrastruktur.webp",
+      "bytes": 266516,
+      "git_blob_sha": "446ce19b644d8c50494a981c61f02331ea037b13",
+      "sha256": "5369e3307affd3ef0c23d0bfed0af0adaf771fc283d56af688a3f4e9b3534aad",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/locales/fr/psykologi_og_hjerne.webp",
+      "bytes": 387880,
+      "git_blob_sha": "320d980da2954c25486d08244646ac2d584423da",
+      "sha256": "fd84ed22eca3c12a1b43919aebb9d45551585ee29e4728dfd9637cad90c8a88b",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/locales/fr/teknologi.webp",
+      "bytes": 317980,
+      "git_blob_sha": "4ab855cc6c32efa66bfc944ef9025a14a6afedf9",
+      "sha256": "40317c933687cf61d78191e971d70a2ab248b922a6855e1143722abf10f6c550",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/locales/fr/teknologi_og_ingeniorfag.webp",
+      "bytes": 252578,
+      "git_blob_sha": "cf9a8536180e3afc50d0806496718322b79a77b3",
+      "sha256": "1a7e6f29ff153b5d7ccbe15f337dedd075d5b5b4bfa856553ceac4a138fe83c1",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/locales/fr/vitenskaps_og_teknologihistorie.webp",
+      "bytes": 336640,
+      "git_blob_sha": "d851562c24e778415e482d5b96981c54931c0f12",
+      "sha256": "5f82c5a14ba3fc107d738994e5ba33fddeba0a5ede3b362a0b3aeb8ce184be61",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/locales/fr/vitenskapshistorie.webp",
+      "bytes": 505198,
+      "git_blob_sha": "2d6c09cc7179f1006874e062e8476c456f631b7c",
+      "sha256": "1ffc055f2c92126d1b9514f704b5b121e661f3f64aaea66285318592b3442f8d",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/locales/pt/data_programvare_og_algoritmer.webp",
+      "bytes": 301840,
+      "git_blob_sha": "cfc137ee9c39def05115544cf45fdffd75b86de2",
+      "sha256": "c542bf07e56bb35caa906bddefd8dd528fe05cc5d80b288eda95ff88fd27f777",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/locales/pt/elektronikk_robotikk_og_automatisering.webp",
+      "bytes": 308688,
+      "git_blob_sha": "0001b9fee3759e7948065f786bfd2828385ea6ac",
+      "sha256": "9271015fa5d52652ca452f06035e35cf0487e2a4fbd9d8f346a12af36b8162ed",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/locales/pt/klima_og_miljovitenskap.webp",
+      "bytes": 328604,
+      "git_blob_sha": "78752ab6f7541fd41af740587eee11d710bd9246",
+      "sha256": "55faded801f560318766c319a2cd7ebc8463edf6358aeb6213c4e868ce0f58fe",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/locales/pt/medisin.webp",
+      "bytes": 493094,
+      "git_blob_sha": "4cd308d1945fa9d3d03a718e483809bfffca2d09",
+      "sha256": "1a3ca8ea70cf7a810b3ccdbbd04e6dea4de0843ab7cdf618a35cb0bf5da5f763",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/locales/pt/naturvitenskap.webp",
+      "bytes": 342150,
+      "git_blob_sha": "ea7b4f63dac30caa8e330fb30e37582dc51bac16",
+      "sha256": "149b480b73ab11bbd72f89362d21a3cfddc443a3aa78d8d7a26c6ae02c06c2fe",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/locales/pt/nettverk_og_digital_infrastruktur.webp",
+      "bytes": 265356,
+      "git_blob_sha": "1541c5e32acb15b9dc7237852b214c4a14c3ef70",
+      "sha256": "a61234a732f6673c7ccdaffca15d9217784a4db6aebe837712582c90a768d90d",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/locales/pt/psykologi_og_hjerne.webp",
+      "bytes": 383034,
+      "git_blob_sha": "497a428e401a2d0004c38b969db0a2091c8409ba",
+      "sha256": "a4da8a3997942d46063d69b307b19be3d628079096894d8b6bb56013b6254ec4",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/locales/pt/teknologi.webp",
+      "bytes": 313906,
+      "git_blob_sha": "e7fef76e7cd391d7bb5524275b3b249612586a2b",
+      "sha256": "3f5ef4028f3ad46c2f319c837d80de358b2fb54a7027de721f5183408f381177",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/locales/pt/teknologi_og_ingeniorfag.webp",
+      "bytes": 252444,
+      "git_blob_sha": "d7d3d0cbfe0eb875153cf44342f340ed846c0cac",
+      "sha256": "0b2076224c50603c6a4b4ff5ac3f15cea75efdd51b626f922173d0e1ec30b609",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/locales/pt/vitenskaps_og_teknologihistorie.webp",
+      "bytes": 332892,
+      "git_blob_sha": "678e2788b247d51e652758c2bc3e5baaadd1cf3e",
+      "sha256": "b53bf5b7fb18940cbcdaddb3c7a3236c86eb83bf89450d536d3cc93696f53959",
+      "classification": "image"
+    },
+    {
+      "path": "bilder/merker/vitenskap/locales/pt/vitenskapshistorie.webp",
+      "bytes": 492916,
+      "git_blob_sha": "3695d01d12d905cea1079457d3b61d55195266e2",
+      "sha256": "729e3e5ded67dc53301c08ba8b3509793eb14e310c3640861bd1bae76221a542",
+      "classification": "image"
+    }
+  ]
+}
